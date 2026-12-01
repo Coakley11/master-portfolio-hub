@@ -80,15 +80,6 @@
           "status": "published"
         },
         {
-          "filename": "04-shared-league-claims.png",
-          "page": "Shared League Claims",
-          "demonstrates": "Shared League Claims",
-          "priority": "P1",
-          "hero": false,
-          "deployPath": "assets/screenshots/Baseball/04-shared-league-claims.png",
-          "status": "published"
-        },
-        {
           "filename": "05-lineup-management.png",
           "page": "Lineup Management",
           "demonstrates": "Lineup Management",
