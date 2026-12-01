@@ -17,7 +17,7 @@
 
 | ID | Area | Title | Severity |
 |---|---|---|---|
-| DQC-001 | AI evaluation | Review-band boundary decided by floating-point error | Low |
+| DQC-001 | AI evaluation | Review-band boundary decided by floating-point error | **High** (raised from Low, Dec 1) |
 | DQC-002 | AI evaluation | Default exact-match check fails correct answers | **High** |
 | DQC-003 | Scan · contact | Likely email-domain typos not flagged | Medium |
 | DQC-004 | Scan · contact | `mailto:` prefix accepted as a valid email | Medium |
@@ -31,15 +31,22 @@
 ---
 
 ### DQC-001 — Review-band boundary decided by floating-point error
-- **Severity:** Low
+- **Severity:** **High.** It was originally rated Low and re-assessed on 2026-12-01 for its impact on AI-evaluation decisions; see the impact analysis below.
 - **Where:** `src/evaluation.py`, `score_response`: `abs(score - config['pass_threshold']) < config['review_band']`
 - **Expected:** A score exactly on the band edge (threshold ± band) is classified by a documented rule, inclusive or exclusive, and the same way on both sides.
-- **Actual:** With threshold 0.80 and band 0.05, a score of **0.85** goes to *Needs review*, because `0.85 − 0.80 = 0.04999999999999993`. A score of **0.75** does not (`0.050000000000000044`). The two edges behave differently.
+- **Actual:** With threshold 0.80 and band 0.05, a score of **0.85** goes to *Needs review*, because `0.85 − 0.80 = 0.04999999999999993`. A score of **0.75** does not (`0.050000000000000044`), so it is **automatically failed with no human review**. The two edges behave differently.
+- **Impact analysis:** The routing rule was swept with `scripts/dqc-defect-repro.py` across 40 settings (thresholds 0.50–0.95 in steps of 0.05; bands 0.01, 0.02, 0.05, 0.10) and every 4-decimal score from 0 to 1. The engine rounds scores to 4 decimals.
+  - **Against the documented reading** ("scores within the band go to review", i.e. inclusive), 50 boundary scores are decided automatically instead of being reviewed: **25 auto-pass and 25 auto-fail**.
+  - **Against the code's literal exclusive `<` rule**, 29 boundary scores are sent to extra review. That direction is conservative.
+  - **17 of the 40 settings** treat their two edges asymmetrically, so behaviour depends on the number chosen, not on a rule.
+  - **Exposure is high at the defaults.** With equal-weight checks, a response that passes 3 of 4 checks scores exactly 0.75, which is the default lower edge. Borderline responses are therefore routinely auto-failed while their 0.85 counterparts are reviewed. That changes pass rates and the contents of the human review queue, and a reviewer has no signal that it happened.
+  - Not affected: pass ↔ fail is never flipped directly, and the Model A vs B comparison uses raw scores, not statuses.
 - **Example:** Case Study B, item Q6 Model A. Weighted score 0.85 produced the reason "Score 0.85 is close to the pass threshold 0.80".
 - **Proposed improvement:** Compare on rounded values (for example, round the difference to 9 decimal places) or use `Decimal`. State in the UI and docs whether the band edge is inclusive.
 - **Acceptance criteria:**
-  1. For thresholds {0.7, 0.8, 0.9} and bands {0.05, 0.1}, scores exactly at threshold − band and threshold + band are classified identically to each other, according to the documented rule.
-  2. Unit tests cover both edges and a value just inside each edge.
+  1. The rule is written down as inclusive or exclusive, and the docs and UI help text say which.
+  2. Across all 40 settings in the impact sweep, every score's routing matches exact decimal arithmetic (0 differences), and both edges of every band are classified identically.
+  3. Unit tests cover both edges and a value just inside each edge, including 3-of-4-checks = 0.75 at the defaults.
 
 ### DQC-002 — Default exact-match check fails correct answers
 - **Severity:** High. It mis-scores the stronger model and could be accepted as-is.
@@ -162,4 +169,4 @@
 
 ## Verification of this tracker
 
-Every *Actual* statement above was produced by `scripts/dqc-defect-repro.py` against commit `7bcc444`. Run on 2026-12-01: **10 of 10 cases reproduce.** Re-run it after each fix; a fixed case prints `FIXED`.
+Every *Actual* statement above was produced by `scripts/dqc-defect-repro.py` against commit `7bcc444`. Run on 2026-12-01: **10 of 10 cases reproduce.** The DQC-001 impact sweep is part of the script's output. Re-run it after each fix; a fixed case prints `FIXED`.

@@ -124,7 +124,7 @@ function renderResumePreview(data) {
 
     ${(r.credentials || []).length ? `
     <section class="resume-doc-section">
-      <h2>Credentials & Certifications</h2>
+      <h2>Credentials &amp; Examinations</h2>
       <ul>${r.credentials.map(c => `<li>${c}</li>`).join('')}</ul>
     </section>` : ''}
 

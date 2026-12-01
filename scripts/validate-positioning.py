@@ -77,8 +77,8 @@ def main() -> int:
     if "Daniel AI Suite" in titles or "Founder" in titles:
         errors.append("Daniel AI Suite must not be listed as employment; use resume.independentProjects")
     ip = data["resume"].get("independentProjects")
-    if not ip or "not prior corporate" not in ip.get("note", ""):
-        errors.append("resume.independentProjects missing its 'not prior corporate ... employment' note")
+    if not ip or "separately from employment" not in ip.get("note", ""):
+        errors.append("resume.independentProjects must say it is listed separately from employment history")
 
     # Resume link and label
     if not (SITE / site["resumePdf"]).exists():

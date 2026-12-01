@@ -39,14 +39,13 @@ PORTFOLIO = "coakley11.github.io/master-portfolio-hub"
 HEADLINE = "AI Quality Evaluation  •  Data Quality & Analytics  •  Product Management  •  Founder, Daniel AI Suite"
 
 SUMMARY = (
-    "Analytical and product professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & "
-    "Investments (Finance GPA 4.00), and Society of Actuaries Exams P, FM, and MFE. More than a decade of paid work "
-    "teaching college and K–12 mathematics and statistics, with hands-on responsibility for grading and scoring against "
-    "answer keys, accuracy review, written feedback, electronic records, Excel, and remote instruction, plus earlier "
-    "bookkeeping and bank-reconciliation work. Founder and product owner of Daniel AI Suite (independent project work): "
-    "defines requirements and acceptance criteria, directs AI-assisted development, and evaluates and verifies "
-    "AI-generated work. Seeking remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality "
-    "assurance, spreadsheet QA, and data analysis."
+    "Analytical professional with an M.A. in Statistics & Applied Mathematics, an MBA in Finance & Investments, and passed "
+    "Society of Actuaries Exams P, FM, and MFE. More than a decade of paid college and K–12 mathematics and statistics "
+    "teaching (grading and scoring against answer keys, accuracy review, written feedback, electronic records, and Excel), "
+    "plus earlier bookkeeping and bank-reconciliation work. Founder and product owner of Daniel AI Suite, independent "
+    "software products in data quality, AI evaluation, sports analytics, music education, finance, and robotics. Seeking "
+    "remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality assurance, spreadsheet QA, "
+    "and data analysis."
 )
 
 # (title, org, period, [bullets]) — periods must match projects.json (checked below)
@@ -82,17 +81,19 @@ EXPERIENCE = [
     ]),
 ]
 
+FOUNDER = ("Founder & Product Owner — Daniel AI Suite", "2024 — Present", "Independent software product development")
 PROJECTS_INTRO = (
-    "Founder & Product Owner, Daniel AI Suite (independent project work, 2024–Present; not employment, no paid "
-    "subscriptions live). Defines requirements, priorities and acceptance criteria; directs AI development agents; "
-    "evaluates and verifies AI-generated work, documents defects, and re-tests fixes on desktop and mobile."
+    "Define requirements, priorities and acceptance criteria; direct AI development agents; evaluate and verify "
+    "AI-generated work; document defects and re-test fixes on desktop and mobile."
 )
 PROJECTS = [
     ("AI Data Quality Checker", "Python, pandas, Streamlit",
-     "Scans CSV/Excel files across nine categories (duplicates, missing, invalid, inconsistent, cross-column) with "
-     "Definite / Likely / Needs-review severity and plain-English explanations; evaluates AI responses with 22 rubric "
-     "check types, a Model A vs B sign test, and a human review queue whose decisions and notes go into the export; "
-     "documented 10 of its own limitations with reproducible examples, severity ratings and acceptance criteria."),
+     "Spreadsheet QA: scans CSV/Excel files across nine categories (duplicates, missing, invalid, inconsistent, "
+     "cross-column) with severity levels and plain-English explanations. AI evaluation: 22 rubric check types, a Model A "
+     "vs B sign test, and a human review queue with exported decisions and notes. Defect investigation and verification: "
+     "reproduced and documented 10 of the tool's own limitations, including a floating-point error that lets borderline "
+     "scores skip human review, with severity ratings and acceptance criteria; verified the rule engine against reviewed "
+     "regression fixtures."),
     ("Baseball Explorer", "Python, Streamlit, scikit-learn, Supabase",
      "Fantasy baseball decision support: explainable Decision Score draft engine, Random Forest projections with holdout "
      "error, significance-tested comparisons, live multiplayer draft rooms verified on desktop and phone, and a League "
@@ -104,6 +105,8 @@ PROJECTS = [
     ("Investment Explorer, Robotics Lab and Command Center", "Python, Streamlit, MuJoCo, Supabase",
      "Portfolio health, efficient frontier, Monte Carlo and TWR/XIRR analysis; a simulation-first humanoid robotics lab "
      "with measurable mission criteria; and a suite hub with account-isolated activity tracking."),
+]
+ADDITIONAL = [
     ("SQL & Excel workbooks", "Excel, SQL",
      "Practice workbooks with PivotTables, KPI dashboards, and structured SQL queries across finance, insurance, credit "
      "risk, and sports data, including an AI-evaluation practice workbook (150-row dataset, prompt rating, pairwise "
@@ -111,15 +114,16 @@ PROJECTS = [
 ]
 
 SKILLS = [
-    ("Used in paid work",
+    ("Professional Skills",
      "Excel (formulas, sorting, charts, PivotTables, grade and bookkeeping records); grading and scoring against answer keys "
      "and criteria; electronic records; reports and written feedback; Word, Google Docs, Zoom, Google Meet; professional email."),
-    ("Quantitative knowledge",
-     "Probability, statistical inference, regression, and financial mathematics, from graduate coursework, SOA Exams P/FM/MFE, and college-level teaching."),
-    ("Project-based skills",
+    ("Quantitative & Statistical Skills",
+     "Probability, statistical inference, hypothesis testing, regression, simulation and financial mathematics, from graduate "
+     "coursework, passed SOA Exams P, FM and MFE, and college-level teaching."),
+    ("Technical & Product Development Skills",
      "Python (Pandas, NumPy, scikit-learn), SQL, Streamlit, Plotly, APIs, Git/GitHub, Supabase; Monte Carlo simulation and "
-     "portfolio optimization; rubric-based AI response evaluation; data validation and spreadsheet QA; acceptance criteria, "
-     "regression and browser testing; product management and AI-assisted development."),
+     "portfolio optimization; rubric-based AI response evaluation; data validation and spreadsheet QA; defect investigation; "
+     "acceptance criteria, regression and browser testing; product management and AI-assisted development."),
 ]
 
 EDUCATION = [
@@ -128,8 +132,9 @@ EDUCATION = [
     ("B.A., Mathematics & Economics", "Queens College, CUNY Honors College", "Magna Cum Laude"),
 ]
 CREDENTIALS = (
-    "Arthur D. Gayer Memorial Award in Economics (Queens College)  •  Society of Actuaries: Exams P (Probability), FM (Financial Mathematics), MFE (Models for Financial Economics)  •  "
-    "NYS Certification: CST Mathematics (004), Educating All Students (EAS)"
+    "Passed Society of Actuaries Exams P/1 (Probability), FM/2 (Financial Mathematics) and MFE (Models for Financial "
+    "Economics), 2012–2013  •  Passed New York State teacher certification exams: Mathematics CST (004) and Educating All "
+    "Students (EAS 201)  •  Arthur D. Gayer Memorial Award in Economics (Queens College)"
 )
 
 
@@ -227,12 +232,51 @@ def build(out: Path) -> None:
     pdf.cell(0, 9, "DANIEL COHEN", align="C", new_x="LMARGIN", new_y="NEXT")
     font("B", 9.6, TEXT)
     pdf.cell(0, 5, HEADLINE, align="C", new_x="LMARGIN", new_y="NEXT")
-    font("", 8.6, MUTED)
-    pdf.cell(0, 4.2, "  |  ".join(CONTACT), align="C", new_x="LMARGIN", new_y="NEXT")
-    pdf.cell(0, 4.2, f"Portfolio: {PORTFOLIO}", align="C", new_x="LMARGIN", new_y="NEXT")
+    def centered_links(parts, size=8.6, sep="  |  "):
+        """One centred line of text segments; segments with a URL are clickable links."""
+        font("", size, MUTED)
+        total = sum(pdf.get_string_width(t) for t, _ in parts) + pdf.get_string_width(sep) * (len(parts) - 1)
+        pdf.set_x((pdf.w - total) / 2)
+        for i, (t, url) in enumerate(parts):
+            if i and sep:  # note: cell(0) would stretch to the right margin
+                font("", size, MUTED)
+                pdf.cell(pdf.get_string_width(sep), 4.2, sep)
+            font("", size, NAVY if url else MUTED)
+            pdf.cell(pdf.get_string_width(t), 4.2, t, link=url or "")
+        pdf.ln(4.2)
+
+    def link_for(item: str) -> str:
+        if "@" in item:
+            return f"mailto:{item}"
+        if item.startswith(("linkedin.com", "github.com")) or "." in item.split("/")[0] and "/" in item:
+            return f"https://{item if not item.startswith('linkedin') else 'www.' + item}"
+        return ""
+
+    centered_links([(c, link_for(c)) for c in CONTACT])
+    centered_links([("Portfolio: ", ""), (PORTFOLIO, f"https://{PORTFOLIO}/")], sep="")
+
+    def project(name: str, tech: str, desc: str) -> None:
+        font("", SZ - 0.2)
+        need(4.2 + lines_for(desc, epw - 1.5, 4.4))  # keep each project's title with its text
+        font("B", 9.2)
+        pdf.set_x(pdf.l_margin)
+        pdf.cell(pdf.get_string_width(name) + 2, 4.2, name)
+        font("I", 8.4, MUTED)
+        pdf.cell(0, 4.2, tech, new_x="LMARGIN", new_y="NEXT")
+        font("", SZ - 0.2)
+        pdf.set_x(pdf.l_margin + 1.5)
+        pdf.multi_cell(epw - 1.5, 4.4, desc, align="L", new_x="LMARGIN", new_y="NEXT")
+        pdf.ln(0.9)
 
     section("Professional Summary")
     para(SUMMARY)
+
+    section("Independent Software Product Development")
+    head(FOUNDER[0], FOUNDER[1], FOUNDER[2])
+    para(PROJECTS_INTRO, SZ - 0.2, TEXT)
+    pdf.ln(0.8)
+    for name, tech, desc in PROJECTS:
+        project(name, tech, desc)
 
     section("Education & Credentials")
     for deg, school, detail in EDUCATION:
@@ -246,15 +290,25 @@ def build(out: Path) -> None:
     pdf.set_x(pdf.l_margin)
     pdf.multi_cell(epw, 4, CREDENTIALS, new_x="LMARGIN", new_y="NEXT")
 
+
+    LW = 46  # label column; long labels wrap onto two lines instead of overlapping the text
+    font("", SZ - 0.2)
+    skills_h = sum(lines_for(t, epw - LW, 4.4) + 0.8 for _, t in SKILLS)
+    need(skills_h + 9.5)  # keep the whole Skills block with its heading (2.6 + 5 + 1.6 mm) on one page
     section("Skills")
     for label, text in SKILLS:
-        need(lines_for(text, epw - 44, 4.4))
-        y = pdf.get_y()
-        font("B", SZ - 0.2)
-        pdf.cell(44, 4.4, label)
-        pdf.set_xy(pdf.l_margin + 44, y)
         font("", SZ - 0.2)
-        pdf.multi_cell(epw - 44, 4.4, text, align="L", new_x="LMARGIN", new_y="NEXT")
+        h_text = lines_for(text, epw - LW, 4.4)
+        font("B", SZ - 0.2)
+        need(max(h_text, lines_for(label, LW - 3, 4.4)))
+        y = pdf.get_y()
+        pdf.set_xy(pdf.l_margin, y)
+        pdf.multi_cell(LW - 3, 4.4, label, align="L", new_x="LMARGIN", new_y="NEXT")
+        y_label = pdf.get_y()
+        pdf.set_xy(pdf.l_margin + LW, y)
+        font("", SZ - 0.2)
+        pdf.multi_cell(epw - LW, 4.4, text, align="L", new_x="LMARGIN", new_y="NEXT")
+        pdf.set_y(max(y_label, pdf.get_y()))
         pdf.ln(0.8)
 
     section("Professional Experience")
@@ -266,19 +320,9 @@ def build(out: Path) -> None:
             bullet(b)
         pdf.ln(1.1)
 
-    section("Independent Technical Projects — Daniel AI Suite")
-    para(PROJECTS_INTRO, SZ - 0.2, MUTED)
-    pdf.ln(0.8)
-    for name, tech, desc in PROJECTS:
-        font("B", 9.2)
-        pdf.set_x(pdf.l_margin)
-        pdf.cell(pdf.get_string_width(name) + 2, 4.2, name)
-        font("I", 8.4, MUTED)
-        pdf.cell(0, 4.2, tech, new_x="LMARGIN", new_y="NEXT")
-        font("", SZ - 0.2)
-        pdf.set_x(pdf.l_margin + 1.5)
-        pdf.multi_cell(epw - 1.5, 4.4, desc, align="L", new_x="LMARGIN", new_y="NEXT")
-        pdf.ln(0.9)
+    section("Additional Projects")
+    for name, tech, desc in ADDITIONAL:
+        project(name, tech, desc)
 
     out.parent.mkdir(parents=True, exist_ok=True)
     pdf.output(str(out))

@@ -49,6 +49,21 @@ def main() -> int:
     in_band = abs(0.85 - cfg["pass_threshold"]) < cfg["review_band"]
     case("DQC-001", "Score exactly at threshold + band is routed to review", in_band,
          f"abs(0.85 - 0.80) = {diff!r}; strict '<' band test → {in_band} (0.75 → {abs(0.75 - 0.80) < 0.05})")
+    # Real engine path: 3 of 4 equal-weight checks pass → 0.75 at default settings
+    three_of_four = evaluation.evaluate([{"r": "hello world"}], {"columns": {"response": "r"}, "checks": [
+        {"type": "nonblank"}, {"type": "min_words", "value": 1}, {"type": "contains", "value": "hello"}, {"type": "contains", "value": "zzz"}]})
+    it = three_of_four["items"][0]
+    print(f"            engine, defaults (0.80 ± 0.05): 3 of 4 checks → score {it['score']} → status {it['status']!r} "
+          f"(0.85 under the same settings is sent to review)")
+    from decimal import Decimal as D
+    route = lambda s, t, b: "review" if abs(s - t) < b else ("pass" if s >= t else "fail")
+    exact = lambda s, t, b, inc: "review" if (abs(D(str(s)) - D(str(t))) <= D(str(b)) if inc else abs(D(str(s)) - D(str(t))) < D(str(b))) else ("pass" if D(str(s)) >= D(str(t)) else "fail")
+    settings = [(round(0.5 + 0.05 * i, 2), b) for i in range(10) for b in (0.01, 0.02, 0.05, 0.1)]
+    grid = [round(i / 10000, 4) for i in range(10001)]
+    excl = sum(route(s, t, b) != exact(s, t, b, False) for t, b in settings for s in grid)
+    incl = sum(route(s, t, b) != exact(s, t, b, True) for t, b in settings for s in grid)
+    print(f"            sweep, {len(settings)} settings × {len(grid)} scores: {incl} decisions differ from the documented "
+          f"inclusive band (auto-decided instead of reviewed); {excl} differ from an exact exclusive band")
 
     # DQC-002 — default answer-key check is exact_match; correct answers fail
     rows = [{"id": "Q5", "prompt": "Which planet is the Red Planet? A) Venus B) Mars", "a": "B) Mars", "ref": "B"},

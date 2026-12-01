@@ -21,7 +21,7 @@
   "resume": {
     "name": "Daniel Cohen",
     "headline": "AI Quality Evaluation · Data Quality & Analytics · Product Management · Founder, Daniel AI Suite",
-    "summary": "Analytical and product professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & Investments (Finance GPA 4.00) and SOA Exams P, FM, MFE. More than a decade of paid work in college and K–12 mathematics instruction involving grading and scoring, accuracy review, written feedback, electronic records, Excel and remote teaching, plus earlier bookkeeping and bank-reconciliation work. Founder and product owner of Daniel AI Suite (independent project work, not prior employment): defines requirements and acceptance criteria, directs AI-assisted development, and evaluates and verifies AI-generated work across products in data quality, sports analytics, music education, finance and robotics. Seeking remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality assurance, spreadsheet QA and data analysis.",
+    "summary": "Analytical and product professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & Investments (Finance GPA 4.00) and passed SOA Exams P, FM, MFE. More than a decade of paid work in college and K–12 mathematics instruction involving grading and scoring, accuracy review, written feedback, electronic records, Excel and remote teaching, plus earlier bookkeeping and bank-reconciliation work. Founder and product owner of Daniel AI Suite (independent project work, not prior employment): defines requirements and acceptance criteria, directs AI-assisted development, and evaluates and verifies AI-generated work across products in data quality, sports analytics, music education, finance and robotics. Seeking remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality assurance, spreadsheet QA and data analysis.",
     "education": [
       {
         "degree": "M.A. Statistics & Applied Mathematics",
@@ -40,8 +40,8 @@
       }
     ],
     "credentials": [
-      "Society of Actuaries — Exam P/1 (Probability), FM/2 (Financial Mathematics), MFE (Models for Financial Economics)",
-      "NYS Certification — CST Mathematics (004), Educating All Students (EAS)"
+      "Society of Actuaries — Passed Exams P/1 (Probability), FM/2 (Financial Mathematics), MFE (Models for Financial Economics), 2012–2013",
+      "New York State teacher certification exams — Passed Mathematics CST (004) and Educating All Students (EAS 201)"
     ],
     "experience": [
       {
@@ -204,9 +204,9 @@
       }
     ],
     "independentProjects": {
-      "title": "Founder & Product Owner — Daniel AI Suite (independent project work)",
+      "title": "Founder & Product Owner — Daniel AI Suite",
       "period": "2024 — Present",
-      "note": "Independent portfolio and project work — not prior corporate analytics, AI-evaluation, or software-engineering employment. No paid subscriptions are live.",
+      "note": "Independent software product development, listed separately from employment history.",
       "bullets": [
         "Founded and lead a portfolio of AI-assisted software products: AI Data Quality Checker, Baseball Explorer, AI Music Practice Coach, Robotics Lab, Investment Explorer and a central Command Center",
         "Define requirements, priorities and acceptance criteria; direct multiple AI development agents on isolated branches; review and verify every result before release",
@@ -314,7 +314,7 @@
     "title": "Daniel Cohen — AI Quality Evaluation · Data Quality & Analytics · Founder of Daniel AI Suite",
     "subtitle": "Available for remote, part-time work: about 15–20 hours per week — AI evaluation, data quality, spreadsheet QA and analysis",
     "keyStrengths": [
-      "Quantitative training: M.A. Statistics & Applied Mathematics (3.93), MBA Finance (4.00), SOA Exams P, FM, MFE",
+      "Quantitative training: M.A. Statistics & Applied Mathematics (3.93), MBA Finance (4.00), passed SOA Exams P, FM, MFE",
       "More than a decade of paid teaching: grading and scoring against answer keys, partial-credit decisions, written feedback, electronic records, Excel",
       "Earlier bookkeeping and bank reconciliation: source-document cross-checking and discrepancy investigation",
       "Founder and product owner of Daniel AI Suite: requirements, acceptance criteria, prioritisation, directing AI development agents",
@@ -422,7 +422,7 @@
     },
     {
       "question": "Background",
-      "answer": "M.A. Statistics &amp; Applied Mathematics, MBA Finance &amp; Investments, SOA Exams P/FM/MFE. More than ten years of teaching, grading and scoring."
+      "answer": "M.A. Statistics &amp; Applied Mathematics, MBA Finance &amp; Investments, passed SOA Exams P/FM/MFE. More than ten years of teaching, grading and scoring."
     },
     {
       "question": "Evaluation & QA evidence",
@@ -780,7 +780,8 @@
             "<strong>High</strong>: currency-formatted columns ($1,234.50, (45.00)) are profiled as text, so no numeric checks run on them. Proposed: a currency profile reusing the cleaning parser",
             "<strong>High</strong>: the spelling rule suggests an antonym (correctly spelled \"inactive\" → \"Active\"). Proposed: exclude negating-prefix pairs",
             "<strong>Medium</strong>: likely email-domain typos (gmial.com) and copied \"mailto:\" prefixes pass the scan; 9-digit phone numbers pass a generic 7–15-digit rule; \"N/A\" counts as present in the scan but as missing in cleaning",
-            "<strong>Low</strong>: case-only label variants and a rare misspelling go unflagged in small files; a score exactly on the review-band edge is classified by floating-point rounding"
+            "<strong>High</strong>: a floating-point error decides the review boundary. At default settings, a response passing 3 of 4 checks (score 0.75) is auto-failed while 0.85 goes to human review; across 40 settings, 50 borderline scores skip the documented review. Proposed: exact decimal comparison and a documented inclusive band",
+            "<strong>Low</strong>: case-only label variants and a rare misspelling go unflagged in small files"
           ]
         },
         {
@@ -2554,7 +2555,7 @@
       },
       {
         "label": "SOA",
-        "detail": "Exams P, FM, MFE"
+        "detail": "Passed Exams P, FM, MFE"
       },
       {
         "label": "10+ yrs",
