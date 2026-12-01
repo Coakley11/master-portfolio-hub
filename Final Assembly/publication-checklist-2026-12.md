@@ -28,7 +28,7 @@ Everything stays local on `portfolio/refresh-2026-12-01` until the owner explici
 See `screenshot-capture-plan-2026-12.md` for exact pages, file names and labels.
 
 - [x] AI Data Quality Checker interface: **10 shots captured Dec 1, 2026** in a signed-in local session (Local-Only mode, synthetic samples, account sidebar cropped). Sign-in needed Option A config (DQC-011).
-- [ ] Robotics Lab interface: 6–8 shots (needs your sign-in and a visible browser for WebGL).
+- [x] Robotics Lab interface: **9 shots captured Dec 1, 2026** in a signed-in local session (checkpoint a9f39dd, account sidebar cropped). Labelled simulation, prototype or planned; offscreen renders archived.
 - [x] Music lead sheet during backing-track playback: **captured Dec 1, 2026** (`Music/08-lead-sheet-follow.png`, two moments 6 s apart, labelled Development preview).
 - [ ] Optional, once merged upstream:
   - Baseball League Discussion Room from `dev` (replacing the QA-session crops);

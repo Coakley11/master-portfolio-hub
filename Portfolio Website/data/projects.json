@@ -1641,7 +1641,7 @@
         "133 tests passing at the development pause (Nov 29, 2026)",
         "Phase-by-phase checkpoints on feature branches, Nov 11–29, 2026"
       ],
-      "screenshotNote": "The lab's interface requires a suite sign-in and interface screenshots haven't been captured yet. Images here are rendered offscreen by the lab's own MuJoCo model and camera definitions.",
+      "screenshotNote": "Interface screenshots from a signed-in local session of the latest checkpoint (a9f39dd) on Dec 1, 2026, with the account sidebar cropped out. Everything shown runs in simulation or is labelled as a prototype or plan. No physical robot exists.",
       "recruiterTakeaway": "Shows systems thinking, safety-first requirements and disciplined, honest status reporting on an ambitious long-term project.",
       "skills": [
         "Systems design",
@@ -1651,28 +1651,70 @@
       ],
       "screenshots": [
         {
-          "src": "assets/screenshots/Robotics/01-missions-measured.png",
-          "title": "Missions verified by measured joint angle",
+          "src": "assets/screenshots/Robotics/01-lab-home.png",
+          "title": "Laboratory Home",
           "status": "proto",
-          "badge": "Simulation render · no physical robot",
-          "caption": "Neutral pose, then the elbow and knee missions after real physics steps. Each passes only within 0.08 rad of its target. Offscreen render from the lab's own MuJoCo model."
+          "badge": "Simulation prototype",
+          "caption": "1.66 m, 11 actuated joints, 22 simulated sensors. Stage 1 of 8 verified in simulation and the rest planned, with hardware output disabled. Signed-in local session, Dec 1, 2026 (checkpoint a9f39dd)."
         },
         {
-          "src": "assets/screenshots/Robotics/02-camera-perspectives.png",
-          "title": "Robot camera perspectives",
+          "src": "assets/screenshots/Robotics/02-simulator-controls.png",
+          "title": "Virtual Humanoid: simulator controls",
           "status": "proto",
-          "badge": "Simulation render",
-          "caption": "The same physics state from the inspection, front, left-side and rear cameras defined by the lab."
+          "badge": "Simulation prototype",
+          "caption": "A live MuJoCo render with Start / Pause / Step 0.1 seconds / Reset, inspection, front, left-side and rear cameras, and joint commands. \"Hardware off · Pelvis fixed\" is stated on the page."
         },
         {
-          "src": "assets/screenshots/Robotics/03-humanoid-inspection.png",
-          "title": "1.66 m humanoid, inspection camera",
+          "src": "assets/screenshots/Robotics/03-joint-telemetry.png",
+          "title": "Joint telemetry",
           "status": "proto",
-          "badge": "Simulation render",
-          "caption": "Eleven position-controlled joints and twenty-two sensors; elbow, neck and knee commanded through the simulator."
+          "badge": "Simulation prototype",
+          "caption": "Measured position, target, error, velocity and torque for all 11 simulated joints, with range used."
+        },
+        {
+          "src": "assets/screenshots/Robotics/04-mission-verified.png",
+          "title": "Mission verified by measurement",
+          "status": "proto",
+          "badge": "Simulation prototype",
+          "caption": "\"Move the left elbow\": target 0.600 rad, measured 0.591 rad, error −0.009 (pass if |error| < 0.08 rad), recorded in the verification log."
+        },
+        {
+          "src": "assets/screenshots/Robotics/05-roadmap-stages.png",
+          "title": "Eight-stage roadmap",
+          "status": "proto",
+          "badge": "Stage 1 verified · stages 2–8 planned",
+          "caption": "Joint control is verified in simulation. Balance, walking, manipulation, perception, intelligence, physical construction and basketball are planned, not built."
+        },
+        {
+          "src": "assets/screenshots/Robotics/06-robot-designer.png",
+          "title": "Robot Designer: kinematic tree",
+          "status": "proto",
+          "badge": "Simulation prototype",
+          "caption": "Structure read from the MuJoCo model file: bodies, hinge joints and limits. Hardware assigned: 0 of 11."
+        },
+        {
+          "src": "assets/screenshots/Robotics/07-hardware-plan.png",
+          "title": "Hardware plan (placeholders only)",
+          "status": "planned",
+          "badge": "Planned · no hardware selected",
+          "caption": "\"No physical components are selected or installed\". Every subsystem is a placeholder until hardware work is approved."
+        },
+        {
+          "src": "assets/screenshots/Robotics/08-ai-control-center.png",
+          "title": "AI Control Center: honest capability status",
+          "status": "proto",
+          "badge": "Simulation prototype",
+          "caption": "\"Nothing on this page runs an AI model.\" 1 capability implemented in simulation, 3 interface boundaries, 3 planned, and physical output disabled."
+        },
+        {
+          "src": "assets/screenshots/Robotics/09-virtual-world.png",
+          "title": "Virtual Human Lab: 3D world",
+          "status": "proto",
+          "badge": "Prototype · scripted, not AI",
+          "caption": "A browser 3D apartment with a character that performs validated actions. Replies come from fixed rules, labelled \"Scripted responses — not AI\"; no AI model, camera or microphone is connected."
         }
       ],
-      "heroScreenshot": "01-missions-measured.png"
+      "heroScreenshot": "01-lab-home.png"
     },
     {
       "id": "investment-portfolio-analyzer",
