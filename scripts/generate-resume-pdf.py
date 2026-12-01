@@ -91,7 +91,7 @@ PROJECTS = [
      "Spreadsheet QA: scans CSV/Excel files across nine categories (duplicates, missing, invalid, inconsistent, "
      "cross-column) with severity levels and plain-English explanations. AI evaluation: 22 rubric check types, a Model A "
      "vs B sign test, and a human review queue with exported decisions and notes. Defect investigation and verification: "
-     "reproduced and documented 10 of the tool's own limitations, including a floating-point error that lets borderline "
+     "reproduced and documented 11 of the tool's own limitations, including a floating-point error that lets borderline "
      "scores skip human review, with severity ratings and acceptance criteria; verified the rule engine against reviewed "
      "regression fixtures."),
     ("Baseball Explorer", "Python, Streamlit, scikit-learn, Supabase",
