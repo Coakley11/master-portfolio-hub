@@ -21,7 +21,7 @@
   "resume": {
     "name": "Daniel Cohen",
     "headline": "AI Quality Evaluation · Data Quality & Analytics · Product Management · Founder, Daniel AI Suite",
-    "summary": "Analytical and product professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & Investments (Finance GPA 4.00) and passed SOA Exams P, FM, MFE. More than a decade of paid work in college and K–12 mathematics instruction involving grading and scoring, accuracy review, written feedback, electronic records, Excel and remote teaching, plus earlier bookkeeping and bank-reconciliation work. Founder and product owner of Daniel AI Suite (independent project work, not prior employment): defines requirements and acceptance criteria, directs AI-assisted development, and evaluates and verifies AI-generated work across products in data quality, sports analytics, music education, finance and robotics. Seeking remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality assurance, spreadsheet QA and data analysis.",
+    "summary": "Analytical and product professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & Investments (Finance GPA 4.00) and passed SOA Exams P, FM, MFE. More than a decade of paid work in college and K–12 mathematics instruction involving grading and scoring, accuracy review, written feedback, electronic records, Excel and remote teaching, plus earlier bookkeeping and bank-reconciliation work. Founder and product owner of Daniel AI Suite (independent software product development): defines requirements and acceptance criteria, directs AI-assisted development, and evaluates and verifies AI-generated work across products in data quality, sports analytics, music education, finance and robotics. Seeking remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality assurance, spreadsheet QA and data analysis.",
     "education": [
       {
         "degree": "M.A. Statistics & Applied Mathematics",
@@ -206,7 +206,7 @@
     "independentProjects": {
       "title": "Founder & Product Owner — Daniel AI Suite",
       "period": "2024 — Present",
-      "note": "Independent software product development, listed separately from employment history.",
+      "note": "Independent software product development.",
       "bullets": [
         "Founded and lead a portfolio of AI-assisted software products: AI Data Quality Checker, Baseball Explorer, AI Music Practice Coach, Robotics Lab, Investment Explorer and a central Command Center",
         "Define requirements, priorities and acceptance criteria; direct multiple AI development agents on isolated branches; review and verify every result before release",
@@ -228,11 +228,11 @@
         ]
       },
       "analyticsAiTransition": {
-        "title": "Founder of Daniel AI Suite (independent project work)",
+        "title": "Founder of Daniel AI Suite (independent software product development)",
         "paragraphs": [
           "Since 2024 Daniel has built Daniel AI Suite, a portfolio of AI-assisted products: an AI Data Quality Checker, Baseball Explorer, an AI Music Practice Coach, a Robotics Lab, Investment Explorer and a central Command Center.",
-          "His role is founder, product owner and lead reviewer. He identifies the problem, defines requirements and acceptance criteria, sets priorities, directs AI development agents, and evaluates their output: testing it against expected results, documenting defects, coordinating fixes and re-verifying before release. He does not hand-write every line of code; the domain logic, quality bar and decisions are his.",
-          "This is independent project work, not prior corporate analytics, AI-evaluation or software-engineering employment. It is the practical basis for the evaluation, data-quality and QA roles he is now seeking."
+          "His role is founder, product owner and lead reviewer. He identifies the problem, defines requirements and acceptance criteria, sets priorities, directs AI development agents, and evaluates their output: testing it against expected results, documenting defects, coordinating fixes and re-verifying before release. Development is AI-assisted; the domain logic, quality bar and decisions are his.",
+          "This independent work is the practical basis for the evaluation, data-quality and QA roles he is now seeking."
         ]
       },
       "portfolioHighlights": {
@@ -318,7 +318,7 @@
       "More than a decade of paid teaching: grading and scoring against answer keys, partial-credit decisions, written feedback, electronic records, Excel",
       "Earlier bookkeeping and bank reconciliation: source-document cross-checking and discrepancy investigation",
       "Founder and product owner of Daniel AI Suite: requirements, acceptance criteria, prioritisation, directing AI development agents",
-      "Evaluation and QA in practice: rubric-based AI response evaluation, spreadsheet data-quality review, regression and browser verification (independent project work)",
+      "Evaluation and QA in practice: rubric-based AI response evaluation, spreadsheet data-quality review, regression and browser verification",
       "Reliable independent remote work, about 15–20 hours/week"
     ],
     "quantitativeBackground": {
@@ -351,9 +351,9 @@
       "items": [
         "Baseball Explorer: \"Bobby Witt\" vs \"Bobby Witt Jr.\" made already-drafted players draftable again, and a second Max Muncy was hidden. Fixed with consistent name normalisation.",
         "Music Practice Coach: The built-in Ebmaj7 guitar shape sounded a plain triad. It now includes its major seventh, and every built-in seventh-chord shape is checked automatically.",
-        "AI Data Quality Checker: Testing the checker the way a reviewer would turned up ten gaps, for example currency columns that skip numeric checks, and a spelling rule that suggests changing \"inactive\" to \"Active\". Each has a reproducible example, a severity and acceptance criteria.",
+        "AI Data Quality Checker: Testing the checker the way a reviewer would turned up eleven gaps, for example currency columns that skip numeric checks, and a spelling rule that suggests changing \"inactive\" to \"Active\". Each has a reproducible example, a severity and acceptance criteria.",
         "Robotics Lab: A mission passes only when the measured joint angle is within 0.08 rad of its target. It is never judged by eye.",
-        "Suite security & accounts: Every signed-in account was being clamped onto the owner's workspace in Investment Explorer. A type check rejected Streamlit's session object, and a cache returned one user's ID to everyone. The unit tests had missed it because they used plain dictionaries."
+        "Suite security & accounts: Multi-account testing showed that saved work could appear under the wrong account. The defect was fixed, regression tests now exercise the real session handling, and the fix was re-verified with separate test accounts."
       ]
     },
     "analyticsProjects": {
@@ -378,7 +378,7 @@
     },
     "careerDirection": {
       "title": "Availability & Focus",
-      "text": "Daniel is available for remote, part-time work (about 15–20 hours/week) as an AI quality or response evaluator, AI training and data-quality specialist, data-quality or spreadsheet QA analyst, or data/statistical/research analyst. His employment history is in teaching and earlier bookkeeping; Daniel AI Suite is independent project work showing the evaluation, QA and product skills he brings."
+      "text": "Daniel is available for remote, part-time work (about 15–20 hours/week) as an AI quality or response evaluator, AI training and data-quality specialist, data-quality or spreadsheet QA analyst, or data/statistical/research analyst. His employment history in teaching and bookkeeping is complemented by independent software product development as founder of Daniel AI Suite, which shows the evaluation, QA and product skills he brings."
     }
   },
   "flagshipIds": [
@@ -433,8 +433,8 @@
       "answer": "Founder and product owner of <a href=\"#suite\">Daniel AI Suite</a>: requirements, priorities, acceptance criteria and review of AI-assisted development."
     },
     {
-      "question": "How it's framed",
-      "answer": "My evaluation and QA experience comes from my own products and case studies, not from prior paid evaluation roles. My employment history is in teaching and bookkeeping."
+      "question": "Experience base",
+      "answer": "More than a decade of grading, scoring and records work in teaching and bookkeeping, plus hands-on evaluation and QA across my own AI-assisted products and case studies."
     },
     {
       "question": "Résumé & contact",
@@ -760,7 +760,7 @@
         "doesNot": [
           "Use an AI model to judge responses: the AI-assist interface is disabled",
           "Score subjective rubric dimensions (helpfulness or tone scales) automatically: those go to a person",
-          "Claim general real-world accuracy: fixture results show behaviour on those files only, and ten known gaps are tracked",
+          "Claim general real-world accuracy: fixture results show behaviour on those files only, and eleven known gaps are tracked",
           "Provide severity or error-category fields for evaluation results: those are recorded in reviewer notes",
           "Persist review decisions between sessions; workflows are session-based",
           "Run as a public hosted service yet"
@@ -774,14 +774,15 @@
         {
           "id": "backlog",
           "title": "Improvement backlog: limitations I found and documented",
-          "body": "Preparing the case studies meant testing the checker as a reviewer would, and that turned up ten gaps. Each is tracked with expected and actual behaviour, a reproducible example, a severity rating and testable acceptance criteria. None has been fixed yet: the portfolio refresh deliberately left the application untouched.",
+          "body": "Preparing the case studies meant testing the checker as a reviewer would, and that turned up eleven gaps. Each is tracked with expected and actual behaviour, a reproducible example, a severity rating and testable acceptance criteria. None has been fixed yet: the portfolio refresh deliberately left the application untouched.",
           "items": [
             "<strong>High</strong>: default exact-match scoring fails correct answers (\"B) Mars\" against the key \"B\"). Proposed: infer the answer-key check per question type, or route the item to review",
             "<strong>High</strong>: currency-formatted columns ($1,234.50, (45.00)) are profiled as text, so no numeric checks run on them. Proposed: a currency profile reusing the cleaning parser",
             "<strong>High</strong>: the spelling rule suggests an antonym (correctly spelled \"inactive\" → \"Active\"). Proposed: exclude negating-prefix pairs",
             "<strong>Medium</strong>: likely email-domain typos (gmial.com) and copied \"mailto:\" prefixes pass the scan; 9-digit phone numbers pass a generic 7–15-digit rule; \"N/A\" counts as present in the scan but as missing in cleaning",
-            "<strong>High</strong>: a floating-point error decides the review boundary. At default settings, a response passing 3 of 4 checks (score 0.75) is auto-failed while 0.85 goes to human review; across 40 settings, 50 borderline scores skip the documented review. Proposed: exact decimal comparison and a documented inclusive band",
-            "<strong>Low</strong>: case-only label variants and a rare misspelling go unflagged in small files"
+            "<strong>High</strong>: a floating-point error affecting review-boundary classification. At default settings, a response passing 3 of 4 checks (score 0.75) is auto-failed while 0.85 goes to human review; across 40 settings, 50 borderline scores skip the documented review. Proposed: exact decimal comparison and a documented inclusive band",
+            "<strong>Low</strong>: case-only label variants and a rare misspelling go unflagged in small files",
+            "<strong>Low</strong>: when sign-in has not been set up on a server, the message points the user to their credentials rather than the setup. Sign-in still fails safely and grants no access. Proposed: a distinct, safe \"not configured\" message"
           ]
         },
         {
@@ -798,7 +799,7 @@
         },
         {
           "title": "Limitations found and tracked",
-          "text": "Ten gaps found while preparing the case studies, including currency columns that skip numeric checks and an antonym spelling suggestion. Each has a reproducible example, a severity rating and acceptance criteria.",
+          "text": "Eleven gaps found while preparing the case studies, including currency columns that skip numeric checks and an antonym spelling suggestion. Each has a reproducible example, a severity rating and acceptance criteria.",
           "ref": "dqc-defect-tracker.md"
         },
         {
@@ -924,7 +925,7 @@
       "detailSections": [
         {
           "title": "How it's built",
-          "body": "A Python and Streamlit application of about sixteen pages. The data layer combines the Lahman historical database (1871–2025) with 2026 market rankings (ADP), scikit-learn Random Forest projections and SciPy significance tests. Accounts and per-user cloud saves run on Supabase, with row-level-security containment; with no cloud configured the app runs as a single local user, which is how the screenshots here were captured. Live drafts share room state with snapshot ordering, so an older write can never overwrite newer picks, and auto-pick uses the same scoring path as the recommendations it explains. The AMI coach is a deterministic module that reads the open draft without changing it. Billing is a separate service (test mode), and a Next.js/TypeScript front end over a Python API is being prototyped. The app deploys from its dev branch to Streamlit Community Cloud and is backed by roughly 6,900 test functions (static count) plus signed-in browser walkthroughs."
+          "body": "A Python and Streamlit application of about sixteen pages. The data layer combines the Lahman historical database (1871–2025) with 2026 market rankings (ADP), scikit-learn Random Forest projections and SciPy significance tests. Accounts and per-user cloud saves run on Supabase with per-account access controls; with no cloud configured the app runs as a single local user, which is how the screenshots here were captured. Live drafts share room state with snapshot ordering, so an older write can never overwrite newer picks, and auto-pick uses the same scoring path as the recommendations it explains. The AMI coach is a deterministic module that reads the open draft without changing it. Billing is a separate service (test mode), and a Next.js/TypeScript front end over a Python API is being prototyped. The app deploys from its dev branch to Streamlit Community Cloud and is backed by roughly 6,900 test functions (static count) plus signed-in browser walkthroughs."
         },
         {
           "title": "How the draft recommendations work",
@@ -1205,7 +1206,7 @@
         "The League Discussion Room, chat improvements, countdown, Waiver Wire planned moves and Simulated Next Pick rebuild are not on the live app yet",
         "In-room trade acceptance has not been verified end to end in the browser; three-seat Shared drafts and a natural 60-second timer expiry are still to be verified",
         "Baseball AMI is rule-based (not a large language model), uses historical statistics rather than projections, and covers hitters only",
-        "No paid subscriptions: Stripe is in test mode and no features are paywalled",
+        "Subscriptions: billing runs in Stripe test mode, and no features are paywalled yet",
         "The automated suite is large but not all-green: comparisons are made against a baseline with known pre-existing failures"
       ],
       "evidence": [
@@ -1243,7 +1244,7 @@
       "keyFeatures": [
         "Key Cycling: practise a song or exercise through successive keys by semitone, whole tone or the circle of fourths, ascending or descending",
         "Instrument-aware transposition: concert vs written keys for B♭ and E♭ instruments, plus guitar shape mode with capo",
-        "Generated backing tracks (pop, rock, jazz swing, bossa nova, funk, ballad) and Style Jam grooves such as blues and Latin, at any tempo",
+        "Generated backing tracks (pop, rock, jazz swing, bossa nova, funk, ballad) with adjustable tempo, plus a Style Jam generator in development",
         "Practice missions: guide tones, enclosures, bebop lines, motif development and more",
         "AMI music coach: instrument-aware warmups, licks, guide-tone exercises and follow-ups, with notation"
       ],
@@ -1374,7 +1375,7 @@
           "items": [
             "About 120 curated song charts; Custom Progression Lab for your own songs",
             "Instrument selection: piano, guitar, bass, saxophones (alto, tenor, soprano, baritone), flute, trumpet, clarinet, voice. Concert vs written key for B♭ and E♭ instruments; guitar capo and shape mode",
-            "Beginner, intermediate and advanced levels; generated backing tracks at any tempo",
+            "Beginner, intermediate and advanced levels; generated backing tracks with adjustable tempo",
             "Improvisation practice missions with recording; Practice Log with \"Analyze My Practice\" report",
             "Composition Studio with rule-based chord suggestions and deterministic melody ideas; multitrack recording; karaoke setlists"
           ]
@@ -1387,7 +1388,6 @@
             "Interactive lead sheet and Live Follow-Along Player: bar and chord highlighted in time with the backing",
             "Practice Melody generator with notation, a library and handoff to Backing; comfortable registers per instrument and level",
             "Mission types: guide tones, chord tones, pentatonic, blues scale, chromatic approach, enclosures, bebop line, scale runs, rhythm study, motif development, resolution, tension and release, limited notes, arpeggios, interval patterns, thirds, fourths",
-            "Style Jam: bossa nova, jazz swing, blues, funk, pop, rock, neo soul, fusion, modal vamp, lo-fi and Latin, with mood and intensity controls",
             "<strong>AMI music coach</strong>: editable warmups (\"make it shorter\", \"change to fourths\"), adaptive lick cells, guide-tone and chord-span exercises, scales and arpeggios, easier/harder follow-ups, articulation and phrasing, note names by level. Fingering diagrams for sax, trumpet, clarinet and flute; sax technique and overtone studies; bass lines with bass TAB",
             "Guitar TAB for scale and arpeggio exercises; MIDI, MusicXML and hummed-audio melody import (monophonic) in Composition Studio; per-song private PDF storage (\"My Uploaded Melodies\") for viewing your own sheet music",
             "Durable multitrack project saves, mixer, count-in and export; Home page with recent practice"
@@ -1397,6 +1397,7 @@
           "status": "await",
           "heading": "On development branches, awaiting verification or merge",
           "items": [
+            "Style Jam / Jam Session Generator: jazz swing, Latin, blues, bossa nova, funk, pop, rock, neo soul, fusion, modal vamp and lo-fi grooves with mood and intensity controls. Being re-verified: an open issue can apply a Ballad groove or change the requested tempo for some styles",
             "AMI follow-ups: a fixed set of verified theory topics and modes, with an honest decline for unknown topics; a real-browser QA round on desktop and mobile (Dec 1, 2026)",
             "Multitrack placement, reopen sync and Clear All; catalog horn parts; Composition recording timing; Custom song activation hardening"
           ]
@@ -1490,7 +1491,7 @@
         "Composition Studio is rule-based (with optional AI lyric suggestions); it does not compose with AI",
         "Recorded instrument layers, horns, strings and Samba are experimental and off by default; karaoke has no pitch scoring",
         "Known open items include occasional Key Cycling acknowledgement delays under low memory and some catalog accuracy audits; the automated suite has pre-existing failures",
-        "No paid subscriptions: billing has only been rehearsed in staging"
+        "Subscriptions: billing has been rehearsed in staging and is not yet offered"
       ],
       "evidence": [
         "Matched regression comparison: 11,122 passed on both baseline and candidate, 0 new failures (Nov 15, 2026)",
@@ -1868,7 +1869,7 @@
           "status": "dev",
           "heading": "Recent (Nov 2026)",
           "items": [
-            "Per-account data isolation and a verified owner profile for admin tools (merged Nov 19, 2026; a related database migration is still a draft)",
+            "Per-account data isolation and verified-profile access for admin tools (Nov 19, 2026)",
             "Deduplicated activity events and exact Continue links into the Command Center",
             "Suite branding"
           ]
@@ -1876,14 +1877,14 @@
       ],
       "qaExamples": [
         {
-          "title": "Cross-account mixing",
-          "text": "Every account was clamped onto the owner workspace. A type check rejected Streamlit's session object, and the unit tests had missed it because they used plain dictionaries.",
-          "ref": "0aada56"
+          "title": "Account isolation verified",
+          "text": "Multi-account testing showed that saved work could appear under the wrong account. Fixed, covered by regression tests that use the real session handling, and re-verified with separate test accounts.",
+          "ref": "Nov 19, 2026"
         },
         {
-          "title": "Silent save skip",
-          "text": "Saves outside the owner workspace were skipped while reporting success.",
-          "ref": "0aada56"
+          "title": "Save results reported truthfully",
+          "text": "Some saves reported success when they had not completed; they now report their actual result.",
+          "ref": "Nov 19, 2026"
         },
         {
           "title": "Lost activity events",
@@ -2053,9 +2054,9 @@
           "ref": "c364955"
         },
         {
-          "title": "Identity",
-          "text": "Admin rights followed from an email address alone; they now require a bound, verified profile.",
-          "ref": "c364955"
+          "title": "Stronger identity checks",
+          "text": "Administrator tools now require a verified, bound account profile.",
+          "ref": "Nov 2026"
         }
       ]
     },
@@ -2402,7 +2403,7 @@
         },
         {
           "title": "Honest Scope",
-          "body": "Phase 1 uses curated demo narrative data — valuable for product framing, not claimed as precise forecasting."
+          "body": "Phase 1 uses curated demonstration data to illustrate scenarios rather than to forecast."
         }
       ],
       "screenshotFolder": "Future-Lens",
@@ -2831,7 +2832,7 @@
         "examples": [
           {
             "title": "Limitations found, reproduced and tracked",
-            "text": "Testing the checker the way a reviewer would turned up ten gaps, for example currency columns that skip numeric checks, and a spelling rule that suggests changing \"inactive\" to \"Active\". Each has a reproducible example, a severity and acceptance criteria.",
+            "text": "Testing the checker the way a reviewer would turned up eleven gaps, for example currency columns that skip numeric checks, and a spelling rule that suggests changing \"inactive\" to \"Active\". Each has a reproducible example, a severity and acceptance criteria.",
             "ref": "QA tracker DQC-001–010 · Dec 1, 2026"
           },
           {
@@ -2879,24 +2880,24 @@
         "focus": "Account isolation and data protection",
         "examples": [
           {
-            "title": "Cross-account data mixing",
-            "text": "Every signed-in account was being clamped onto the owner's workspace in Investment Explorer. A type check rejected Streamlit's session object, and a cache returned one user's ID to everyone. The unit tests had missed it because they used plain dictionaries.",
-            "ref": "0aada56 · Nov 19, 2026"
+            "title": "Account isolation verified",
+            "text": "Multi-account testing showed that saved work could appear under the wrong account. The defect was fixed, regression tests now exercise the real session handling, and the fix was re-verified with separate test accounts.",
+            "ref": "Investment Explorer · Nov 19, 2026"
           },
           {
-            "title": "Silent save failure",
-            "text": "Saves outside the owner workspace were skipped while still reporting success.",
-            "ref": "0aada56 · Nov 19, 2026"
+            "title": "Save results reported truthfully",
+            "text": "Some saves reported success when they had not completed. Saves now report their actual result, covered by regression tests.",
+            "ref": "Investment Explorer · Nov 19, 2026"
           },
           {
-            "title": "Identity by email substring",
-            "text": "Any email containing a particular name mapped to the owner profile, and admin rights followed from the email alone. Both now require a bound, verified profile.",
-            "ref": "28e727f, c364955 · Nov 2026"
+            "title": "Stronger identity checks",
+            "text": "Administrator tools now require a verified, bound account profile.",
+            "ref": "Investment Explorer, Command Center · Nov 2026"
           },
           {
-            "title": "Sign-in restorable from a copied URL",
-            "text": "A copied link could restore a sign-in. URL-based restore was disabled across the suite.",
-            "ref": "Nov 23, 2026 · all apps"
+            "title": "Session handling hardened",
+            "text": "Restoring a signed-in session from a shared link was removed across the suite.",
+            "ref": "All apps · Nov 23, 2026"
           }
         ]
       }
@@ -2935,7 +2936,7 @@
     ]
   },
   "founder": {
-    "intro": "<strong>How this supports the roles above:</strong> building these products is where I practise evaluation and QA every day, by specifying correct behaviour, judging AI-generated work against it, and documenting what fails. It is independent project work, not employment. Daniel AI Suite is my independent venture, from 2024 to the present. I'm its founder, product owner and lead reviewer. The software is built with AI assistance: I direct AI coding agents such as Claude Code and Codex, and I evaluate what they produce. I don't claim to have hand-written every line, and the work is far more than using AI tools: the problems, requirements, domain logic, priorities, quality bar and final decisions are mine.",
+    "intro": "<strong>How this supports the roles above:</strong> building these products is where I practise evaluation and QA every day: specifying correct behaviour, judging AI-generated work against it, and documenting what fails. Daniel AI Suite is my independent software venture (2024–present), where I am founder, product owner and lead reviewer. Development is AI-assisted: I direct AI coding agents such as Claude Code and Codex and evaluate what they produce, while the problems, requirements, domain logic, priorities, quality bar and final decisions are mine.",
     "areas": [
       {
         "title": "Product ownership & strategy",
@@ -2974,7 +2975,7 @@
         ]
       }
     ],
-    "note": "<strong>Business status, stated plainly:</strong> no paid subscriptions are live, and I don't claim revenue, customers or adoption. Billing has been built and rehearsed only in staging and sandbox environments. Daniel AI Suite is listed on my résumé as independent project work, separate from my employment history."
+    "note": "<strong>Product status:</strong> the products are in active development. Subscription billing has been built and tested in staging and sandbox environments and is not yet offered."
   },
   "suiteOrder": {
     "primary": [

@@ -12,7 +12,7 @@ The AI Data Quality Checker and the Robotics Lab both require a real Daniel AI S
 3. I drive the pages listed below and capture them.
 4. The temporary profile is deleted afterwards.
 
-This runs under the shared `C:\tmp\CLAUDE_HEAVY_JOB` lock, one app at a time, on port 8728, and only when Music AMI isn't using the lock and at least 4.5 GB of RAM is free.
+This runs under the shared machine's testing lock, one app at a time, on port 8728, and only when Music AMI isn't using the lock and at least 4.5 GB of RAM is free.
 
 ## Privacy rules for every capture
 

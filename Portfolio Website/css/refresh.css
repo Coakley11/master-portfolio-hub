@@ -10,12 +10,18 @@
   --status-proto: #a78bfa;
   --status-planned: #94a3b8;
   --focus: #fbbf24;
+  /* Contrast (WCAG AA): accent used as text needs >= 4.5:1 on the dark surfaces,
+     so it is one step lighter than the original #3b82f6 (4.3:1 -> 6.4:1 on --surface).
+     Solid fills behind white text use a deeper blue (3.7:1 -> 5.2:1). */
+  --accent: #60a5fa;
+  --accent-fill: #2563eb;
+  --accent-fill-hover: #1d4ed8;
 }
 
 /* Accessibility ----------------------------------------------------------- */
 .skip-link {
   position: absolute; left: -9999px; top: 0.5rem; z-index: 300;
-  background: var(--accent); color: #fff; padding: 0.5rem 0.9rem; border-radius: 8px;
+  background: var(--accent-fill); color: #fff; padding: 0.5rem 0.9rem; border-radius: 8px;
 }
 .skip-link:focus { left: 0.75rem; }
 a:focus-visible, button:focus-visible, summary:focus-visible {
@@ -31,9 +37,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   border-radius: 8px; padding: 0.35rem 0.7rem; font: inherit; font-size: 0.9rem; cursor: pointer;
 }
 .nav-links a.nav-cta {
-  color: #fff; background: var(--accent); padding: 0.3rem 0.75rem; border-radius: 999px;
+  color: #fff; background: var(--accent-fill); padding: 0.3rem 0.75rem; border-radius: 999px;
 }
-.nav-links a.nav-cta:hover { background: #2563eb; }
+.nav-links a.nav-cta:hover { background: var(--accent-fill-hover); }
+.btn-primary, .copy-btn { background: var(--accent-fill); color: #fff; }
+.btn-primary:hover, .copy-btn:hover { background: var(--accent-fill-hover); }
+.diff-intermediate { color: #93c5fd; }
+.diff-hard { color: #fbbf24; }
+.diff-advanced { color: #fca5a5; }
 @media (max-width: 860px) {
   .header-inner { flex-wrap: wrap; gap: 0.5rem; }
   .nav-toggle { display: inline-block; }
@@ -160,7 +171,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .step::before {
   counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0.1rem;
   width: 2.1rem; height: 2.1rem; border-radius: 50%; display: grid; place-items: center;
-  background: var(--accent); color: #fff; font-weight: 700;
+  background: var(--accent-fill); color: #fff; font-weight: 700;
 }
 .step h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
 .step > p { color: var(--muted); margin-bottom: 0.6rem; }

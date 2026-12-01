@@ -26,7 +26,7 @@ PROJECTS = ["daniel-ai-data-quality-checker", "baseball-stat-app", "ai-music-pra
 PAGES = {
     "index.html": ["Daniel Cohen", "15–20 hours", "Roles I'm Seeking", "AI Data Quality Checker", "Quality Assurance", "Daniel AI Suite", "Founder", "Résumé (PDF)"],
     "evaluation.html": ["Case Study A", "Case Study B", "Portfolio demonstration", "Definite error", "Reviewer decision", "sign test"],
-    "qa.html": ["Real examples, by product", "Bobby Witt", "Ebmaj7", "Cross-account data mixing"],
+    "qa.html": ["Real examples, by product", "Bobby Witt", "Ebmaj7", "Account isolation verified"],
     "resume.html": [], "resume-preview.html": ["Montfort"], "career-profile.html": ["Founder of Daniel AI Suite"],
     "executive-summary.html": ["15–20"], "contact.html": ["Send email", "Roles I'm seeking"], "sql-excel.html": [],
 }

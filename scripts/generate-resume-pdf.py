@@ -91,8 +91,8 @@ PROJECTS = [
      "Spreadsheet QA: scans CSV/Excel files across nine categories (duplicates, missing, invalid, inconsistent, "
      "cross-column) with severity levels and plain-English explanations. AI evaluation: 22 rubric check types, a Model A "
      "vs B sign test, and a human review queue with exported decisions and notes. Defect investigation and verification: "
-     "reproduced and documented 11 of the tool's own limitations, including a floating-point error that lets borderline "
-     "scores skip human review, with severity ratings and acceptance criteria; verified the rule engine against reviewed "
+     "reproduced and documented 11 of the tool's own limitations, including a floating-point error affecting "
+     "review-boundary classification, with severity ratings and acceptance criteria; verified the rule engine against reviewed "
      "regression fixtures."),
     ("Baseball Explorer", "Python, Streamlit, scikit-learn, Supabase",
      "Fantasy baseball decision support: explainable Decision Score draft engine, Random Forest projections with holdout "
@@ -110,7 +110,7 @@ ADDITIONAL = [
     ("SQL & Excel workbooks", "Excel, SQL",
      "Practice workbooks with PivotTables, KPI dashboards, and structured SQL queries across finance, insurance, credit "
      "risk, and sports data, including an AI-evaluation practice workbook (150-row dataset, prompt rating, pairwise "
-     "comparison) — independent practice, not paid evaluation work."),
+     "comparison)."),
 ]
 
 SKILLS = [

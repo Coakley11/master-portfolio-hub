@@ -97,7 +97,7 @@ function renderProject(project) {
         ${transferHtml(project.transferable)}
         ${project.limitations && project.limitations.length ? `
         <div class="detail-block">
-          <h3>Known limitations &amp; what this page does not claim</h3>
+          <h3>Current limitations</h3>
           ${list(project.limitations)}
         </div>` : ''}
       </div>

@@ -44,15 +44,6 @@
           "hero": false,
           "deployPath": "assets/screenshots/Applied-Math/04-explore-math-idea.png",
           "status": "published"
-        },
-        {
-          "filename": "05-command-center.png",
-          "page": "Command Center",
-          "demonstrates": "Command Center",
-          "priority": "P1",
-          "hero": false,
-          "deployPath": "assets/screenshots/Applied-Math/05-command-center.png",
-          "status": "published"
         }
       ]
     },
@@ -174,24 +165,6 @@
           "priority": "P1",
           "hero": false,
           "deployPath": "assets/screenshots/Command-Center/homepage-continue.png",
-          "status": "published"
-        },
-        {
-          "filename": "resume-music.png",
-          "page": "Resume Music",
-          "demonstrates": "Resume Music",
-          "priority": "P1",
-          "hero": false,
-          "deployPath": "assets/screenshots/Command-Center/resume-music.png",
-          "status": "published"
-        },
-        {
-          "filename": "workspace-account.png",
-          "page": "Workspace Account",
-          "demonstrates": "Workspace Account",
-          "priority": "P1",
-          "hero": false,
-          "deployPath": "assets/screenshots/Command-Center/workspace-account.png",
           "status": "published"
         }
       ]

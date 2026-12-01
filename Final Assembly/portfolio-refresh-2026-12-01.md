@@ -62,7 +62,7 @@ Status vocabulary, used consistently: **Live · verified**, **In development bui
 - **Robotics Lab:** the whole project is new to the portfolio. It includes the MuJoCo humanoid (11 joints, 22 sensors), missions, cameras, the Virtual Human Lab and a safety gate.
 - **Suite:**
   - Account-isolation and identity fixes.
-  - URL sign-in restore disabled.
+  - Session restoration from shared links removed.
   - An eight-app directory and meaningful-activity tracking in the Command Center.
   - The approved logo system.
 
@@ -73,7 +73,7 @@ All screenshots live in `Portfolio Website/assets/screenshots/`, with copies arc
 | Set | Source | Notes |
 |---|---|---|
 | Baseball 01–06 | **Fresh capture, Dec 1**: `git archive origin/dev`, run locally in credential-free local mode (no sign-in, no cloud), normal visitor UI | Draft Assistant, ML projections, Compare Players, trend statistics, Draft Lab, Leaderboards |
-| Baseball 07 | QA evidence, Nov 29 signed-in verification (`C:\tmp\bb-qa-evidence\baseball-20261129\shared-final`) | Phone, Shared draft lobby; synthetic QA accounts only |
+| Baseball 07 | QA evidence from the Nov 29 signed-in verification run (local evidence folder) | Phone, Shared draft lobby; synthetic QA accounts only |
 | Baseball 08–10 | QA evidence, Nov 30 – Dec 1 (`ami6-2`, `mp3-9`), cropped to the main panel | AMI coach; League Discussion Room and trades. Badged "Development preview · awaiting verification"; captions note the QA test session |
 | Music 01–05 | **Fresh capture, Dec 1**: `git archive origin/dev` @ 06142cd1, run locally in open-access mode with an isolated data directory | Song card, Key Cycling (circle of fourths), written-key cycling for alto sax, AMI guide-tone exercise with notation, AMI declining a request it can't spell correctly |
 | Music 06–07 | Existing July 2026 production captures | Composition Studio, Multitrack; captions dated |
@@ -139,13 +139,23 @@ AMI's guide-tone exercise was checked musically. The B♭ chord's 3rd and 7th ar
 
 - **"How it's built" sections** added for Baseball, Music, Data Quality Checker and Robotics: data layers, state ownership, deterministic AI design, persistence, safety interfaces and verification approach.
 - **Founder-to-roles bridge** added on the homepage. Founder work is presented as the evidence base for the evaluation and QA roles, and is explicitly not employment.
-- **Candidate résumé**: one factual addition (the 10 documented limitations). Re-audited, with no customer, revenue, adoption or employment claims. Public PDF untouched.
+- **Candidate résumé**: one factual addition (the documented limitations, now 11). Re-audited, with no customer, revenue, adoption or employment claims.
 - **New documents:** `QA Trackers/dqc-defect-tracker.md`, `Final Assembly/screenshot-capture-plan-2026-12.md`, `Final Assembly/publication-checklist-2026-12.md`.
+
+## 8b. Final refinements before publication (Dec 1, third checkpoint)
+
+- **Wording:** defensive or repeated phrasing removed (for example "I don't claim…", repeated "not employment"). Transparency about AI-assisted development, product maturity and billing is kept, stated positively.
+- **Contrast:** WCAG AA across 20 pages at desktop and mobile. Text accent `#60a5fa`, solid fills `#2563eb`; no layout change. 0 failures.
+- **Music Style Jam:** listed as *Awaiting verification*, with the open groove and tempo issue stated, and not described as verified.
+- **Security wording:** examples are described by outcome only (account isolation verified, save results reported truthfully, stronger identity checks, session handling hardened).
+- **Screenshot privacy audit:** four images with a sign-in email or workspace profile were removed from the site and the archive, 11 older images were cropped and two blurred. See the publication checklist, section B, including the note that the removed images are already in production and the repository history.
+- **Résumé v5 approved:** "a floating-point error affecting review-boundary classification", plus the same wording on the site. Published to the branch's `assets/docs/daniel-cohen-resume.pdf`. Site and résumé both cite 11 limitations; DQC-011 is shown on the site as a Low, fail-safe message issue.
+- **Rollback point:** local tag `portfolio-prod-pre-refresh-2026-12` at `6b37966`.
 
 ## 9. Reviewing and deploying
 
 ```powershell
-cd "C:\Users\danie\Documents\Analytics_Portfolio\portfolio-refresh-wt\Portfolio Website"
+cd "Portfolio Website"   # from the worktree root
 python -m http.server 9890 --bind 127.0.0.1   # then open http://127.0.0.1:9890/
 ```
 
