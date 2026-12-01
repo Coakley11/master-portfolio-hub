@@ -841,7 +841,7 @@
         "10 limitations documented with reproducible examples and acceptance criteria",
         "79 tests passed (Nov 22, 2026)"
       ],
-      "screenshotNote": "The app requires an account sign-in, and interface screenshots haven't been captured yet. The images here are rendered from the checker's real engine output on bundled synthetic files. Full tables are on the <a href=\"evaluation.html\">case-study page</a>.",
+      "screenshotNote": "Interface screenshots from a signed-in local session of the development build (commit 7bcc444) on Dec 1, 2026, with Local-Only Processing Mode on and only the synthetic sample files that ship with the app. The account sidebar is cropped out. The worked case-study tables are on the <a href=\"evaluation.html\">AI Evaluation &amp; Data Quality</a> page.",
       "recruiterTakeaway": "Directly demonstrates the work of AI evaluators, data-quality analysts and spreadsheet QA specialists.",
       "skills": [
         "Data validation",
@@ -852,35 +852,67 @@
       ],
       "screenshots": [
         {
-          "src": "assets/screenshots/Data-Quality/01-case-a-findings-by-severity.png",
-          "title": "Case A: findings ranked by severity",
+          "src": "assets/screenshots/Data-Quality/01-scan-quality-report.png",
+          "title": "Automatic scan: data preview and quality report",
           "status": "dev",
-          "badge": "Portfolio demonstration · synthetic data",
-          "caption": "The checker's real scan output on a synthetic customer file: 14 findings from 33 checks, each with a severity, an explanation and a suggested action. Rendered from engine output; not an app screenshot."
+          "caption": "The fictional order sample (7 records) scanned locally: 10 findings across 4 records, with 3 passing the checks performed. Signed-in local session, Local-Only mode, Dec 1, 2026."
         },
         {
-          "src": "assets/screenshots/Data-Quality/02-case-a-what-automation-missed.png",
-          "title": "Case A: what the automation missed",
+          "src": "assets/screenshots/Data-Quality/02-finding-explanations.png",
+          "title": "Findings explained per record",
           "status": "dev",
-          "badge": "Portfolio demonstration · synthetic data",
-          "caption": "Eight values a reviewer still questions. Each was verified to have no matching engine finding, and their root cause is traced to a column-profiling assumption."
+          "caption": "Each finding says why it was flagged and what to do (\"Possible duplicate order\", \"Invalid email\"), with its certainty level."
         },
         {
-          "src": "assets/screenshots/Data-Quality/03-case-b-false-failures-caught.png",
-          "title": "Case B: false failures caught in the rubric",
+          "src": "assets/screenshots/Data-Quality/03-original-record-compare.png",
+          "title": "Original record, side by side",
           "status": "dev",
-          "badge": "Portfolio demonstration · synthetic data",
-          "caption": "Default exact-match scoring failed two correct answers; the rubric was corrected per question type before results were accepted."
+          "caption": "View Original Record compares the flagged row with the matching row and highlights the fields to review. Values are never changed."
         },
         {
-          "src": "assets/screenshots/Data-Quality/04-case-b-review-decisions.png",
-          "title": "Case B: human review decisions",
+          "src": "assets/screenshots/Data-Quality/04-business-rules-builder.png",
+          "title": "Business-rules builder",
           "status": "dev",
-          "badge": "Portfolio demonstration · synthetic data",
-          "caption": "Ambiguous items resolved by hand, with written reasoning and the error type named. These decisions were entered for this demonstration."
+          "caption": "Per-column required, unique, type, allowed values and ranges, plus cross-column rules such as paid ≤ total and ordered_on ≤ shipped_on."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/05-cleaning-proposals.png",
+          "title": "Data Cleaning: proposed changes",
+          "status": "await",
+          "caption": "Messy customer records (synthetic): 14 proposed cell changes. Safe formatting fixes are pre-approved; judgement calls such as \"N/A\" → blank stay unticked until a person approves them."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/06-cleaning-flagged-issues.png",
+          "title": "Data Cleaning: issues flagged, not changed",
+          "status": "await",
+          "caption": "Ambiguous dates, an impossible date, a likely email-domain typo (gmial.com) and invalid emails are left for a person, with the reason for each."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/07-reconciliation-result.png",
+          "title": "Reconciliation of two ledgers",
+          "status": "await",
+          "caption": "Synthetic invoice ledger against bank payments: 5 matched, 1 missing on each side, 2 value mismatches, a repeated key reported rather than guessed, and a $0.01 difference accepted within tolerance."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/08-ai-evaluation-results.png",
+          "title": "AI response evaluation results",
+          "status": "dev",
+          "caption": "Eight synthetic prompts, two models, default settings: pass / fail / needs-review per response, failed checks, and a sign test with its own caveat. Q5 and Q6 show the exact-match false failures documented in Case Study B (DQC-002)."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/09-ai-evaluation-review-queue.png",
+          "title": "Human review queue with decisions and notes",
+          "status": "dev",
+          "caption": "Rubric items that can't be checked mechanically go to a person. Demonstration decisions (pass / fail) and notes, entered in the app, override the automatic status in the exports."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/10-analysis-key-findings.png",
+          "title": "Analysis: plain-language findings",
+          "status": "await",
+          "caption": "240 synthetic sales records profiled: skew, missing cells, IQR outliers, and a strong correlation reported with the reminder that correlation does not show causation."
         }
       ],
-      "heroScreenshot": "01-case-a-findings-by-severity.png"
+      "heroScreenshot": "01-scan-quality-report.png"
     },
     {
       "id": "baseball-stat-app",

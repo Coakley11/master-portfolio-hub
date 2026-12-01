@@ -127,7 +127,7 @@
       document.getElementById('eval-status').innerHTML = `${P.statusBadge(dq.statusKey, dq.statusLabel)}<span class="tech-tag">Private repository</span><span class="tech-tag">Synthetic data only</span>`;
       document.getElementById('dq-intro').innerHTML = dq.executiveSummary;
       document.getElementById('provenance').innerHTML =
-        `<strong>How these tables were produced:</strong> they show the real output of the checker's scan, cleaning and evaluation engines (dev branch, commit <code>${esc(cs.caseA.source.commit)}</code>, ${esc(cs.caseA.source.date)}), run on sample files that ship with the repository. They are rendered here as tables, not as app screenshots, because the app requires an account sign-in.`;
+        `<strong>How these tables were produced:</strong> they show the real output of the checker's scan, cleaning and evaluation engines (dev branch, commit <code>${esc(cs.caseA.source.commit)}</code>, ${esc(cs.caseA.source.date)}), run on sample files that ship with the repository. They are rendered here as tables; screenshots of the app itself, from a signed-in local session with the same synthetic files, are on the <a href=\"project.html?id=daniel-ai-data-quality-checker\">project page</a>.`;
       document.querySelector('#role-map tbody').innerHTML = dq.roleMap.map(r => `<tr><td><strong>${esc(r.duty)}</strong></td><td>${r.where}</td></tr>`).join('');
       document.getElementById('case-a-steps').innerHTML = caseA(cs.caseA);
       document.getElementById('case-b-steps').innerHTML = caseB(cs.caseB);

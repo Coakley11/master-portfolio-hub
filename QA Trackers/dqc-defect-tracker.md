@@ -27,6 +27,7 @@
 | DQC-008 | Scan · text | Misspelled rare category label missed | Low |
 | DQC-009 | Scan vs cleaning | Placeholder tokens (`N/A`) treated inconsistently | Medium |
 | DQC-010 | Scan · text | Spelling rule suggests an antonym (`inactive` → `Active`) | **High** |
+| DQC-011 | Sign-in | Configuration error shown as a credentials problem; cause not logged | Low (added Dec 1) |
 
 ---
 
@@ -159,6 +160,27 @@
   1. `inactive`, `unpaid`, `nonactive` and `disabled` are never suggested to become their antonym.
   2. DQC-008's `Inactve` → `inactive` suggestion still works once DQC-008 is fixed.
 
+
+### DQC-011 — Configuration error shown as a credentials problem; cause not logged
+- **Severity:** Low. No wrong data result, but it cost a diagnosis cycle and could send a user to reset a password that isn't the problem.
+- **Found:** 2026-12-01, during the portfolio screenshot session. The local copy had blank sign-in settings.
+- **Where:** `app.py` `enter_suite()` wraps `suite_login()` in a bare `except Exception:` that only sets `_login_error`. The form then shows a fixed message.
+- **Expected:**
+  - Configuration failures (missing or invalid URL or key, privileged key) are distinguishable from authentication failures (wrong email or password, unconfirmed account) and from network errors. Show a safe, specific message, for example "Sign-in is not configured on this server".
+  - The cause is logged on the server without credentials, tokens or keys.
+  - No information that helps account enumeration is revealed.
+- **Actual:** With empty `[suite_activity]` settings, `auth_configuration()` raises "Suite authentication is not configured." before any network call. The user sees "Unable to sign in. Check your credentials and Suite authentication configuration. No access was granted." and the server log is empty.
+- **Example:** Run the app with the template `secrets.toml` (blank values) and submit any email and password.
+- **Proposed improvement:**
+  - Catch the configuration `ValueError`s separately, and show a "not configured" message only to the operator.
+  - Log the exception class and a redacted reason with `logging`.
+  - Keep a single generic message for credential failures.
+- **Acceptance criteria:**
+  1. Blank or invalid settings produce a distinct "not configured" message and a server log line, with no secret values.
+  2. Wrong credentials still produce one generic message that doesn't say whether the email exists.
+  3. Tests cover the configuration-error, credential-error and network-error paths.
+- **Resolution of the triggering incident (configuration, not code):** On owner approval (Option A), the local `.streamlit/secrets.toml` was given the shared Suite project's URL and public publishable key, for authentication only, copied from the Robotics Lab's local configuration without displaying them. The file is git-ignored, and the cloud library stays disabled.
+
 ---
 
 ## Other discrepancies noted (by design or documentation)
@@ -169,4 +191,4 @@
 
 ## Verification of this tracker
 
-Every *Actual* statement above was produced by `scripts/dqc-defect-repro.py` against commit `7bcc444`. Run on 2026-12-01: **10 of 10 cases reproduce.** The DQC-001 impact sweep is part of the script's output. Re-run it after each fix; a fixed case prints `FIXED`.
+Every *Actual* statement above was produced by `scripts/dqc-defect-repro.py` against commit `7bcc444`. Run on 2026-12-01: **11 of 11 cases reproduce** (DQC-011 added the same day). The DQC-001 impact sweep is part of the script's output. Re-run it after each fix; a fixed case prints `FIXED`.

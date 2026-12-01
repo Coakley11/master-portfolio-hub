@@ -113,6 +113,26 @@ def main() -> int:
     case("DQC-010", "Spelling rule suggests an antonym: correctly spelled 'inactive' → 'Active'", bool(wrong),
          f"record 5 status: {[(i['value'], i['suggestion']) for i in wrong]}")
 
+    # DQC-011 — sign-in shows a credentials message for a configuration error, and logs nothing
+    import inspect
+    import re as _re
+    try:
+        from src.access import auth_configuration
+        auth_configuration({})
+        cfg_error = None
+    except ValueError as exc:
+        cfg_error = str(exc)
+    app_src = (dqc / "app.py").read_text(encoding="utf-8")
+    h0 = app_src.index("def enter_suite")
+    handler = app_src[h0:app_src.index("identity = st.session_state.get('_identity')", h0)]
+    swallows = "except Exception:" in handler and not _re.search(r"\blogging\.|\blogger\.|\bprint\(|\.exception\(|\bst\.exception\(",
+                                                                    handler.split("except Exception:")[1])
+    generic = "Check your credentials and Suite authentication configuration" in app_src
+    case("DQC-011", "Unconfigured sign-in reported as a credentials problem; cause not logged",
+         bool(cfg_error) and swallows and generic,
+         f"auth_configuration with empty settings raises {cfg_error!r}; enter_suite catches every exception without logging; "
+         f"the user sees 'Unable to sign in. Check your credentials and Suite authentication configuration.'")
+
     still = sum(1 for _, r in results if r)
     print(f"{still} of {len(results)} cases still reproduce at {commit}.")
     return still
