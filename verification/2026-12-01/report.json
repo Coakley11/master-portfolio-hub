@@ -76,7 +76,7 @@
   "broken_images": [],
   "overflow_px": 0,
   "missing_text": [],
-  "images": 5,
+  "images": 11,
   "ok": true
  },
  "desktop:project.html?id=baseball-stat-app": {
@@ -220,7 +220,7 @@
   "broken_images": [],
   "overflow_px": 0,
   "missing_text": [],
-  "images": 5,
+  "images": 11,
   "ok": true
  },
  "mobile:project.html?id=baseball-stat-app": {

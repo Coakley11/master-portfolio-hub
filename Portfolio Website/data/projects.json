@@ -626,7 +626,7 @@
             "label": "evaluation check types"
           },
           {
-            "value": "10",
+            "value": "11",
             "label": "limitations documented with acceptance criteria"
           }
         ],
@@ -838,7 +838,7 @@
       "evidence": [
         "Engine output reproduced for the case studies from the dev branch (commit 7bcc444, Nov 29, 2026)",
         "Regression fixture reproduces its reviewed expected output (18 findings; 0 on the clean file), re-verified Dec 1, 2026",
-        "10 limitations documented with reproducible examples and acceptance criteria",
+        "11 limitations documented with reproducible examples and acceptance criteria (DQC-001–011)",
         "79 tests passed (Nov 22, 2026)"
       ],
       "screenshotNote": "Interface screenshots from a signed-in local session of the development build (commit 7bcc444) on Dec 1, 2026, with Local-Only Processing Mode on and only the synthetic sample files that ship with the app. The account sidebar is cropped out. The worked case-study tables are on the <a href=\"evaluation.html\">AI Evaluation &amp; Data Quality</a> page.",
