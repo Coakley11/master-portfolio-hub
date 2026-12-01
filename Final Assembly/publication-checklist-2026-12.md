@@ -29,7 +29,7 @@ See `screenshot-capture-plan-2026-12.md` for exact pages, file names and labels.
 
 - [ ] AI Data Quality Checker interface: 8–10 shots (needs your sign-in).
 - [ ] Robotics Lab interface: 6–8 shots (needs your sign-in and a visible browser for WebGL).
-- [ ] Music lead sheet during backing-track playback: 1–3 shots (local mode; needs audio playback).
+- [x] Music lead sheet during backing-track playback: **captured Dec 1, 2026** (`Music/08-lead-sheet-follow.png`, two moments 6 s apart, labelled Development preview).
 - [ ] Optional, once merged upstream:
   - Baseball League Discussion Room from `dev` (replacing the QA-session crops);
   - Waiver Wire planned moves;

@@ -1288,6 +1288,12 @@
           "caption": "Alto saxophone with written charts on: the band sounds B♭ major (concert pitch) while the player reads G major, and the next written key is C (sounding E♭)."
         },
         {
+          "src": "assets/screenshots/Music/08-lead-sheet-follow.png",
+          "title": "Lead sheet synchronized with the backing track",
+          "status": "dev",
+          "caption": "Two moments six seconds apart during playback: the highlighted bar and the Now Playing / Current Chord / Bar / Next Chord readout advance with the audio (bar 5 → bar 8)."
+        },
+        {
           "src": "assets/screenshots/Music/04-ami-guide-tone-exercise.png",
           "title": "AMI guide-tone exercise with notation",
           "status": "dev",
