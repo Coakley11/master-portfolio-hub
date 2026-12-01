@@ -1,12 +1,12 @@
 # Master Portfolio Hub
 
-**Daniel Cohen — Quantitative Analytics & AI Portfolio**
+**Daniel Cohen — AI Quality Evaluation · Data Quality & Analytics · Product Management · Founder of Daniel AI Suite**
 
-Professional portfolio workspace — Quantitative Analytics, AI & Data. Open to remote part-time, contract, project-based, and flexible analytical work (quantitative/data analysis, Excel and SQL, AI evaluation, data validation).
+Professional portfolio workspace. Available for remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality assurance, spreadsheet QA, and data/statistical analysis.
 
-> Decision-support applications · Statistics · Finance · SQL · AI-assisted product development
+**Latest refresh (2026-12-01):** recruiter-first homepage, AI Evaluation & Data Quality case studies (`evaluation.html`), QA & Verification page (`qa.html`), status-labelled project pages, and new Baseball, Music, Data Quality Checker and Robotics visuals. See `Final Assembly/portfolio-refresh-2026-12-01.md` for provenance, verification results and open decisions.
 
-**Latest refresh (2026-07-15):** Portfolio Website uses the numbered canonical screenshot set for all seven apps. See `Final Assembly/portfolio-refresh-audit-2026-07-15.md`.
+Checks: `python scripts/validate-positioning.py` · `python scripts/check-links.py` · `python scripts/verify-site-browser.py` (with the site served on port 9890). Case-study data: `python scripts/build-dqc-case-studies.py <checker clone>`.
 
 ---
 
@@ -82,6 +82,7 @@ Original repos remain in `Documents\GitHub` — untouched.
 - https://github.com/Coakley11/ai-music-practice-coach
 - https://github.com/Coakley11/future-lens-ai-transition-simulator
 - https://github.com/Coakley11/daniel-ai-command-center
+- `daniel-ai-data-quality-checker` and `daniel-ai-robotics` are **private**; the site shows no GitHub links for them.
 
 ---
 

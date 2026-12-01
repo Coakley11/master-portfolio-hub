@@ -1,7 +1,6 @@
 const DATA_PATH = 'data/projects.json';
-const MANIFEST_PATH = 'assets/screenshots/screenshot-manifest.json';
-
-let screenshotManifest = null;
+const P = window.Portfolio;
+const esc = P.esc;
 
 async function loadData() {
   const res = await fetch(DATA_PATH);
@@ -9,265 +8,83 @@ async function loadData() {
   return res.json();
 }
 
-async function loadManifest() {
-  try {
-    const res = await fetch(MANIFEST_PATH);
-    if (!res.ok) return null;
-    return res.json();
-  } catch {
-    return null;
-  }
-}
-
-function tierBadge(tier) {
-  const labels = { 1: 'Tier 1 — Anchor', 2: 'Tier 2', 3: 'Tier 3' };
-  return `<span class="tier-badge tier-${tier}">${labels[tier] || 'Project'}</span>`;
-}
-
 function techTags(technologies) {
-  return (technologies || []).map(t => `<span class="tech-tag">${t}</span>`).join('');
-}
-
-function screenshotPlaceholder(name, hint) {
-  const sub = hint ? `<div class="screenshot-hint">${hint}</div>` : '';
-  return `<div class="screenshot-placeholder">Screenshot: ${name}${sub}</div>`;
-}
-
-function humanizeScreenshotName(filename) {
-  const stem = (filename || '').replace(/\.png$/i, '');
-  return stem
-    .replace(/^\d+-/, '')
-    .replace(/[-_]+/g, ' ')
-    .replace(/\b\w/g, (c) => c.toUpperCase());
-}
-
-function escapeAttr(value) {
-  return String(value || '')
-    .replace(/&/g, '&amp;')
-    .replace(/"/g, '&quot;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
-}
-
-function galleryItemsFromShots(shots, title) {
-  return (shots || []).map((src) => {
-    const fname = src.split('/').pop() || 'screenshot.png';
-    const caption = humanizeScreenshotName(fname);
-    return {
-      src,
-      caption,
-      alt: `${title} — ${caption}`
-    };
-  });
-}
-
-function registerScreenshotGallery(galleryId, items) {
-  if (window.PortfolioLightbox && galleryId && items && items.length) {
-    window.PortfolioLightbox.registerGallery(galleryId, items);
-  }
-}
-
-function screenshotImg(src, alt, label, galleryId, index) {
-  const fname = src.split('/').pop() || 'screenshot.png';
-  const caption = label || humanizeScreenshotName(fname);
-  const cap = caption ? `<figcaption class="screenshot-caption">${caption}</figcaption>` : '';
-  const openAttrs = galleryId != null
-    ? `data-lightbox-open data-lightbox-gallery="${escapeAttr(galleryId)}" data-lightbox-index="${Number(index) || 0}"`
-    : 'disabled';
-  return `
-    <figure class="screenshot-figure">
-      <button type="button" class="screenshot-trigger" ${openAttrs}
-        aria-label="Enlarge screenshot: ${escapeAttr(caption)}">
-        <img src="${src}" alt="${escapeAttr(alt)}" class="screenshot-img" loading="lazy"
-          onerror="this.classList.add('screenshot-img--missing');this.nextElementSibling?.classList.add('screenshot-missing--show')">
-        <span class="screenshot-missing">Add file: <code>${escapeAttr(fname)}</code><br><span>Drop into <code>assets/screenshots/</code> — see Screenshots/HOW_TO_CAPTURE.md</span></span>
-        <span class="screenshot-zoom-hint" aria-hidden="true">Expand</span>
-      </button>
-      ${cap}
-    </figure>`;
-}
-
-function heroScreenshot(project) {
-  const shots = project.screenshots || [];
-  if (!shots.length) {
-    const hint = project.heroScreenshot
-      ? `Expected: assets/screenshots/${project.screenshotFolder}/${project.heroScreenshot}`
-      : '';
-    return screenshotPlaceholder(project.displayName || project.name, hint);
-  }
-  const title = project.displayName || project.name;
-  const hero = shots[0];
-  const label = humanizeScreenshotName(project.heroScreenshot || hero.split('/').pop());
-  registerScreenshotGallery(project.id, galleryItemsFromShots(shots, title));
-  return screenshotImg(hero, title, label, project.id, 0);
-}
-
-function renderScreenshotGallery(project) {
-  const shots = project.screenshots || [];
-  if (!shots.length) {
-    const hint = project.heroScreenshot
-      ? `Expected: assets/screenshots/${project.screenshotFolder}/${project.heroScreenshot}`
-      : '';
-    return screenshotPlaceholder(project.name, hint);
-  }
-
-  const hero = shots[0];
-  const title = project.displayName || project.name;
-  registerScreenshotGallery(project.id, galleryItemsFromShots(shots, title));
-  let html = screenshotImg(hero, title, humanizeScreenshotName(project.heroScreenshot || hero.split('/').pop()), project.id, 0);
-
-  if (shots.length > 1) {
-    html += `<div class="screenshot-thumbs">`;
-    shots.slice(1, 5).forEach((src, i) => {
-      const fname = src.split('/').pop() || `view-${i + 2}`;
-      html += screenshotImg(src, `${title} — ${humanizeScreenshotName(fname)}`, humanizeScreenshotName(fname), project.id, i + 1);
-    });
-    html += `</div>`;
-  }
-  return html;
-}
-
-function liveAppButton(project) {
-  if (project.liveUrl) {
-    return `<a href="${project.liveUrl}" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live App</a>`;
-  }
-  return `<span class="btn btn-sm btn-disabled" title="Add liveUrl in projects.json after Streamlit deploy">Live App</span>`;
-}
-
-function showcaseCard(project) {
-  const features = (project.keyFeatures || []).slice(0, 5)
-    .map(f => `<li>${f}</li>`).join('');
-  const title = project.displayName || project.name;
-  const pf = project.analyticalFraming;
-  const productWhy = pf
-    ? `<p class="showcase-value"><strong>Why it matters:</strong> ${pf.whyItMatters}</p>`
-    : `<p class="showcase-value"><strong>Business value:</strong> ${project.businessValue}</p>`;
-  return `
-    <article class="showcase-card" id="${project.id}">
-      ${heroScreenshot(project)}
-      <div class="showcase-body">
-        <h3>${title}</h3>
-        <p class="showcase-oneliner">${project.oneLiner || project.purpose}</p>
-        ${productWhy}
-        <ul class="feature-list">${features}</ul>
-        ${project.capabilityTags?.length ? `<div class="capability-tags">${capabilityTags(project.capabilityTags)}</div>` : ''}
-        <div class="tech-tags">${techTags(project.technologies)}</div>
-        <div class="showcase-actions">
-          ${liveAppButton(project)}
-          <a href="${project.github}" class="btn btn-outline btn-sm" target="_blank" rel="noopener">GitHub</a>
-          <a href="project.html?id=${project.id}" class="btn btn-secondary btn-sm">Details</a>
-        </div>
-      </div>
-    </article>`;
-}
-
-function projectCard(project) {
-  return `
-    <article class="project-card" id="${project.id}">
-      ${tierBadge(project.tier)}
-      ${renderScreenshotGallery(project)}
-      <h3>${project.displayName || project.name}</h3>
-      <div class="status">${project.status}</div>
-      <p class="desc">${project.executiveSummary}</p>
-      <div class="takeaway"><strong>Recruiter takeaway:</strong> ${project.recruiterTakeaway}</div>
-      ${project.capabilityTags?.length ? `<div class="capability-tags">${capabilityTags(project.capabilityTags)}</div>` : ''}
-      <div class="tech-tags">${techTags(project.technologies)}</div>
-      <div class="readiness">Portfolio Readiness: ${project.readiness}/10</div>
-      <div class="card-links">
-        <a href="${project.github}" target="_blank" rel="noopener">GitHub</a>
-        <a href="${project.readme}" target="_blank" rel="noopener">README</a>
-        ${project.featured ? `<a href="project.html?id=${project.id}">Details</a>` : ''}
-      </div>
-    </article>`;
-}
-
-const SQL_EXCEL_GALLERY_ID = 'sql-excel-gallery';
-const SQL_EXCEL_SCREENSHOTS = [
-  {
-    id: 'ai-evaluator-analytics',
-    src: 'assets/screenshots/SQL-Excel/sql-excel-ai-evaluator-dashboard.png',
-    caption: 'AI Evaluator Dashboard'
-  },
-  {
-    id: 'ai-evaluator-sql',
-    src: 'assets/screenshots/SQL-Excel/sql-excel-ai-evaluator-sql.png',
-    caption: 'AI Evaluator SQL Practice'
-  },
-  {
-    id: 'investment-app-analysis',
-    src: 'assets/screenshots/SQL-Excel/sql-excel-investment-workbook-dashboard.png',
-    caption: 'Investment Workbook Dashboard'
-  },
-  {
-    id: 'investment-pivot',
-    src: 'assets/screenshots/SQL-Excel/sql-excel-investment-pivot-practice.png',
-    caption: 'Investment Pivot Practice'
-  },
-  {
-    id: 'quant-analytics',
-    src: 'assets/screenshots/SQL-Excel/sql-excel-quant-claims.png',
-    caption: 'Quant Claims Analytics'
-  },
-  {
-    id: 'real-world-data',
-    src: 'assets/screenshots/SQL-Excel/sql-excel-real-world-credit-risk.png',
-    caption: 'Real World Credit Risk'
-  }
-];
-
-function ensureSqlExcelGalleryRegistered() {
-  registerScreenshotGallery(
-    SQL_EXCEL_GALLERY_ID,
-    SQL_EXCEL_SCREENSHOTS.map((shot) => ({
-      src: shot.src,
-      caption: shot.caption,
-      alt: `SQL & Excel — ${shot.caption}`
-    }))
-  );
-}
-
-function sqlWorkbookScreenshot(wb) {
-  const shot = SQL_EXCEL_SCREENSHOTS.find((s) => s.id === wb.id);
-  if (!shot) return '';
-  ensureSqlExcelGalleryRegistered();
-  const index = SQL_EXCEL_SCREENSHOTS.findIndex((s) => s.id === wb.id);
-  return screenshotImg(shot.src, wb.name, shot.caption, SQL_EXCEL_GALLERY_ID, index);
-}
-
-function renderFeaturedAnalytics(data) {
-  const container = document.getElementById('featured-analytics');
-  if (!container || !data.featuredAnalytics) return;
-  container.innerHTML = data.featuredAnalytics.map(item => `
-    <article class="analytics-card">
-      <div class="icon">${item.icon}</div>
-      <h3>${item.title}</h3>
-      <p>${item.text}</p>
-    </article>
-  `).join('');
-}
-
-function renderAboutMe(data) {
-  const container = document.getElementById('about-me');
-  const about = data.aboutMe;
-  if (!container || !about) return;
-  const pillars = (about.pillars || []).map(p => `
-    <div class="pillar-card">
-      <h4>${p.title}</h4>
-      <p>${p.text}</p>
-    </div>
-  `).join('');
-  container.innerHTML = `
-    <div class="about-intro">
-      <h3>${about.headline}</h3>
-      <p class="sub">${about.subheadline}</p>
-      ${about.paragraphs.map(p => `<p>${p}</p>`).join('')}
-    </div>
-    <div class="about-pillars">${pillars}</div>
-  `;
+  return (technologies || []).map(t => `<span class="tech-tag">${esc(t)}</span>`).join('');
 }
 
 function capabilityTags(tags) {
-  return (tags || []).map(t => `<span class="tech-tag tech-tag--cap">${t}</span>`).join('');
+  return (tags || []).map(t => `<span class="tech-tag tech-tag--cap">${esc(t)}</span>`).join('');
+}
+
+function repoById(data, id) {
+  return (data.repos || []).find(r => r.id === id);
+}
+
+function heroShotFor(project, opts) {
+  const shots = project.screenshots || [];
+  if (!shots.length) return '';
+  const title = project.displayName || project.name;
+  P.registerGallery(project.id, shots, title);
+  return P.shotFigure(shots[0], Object.assign({ galleryId: project.id, index: 0, title }, opts || {}));
+}
+
+function appLogo(project) {
+  return project.logo ? `<img class="app-logo" src="${esc(project.logo)}" alt="" width="30" height="30" loading="lazy">` : '';
+}
+
+function liveAppButton(project, small) {
+  const sm = small === false ? '' : ' btn-sm';
+  if (project.liveUrl) {
+    const note = project.liveUrlNote ? ` title="${esc(project.liveUrlNote)}"` : '';
+    return `<a href="${esc(project.liveUrl)}" class="btn btn-primary${sm}" target="_blank" rel="noopener"${note}>${esc(project.liveLabel || 'Open app')}</a>`;
+  }
+  return '';
+}
+
+function githubButton(project) {
+  if (!project.github) return '';
+  return `<a href="${esc(project.github)}" class="btn btn-outline btn-sm" target="_blank" rel="noopener">GitHub</a>`;
+}
+
+/* ---------------------------------------------------------------- Hero */
+function renderHero(data) {
+  const pos = data.positioning;
+  if (!pos) return;
+  const headline = document.getElementById('site-headline');
+  if (headline) headline.innerHTML = pos.headlineParts.map(esc).join('<span class="sep"> · </span>');
+  const banner = document.getElementById('availability-banner');
+  if (banner) {
+    banner.innerHTML = `<span class="dot" aria-hidden="true"></span><strong>${esc(pos.availability.headline)}</strong><span>${esc(pos.availability.detail)}</span>`;
+  }
+  const summary = document.getElementById('summary-text');
+  if (summary) summary.innerHTML = pos.summary.map(p => `<p>${p}</p>`).join('');
+  const chips = document.getElementById('credential-strip');
+  if (chips) chips.innerHTML = pos.credentials.map(c => `<span class="credential-chip"><b>${esc(c.label)}</b> ${esc(c.detail)}</span>`).join('');
+  const cta = document.getElementById('hero-cta');
+  if (cta) {
+    const site = data.site;
+    cta.innerHTML = `
+      <a href="${esc(site.resumePdf)}" class="btn btn-primary" download>Résumé (PDF)</a>
+      <a href="evaluation.html" class="btn btn-secondary">AI Evaluation &amp; Data Quality Case Studies</a>
+      <a href="qa.html" class="btn btn-ghost">QA &amp; Verification</a>
+      <a href="contact.html" class="btn btn-ghost">Contact</a>`;
+  }
+}
+
+function renderRoleClusters(data) {
+  const container = document.getElementById('role-clusters');
+  const pos = data.positioning;
+  if (!container || !pos) return;
+  const desc = document.getElementById('roles-desc');
+  if (desc) desc.textContent = pos.rolesIntro;
+  container.innerHTML = pos.roleClusters.map((c, i) => `
+    <article class="card role-cluster${i === 0 ? ' role-cluster--primary' : ''}">
+      <span class="eyebrow">${esc(c.eyebrow)}</span>
+      <h3>${esc(c.title)}</h3>
+      <ul class="role-list">${c.roles.map(r => `<li>${esc(r)}</li>`).join('')}</ul>
+      <p>${c.fit}</p>
+      <p class="role-evidence"><strong>Evidence:</strong> ${c.evidence}</p>
+    </article>`).join('');
 }
 
 function renderRecruiterQuickScan(data) {
@@ -275,342 +92,277 @@ function renderRecruiterQuickScan(data) {
   if (!container || !data.recruiterQuickScan) return;
   container.innerHTML = data.recruiterQuickScan.map(item => `
     <article class="quick-scan-card">
-      <h3>${item.question}</h3>
+      <h3>${esc(item.question)}</h3>
       <p>${item.answer}</p>
-    </article>
-  `).join('');
+    </article>`).join('');
 }
 
-function renderRoleTargets(data) {
-  const container = document.getElementById('role-targets');
-  if (!container || !data.roleTargets) return;
-  container.innerHTML = data.roleTargets.map(item => `
-    <article class="role-target-card role-target-card--${(item.tier || '').toLowerCase()}">
-      <p class="role-target-tier">${item.tier}</p>
-      <h3>${item.role}</h3>
-      <p>${item.fit}</p>
-    </article>
-  `).join('');
+/* ------------------------------------------------------- DQC spotlight */
+function renderDqSpotlight(data) {
+  const container = document.getElementById('dq-spotlight');
+  const dq = repoById(data, 'daniel-ai-data-quality-checker');
+  if (!container || !dq) return;
+  const sp = dq.spotlight;
+  container.innerHTML = `
+    <article class="spotlight">
+      <div>
+        <div class="badges">${P.statusBadge(dq.statusKey, dq.statusLabel)}<span class="tech-tag">Private repository</span></div>
+        <h3>${appLogo(dq)} ${esc(dq.displayName)}</h3>
+        <p>${dq.oneLiner}</p>
+        <ul>${sp.points.map(p => `<li>${p}</li>`).join('')}</ul>
+        <div class="showcase-actions">
+          <a href="evaluation.html#case-a" class="btn btn-primary btn-sm">Case Study A: Spreadsheet data quality</a>
+          <a href="evaluation.html#case-b" class="btn btn-secondary btn-sm">Case Study B: AI response evaluation</a>
+          <a href="project.html?id=${esc(dq.id)}" class="btn btn-ghost btn-sm">Project details</a>
+        </div>
+      </div>
+      <div>
+        <div class="kpi-row">${sp.kpis.map(k => `<div class="kpi"><b>${esc(k.value)}</b><span>${esc(k.label)}</span></div>`).join('')}</div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>${esc(sp.table.caption)}</caption>
+            <thead><tr>${sp.table.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead>
+            <tbody>${sp.table.rows.map(r => `<tr>${r.map((c, i) => `<td>${i === 0 ? `<span class="val">${esc(c)}</span>` : c}</td>`).join('')}</tr>`).join('')}</tbody>
+          </table>
+        </div>
+      </div>
+    </article>`;
 }
 
-function projectsInFlagshipOrder(data) {
-  const ids = data.flagshipIds || [];
-  const byId = Object.fromEntries((data.repos || []).map(p => [p.id, p]));
-  return ids.map(id => byId[id]).filter(Boolean);
+/* ------------------------------------------------------------------ QA */
+function renderQaHome(data) {
+  const qa = data.qa;
+  if (!qa) return;
+  const proc = document.getElementById('qa-process');
+  if (proc) proc.innerHTML = qa.process.map(s => `<li><b>${esc(s.title)}</b>${esc(s.text)}</li>`).join('');
+  const hl = document.getElementById('qa-highlights');
+  if (hl) {
+    hl.innerHTML = qa.projects.map(p => `
+      <article class="card">
+        <span class="eyebrow">${esc(p.project)}</span>
+        <h3>${esc(p.focus)}</h3>
+        ${p.examples.slice(0, 2).map(e => `<div class="qa-example"><b>${esc(e.title)}</b><span>${esc(e.text)}</span></div>`).join('')}
+        <a class="card-link" href="qa.html#${esc(p.anchor)}">More ${esc(p.project)} QA examples →</a>
+      </article>`).join('');
+  }
 }
 
+/* --------------------------------------------------------------- Suite */
+function suiteCard(project, compact) {
+  const title = project.displayName || project.name;
+  const features = (project.keyFeatures || []).slice(0, compact ? 3 : 5).map(f => `<li>${f}</li>`).join('');
+  return `
+    <article class="suite-card${compact ? ' suite-card--compact' : ''}" id="card-${esc(project.id)}">
+      ${heroShotFor(project, { short: true })}
+      <div class="suite-body">
+        <h3>${appLogo(project)}${esc(title)}</h3>
+        <div class="detail-status-row">${P.statusBadge(project.statusKey, project.statusLabel)}${project.private ? '<span class="tech-tag">Private repository</span>' : ''}</div>
+        <p>${project.oneLiner}</p>
+        ${features ? `<ul class="feature-list">${features}</ul>` : ''}
+        ${!compact && project.transferNote ? `<p><strong>Transferable skills:</strong> ${project.transferNote}</p>` : ''}
+        <div class="showcase-actions">
+          <a href="project.html?id=${esc(project.id)}" class="btn btn-secondary btn-sm">Details &amp; screenshots</a>
+          ${liveAppButton(project)}
+          ${githubButton(project)}
+        </div>
+      </div>
+    </article>`;
+}
+
+function renderSuite(data) {
+  const main = document.getElementById('suite-projects');
+  const sup = document.getElementById('suite-supporting');
+  const legend = document.getElementById('status-legend');
+  if (legend) legend.innerHTML = P.statusLegend();
+  const order = data.suiteOrder || {};
+  if (main) main.innerHTML = (order.primary || []).map(id => repoById(data, id)).filter(Boolean).map(p => suiteCard(p, false)).join('');
+  if (sup) sup.innerHTML = (order.supporting || []).map(id => repoById(data, id)).filter(Boolean).map(p => suiteCard(p, true)).join('');
+}
+
+/* ------------------------------------------------------------- Founder */
+function renderFounder(data) {
+  const f = data.founder;
+  if (!f) return;
+  const intro = document.getElementById('founder-intro');
+  if (intro) intro.innerHTML = f.intro;
+  const roles = document.getElementById('founder-roles');
+  if (roles) {
+    roles.innerHTML = f.areas.map(a => `
+      <article class="card">
+        <h3>${esc(a.title)}</h3>
+        <ul>${a.items.map(i => `<li>${i}</li>`).join('')}</ul>
+      </article>`).join('');
+  }
+  const note = document.getElementById('founder-note');
+  if (note) note.innerHTML = f.note;
+}
+
+/* -------------------------------------------------------------- Skills */
 function renderSkillsDashboard(data) {
   const container = document.getElementById('skills-dashboard');
-  if (!container) return;
-  if (data.capabilityGroups && data.capabilityGroups.length) {
-    container.innerHTML = data.capabilityGroups.map(group => `
-      <div class="capability-group">
-        <h3 class="capability-group-title">${group.name}</h3>
-        <div class="tech-tags">${capabilityTags(group.skills)}</div>
-      </div>
-    `).join('');
-    return;
-  }
-  if (!data.skillsDashboard) return;
-  container.innerHTML = data.skillsDashboard.map(skill => `
-    <div class="skill-meter">
-      <div class="skill-meter-header">
-        <strong>${skill.name}</strong>
-        <span>${skill.category}</span>
-      </div>
-      <div class="skill-meter-bar">
-        <div class="skill-meter-fill" style="width: ${skill.level}%"></div>
-      </div>
-    </div>
-  `).join('');
+  if (!container || !data.capabilityGroups) return;
+  container.innerHTML = data.capabilityGroups.map(group => `
+    <div class="capability-group">
+      <h3 class="capability-group-title">${esc(group.name)}</h3>
+      <div class="tech-tags">${capabilityTags(group.skills)}</div>
+    </div>`).join('');
 }
 
-function renderShowcaseProjects(data) {
-  const container = document.getElementById('showcase-projects');
-  if (!container) return;
-  container.innerHTML = projectsInFlagshipOrder(data).map(showcaseCard).join('');
+function renderEducation(data) {
+  const list = document.getElementById('education-list');
+  if (!list || !data.resume) return;
+  const edu = data.resume.education.map(e => `<li><b>${esc(e.degree)}</b><span>${esc(e.school)} · ${esc(e.detail)}</span></li>`);
+  const cred = data.resume.credentials.map(c => `<li><b>${esc(c.split(' — ')[0])}</b><span>${esc(c.split(' — ').slice(1).join(' — '))}</span></li>`);
+  const teach = data.positioning && data.positioning.teachingLine
+    ? [`<li><b>Teaching &amp; assessment</b><span>${esc(data.positioning.teachingLine)}</span></li>`] : [];
+  list.innerHTML = edu.concat(cred, teach).join('');
 }
 
-function renderCaseStudies(data) {
-  const container = document.getElementById('case-studies');
-  if (!container) return;
-  const projects = projectsInFlagshipOrder(data).filter(p => p.analyticalFraming || p.caseStudy);
-  container.innerHTML = projects.map(p => {
-    const pf = p.analyticalFraming;
-    if (pf) {
-      const decisions = (pf.keyDecisions || [])
-        .map(d => `<li>${d}</li>`).join('');
-      return `
-        <article class="case-study-card">
-          <h3>${p.displayName || p.name}</h3>
-          <div class="case-step">
-            <strong>Problem</strong>
-            <p>${pf.problem}</p>
-          </div>
-          <div class="case-step">
-            <strong>My role</strong>
-            <p>${pf.myRole}</p>
-          </div>
-          ${decisions ? `
-          <div class="case-step">
-            <strong>Key analytical &amp; technical decisions</strong>
-            <ul class="case-decision-list">${decisions}</ul>
-          </div>` : ''}
-          <div class="case-step">
-            <strong>Why this matters</strong>
-            <p>${pf.whyItMatters}</p>
-          </div>
-          <div class="case-study-link">
-            <a href="project.html?id=${p.id}">View project detail →</a>
-          </div>
-        </article>
-      `;
-    }
-    const cs = p.caseStudy;
-    const steps = ['problem', 'data', 'analysis', 'modeling', 'insights', 'results'];
-    const labels = {
-      problem: 'Problem', data: 'Data', analysis: 'Analysis',
-      modeling: 'Modeling', insights: 'Insights', results: 'Results'
-    };
-    return `
-      <article class="case-study-card">
-        <h3>${p.displayName || p.name}</h3>
-        ${steps.map(key => `
-          <div class="case-step">
-            <strong>${labels[key]}</strong>
-            <p>${cs[key]}</p>
-          </div>
-        `).join('')}
-        <div class="case-study-link">
-          <a href="project.html?id=${p.id}">View project detail →</a>
-        </div>
-      </article>
-    `;
-  }).join('');
-}
-
-function renderHeroCta(data) {
-  const container = document.getElementById('hero-cta');
-  if (!container) return;
-  const site = data.site;
-  const resume = site.resumePdf || '#';
-  container.innerHTML = `
-    <a href="#projects" class="btn btn-primary">View Featured Projects</a>
-    <a href="${resume}" class="btn btn-secondary" download>Resume (PDF)</a>
-    <a href="${site.careerProfile || 'career-profile.html'}" class="btn btn-ghost">Career Profile</a>
-    <a href="contact.html" class="btn btn-ghost">Contact</a>
-  `;
-}
-
+/* ------------------------------------------------------------ CTA band */
 function renderCtaSection(data) {
   const btns = document.getElementById('cta-buttons');
   const contact = document.getElementById('cta-contact');
-  if (!btns || !contact) return;
+  const avail = document.getElementById('cta-availability');
   const site = data.site;
-  const resume = site.resumePdf || '#';
-  btns.innerHTML = `
-    <a href="${resume}" class="btn btn-primary" download>Resume (PDF)</a>
-    <a href="#projects" class="btn btn-secondary">Featured Projects</a>
-    <a href="${site.resumeHub || 'resume.html'}" class="btn btn-ghost">Resume Hub</a>
-    <a href="contact.html" class="btn btn-ghost">Contact</a>
-  `;
-  const linkedInLine = site.linkedin
-    ? `<span>💼 <a href="${site.linkedin}" target="_blank" rel="noopener">LinkedIn</a></span>`
-    : `<span>💼 <span style="color:var(--muted)">${site.linkedinPlaceholder || 'LinkedIn — coming soon'}</span></span>`;
-  contact.innerHTML = `
-    <span>🔗 <a href="${site.github}" target="_blank" rel="noopener">GitHub</a></span>
-    ${linkedInLine}
-    <span><a href="contact.html">Contact page →</a></span>
-  `;
+  if (avail && data.positioning) avail.textContent = `${data.positioning.availability.headline}. ${data.positioning.availability.detail}`;
+  if (btns) {
+    btns.innerHTML = `
+      <a href="${esc(site.resumePdf)}" class="btn btn-primary" download>Résumé (PDF)</a>
+      <a href="${esc(site.resumeView || 'resume-preview.html')}" class="btn btn-secondary">View résumé online</a>
+      <a href="contact.html" class="btn btn-ghost">Contact</a>`;
+  }
+  if (contact) {
+    contact.innerHTML = `
+      <span>✉️ <a href="mailto:${esc(site.email)}">Email me</a></span>
+      ${site.linkedin ? `<span>💼 <a href="${esc(site.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></span>` : ''}
+      <span>🔗 <a href="${esc(site.github)}" target="_blank" rel="noopener">GitHub</a></span>`;
+  }
+}
+
+/* ===================================================== Secondary pages */
+function projectCard(project) {
+  const title = project.displayName || project.name;
+  return `
+    <article class="project-card" id="${esc(project.id)}">
+      ${heroShotFor(project, { short: true })}
+      <h3>${esc(title)}</h3>
+      <div class="detail-status-row">${P.statusBadge(project.statusKey, project.statusLabel)}</div>
+      <p class="desc">${project.executiveSummary}</p>
+      ${project.recruiterTakeaway ? `<div class="takeaway"><strong>Why it matters:</strong> ${project.recruiterTakeaway}</div>` : ''}
+      ${project.capabilityTags?.length ? `<div class="capability-tags">${capabilityTags(project.capabilityTags)}</div>` : ''}
+      <div class="tech-tags">${techTags(project.technologies)}</div>
+      <div class="card-links">
+        <a href="project.html?id=${esc(project.id)}">Details</a>
+        ${project.github ? `<a href="${esc(project.github)}" target="_blank" rel="noopener">GitHub</a>` : ''}
+      </div>
+    </article>`;
 }
 
 function renderProjectsByCategory(data, categoryId, containerId) {
   const container = document.getElementById(containerId);
   if (!container) return;
-
   const projects = data.repos
     .filter(p => p.category === categoryId || p.secondaryCategories?.includes(categoryId))
     .sort((a, b) => a.tier - b.tier);
-
   container.innerHTML = `<div class="card-grid">${projects.map(projectCard).join('')}</div>`;
 }
 
-function renderHomeTiers(data) {
-  const container = document.getElementById('home-projects');
-  if (!container) return;
+const SQL_EXCEL_GALLERY_ID = 'sql-excel-gallery';
+const SQL_EXCEL_SCREENSHOTS = [
+  { id: 'ai-evaluator-analytics', src: 'assets/screenshots/SQL-Excel/sql-excel-ai-evaluator-dashboard.png', title: 'AI Evaluator Dashboard' },
+  { id: 'ai-evaluator-sql', src: 'assets/screenshots/SQL-Excel/sql-excel-ai-evaluator-sql.png', title: 'AI Evaluator SQL Practice' },
+  { id: 'investment-app-analysis', src: 'assets/screenshots/SQL-Excel/sql-excel-investment-workbook-dashboard.png', title: 'Investment Workbook Dashboard' },
+  { id: 'investment-pivot', src: 'assets/screenshots/SQL-Excel/sql-excel-investment-pivot-practice.png', title: 'Investment Pivot Practice' },
+  { id: 'quant-analytics', src: 'assets/screenshots/SQL-Excel/sql-excel-quant-claims.png', title: 'Quant Claims Analytics' },
+  { id: 'real-world-data', src: 'assets/screenshots/SQL-Excel/sql-excel-real-world-credit-risk.png', title: 'Real World Credit Risk' }
+];
 
-  const flagship = new Set(data.flagshipIds || []);
-  const tiers = [
-    { tier: 1, label: 'Tier 1 — Anchor Projects' },
-    { tier: 2, label: 'Tier 2 — Strong Support' },
-    { tier: 3, label: 'Tier 3 — Ecosystem & Development' }
-  ];
-
-  container.innerHTML = tiers.map(({ tier, label }) => {
-    const projects = data.repos.filter(p => p.tier === tier && !flagship.has(p.id));
-    if (!projects.length) return '';
-    return `
-      <div class="tier-section">
-        <div class="tier-label">${label}</div>
-        <div class="card-grid">${projects.map(projectCard).join('')}</div>
-      </div>`;
-  }).join('');
-}
-
-function renderSkills(data) {
-  const container = document.getElementById('skill-tags');
-  if (!container) return;
-  container.innerHTML = data.summary.skills
-    .map(s => `<span class="skill-tag">${s}</span>`)
-    .join('');
-}
-
-function renderSummary(data) {
-  const container = document.getElementById('summary-text');
-  if (!container) return;
-  container.innerHTML = data.summary.paragraphs.map(p => `<p>${p}</p>`).join('');
+function sqlWorkbookScreenshot(wb) {
+  const index = SQL_EXCEL_SCREENSHOTS.findIndex(s => s.id === wb.id);
+  if (index < 0) return '';
+  P.registerGallery(SQL_EXCEL_GALLERY_ID, SQL_EXCEL_SCREENSHOTS, 'SQL & Excel');
+  return P.shotFigure(SQL_EXCEL_SCREENSHOTS[index], { galleryId: SQL_EXCEL_GALLERY_ID, index, title: wb.name });
 }
 
 function renderSqlWorkbooks(data) {
   const container = document.getElementById('sql-workbooks');
   if (!container) return;
-
   container.innerHTML = `<div class="card-grid">${data.sqlExcelWorkbooks.map(wb => `
     <article class="project-card">
       ${sqlWorkbookScreenshot(wb)}
-      <h3>${wb.name}</h3>
-      <div class="status">${wb.domains.join(' · ')}</div>
+      <h3>${esc(wb.name)}</h3>
+      <div class="status">${wb.domains.map(esc).join(' · ')}</div>
       <p class="desc">${wb.executiveSummary}</p>
       <div class="takeaway">${wb.recruiterTakeaway}</div>
       <div class="tech-tags">
         ${wb.sqlQueryCount ? `<span class="tech-tag">${wb.sqlQueryCount} SQL queries</span>` : ''}
         ${wb.pivotExerciseCount ? `<span class="tech-tag">${wb.pivotExerciseCount} pivot exercises</span>` : ''}
-        ${wb.sheets.map(s => `<span class="tech-tag">${s}</span>`).join('')}
+        ${wb.sheets.map(s => `<span class="tech-tag">${esc(s)}</span>`).join('')}
       </div>
-      ${wb.file ? `<div class="card-links"><span style="color:var(--muted);font-size:0.85rem;">📁 ${wb.file}</span></div>` : '<div class="card-links"><span style="color:var(--gold);font-size:0.85rem;">PDF only — restore .xlsx source</span></div>'}
-    </article>
-  `).join('')}</div>`;
+    </article>`).join('')}</div>`;
 }
 
 function renderResumeBullets(data) {
   const container = document.getElementById('resume-bullets');
   if (!container || document.getElementById('resume-overview')) return;
-
   const all = [...data.repos, ...data.sqlExcelWorkbooks.filter(w => w.id !== 'actuarial-analytics')];
   container.innerHTML = all.map(item => `
     <div class="content-block">
-      <h3>${item.name}</h3>
+      <h3>${esc(item.displayName || item.name)}</h3>
       <ul>
         <li>${item.executiveSummary}</li>
-        <li><strong>Skills:</strong> ${(item.skills || item.technologies || []).join(', ')}</li>
-        <li><em>${item.recruiterTakeaway}</em></li>
+        <li><strong>Skills:</strong> ${(item.skills || item.technologies || []).map(esc).join(', ')}</li>
       </ul>
-    </div>
-  `).join('');
-}
-
-function renderResumeCta(data) {
-  const container = document.getElementById('resume-cta');
-  if (!container || document.getElementById('resume-overview')) return;
-  const site = data.site;
-  container.innerHTML = `
-    <div class="cta-buttons">
-      <a href="${site.resumeDownload || '#'}" class="btn btn-primary" download>Download Resume (Markdown)</a>
-      <a href="${site.github}" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  `;
+    </div>`).join('');
 }
 
 function renderContactPage(data) {
   const grid = document.getElementById('contact-grid');
   if (!grid) return;
   const site = data.site;
-  const suiteOrder = [
-    'ai-music-practice-coach',
-    'baseball-stat-app',
-    'daniel-ai-command-center',
-    'applied-mathematical-intelligence',
-    'investment-portfolio-analyzer',
-    'nba-playoff-companion-ai',
-    'future-lens-ai-transition-simulator'
-  ];
-  const suiteRepos = data.repos
-    .filter((p) => p.github && /\/tree\/dev\/?$/.test(p.github))
-    .sort((a, b) => {
-      const ai = suiteOrder.indexOf(a.id);
-      const bi = suiteOrder.indexOf(b.id);
-      return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
-    });
-  const repoLinks = suiteRepos.map((p) => {
-    const label = p.displayName || p.name;
-    const github = p.github || `${site.github}/${p.id}/tree/dev`;
-    const readme = p.readme || `${site.github}/${p.id}/blob/dev/README.md`;
-    return `<li>
-      <a href="${github}" target="_blank" rel="noopener">${label}</a>
-      <span class="repo-link-meta">
-        <a href="${readme}" target="_blank" rel="noopener">README</a>
-        · <code>dev</code>
-      </span>
-    </li>`;
-  }).join('');
-  const linkedInCard = site.linkedin
-    ? `<div class="contact-card">
-        <h3>LinkedIn</h3>
-        <p><a href="${site.linkedin}" target="_blank" rel="noopener">View LinkedIn Profile</a></p>
-        <p>Professional networking & featured projects</p>
-      </div>`
-    : `<div class="contact-card">
-        <h3>LinkedIn</h3>
-        <p style="color:var(--muted)">${site.linkedinPlaceholder || 'Profile link coming soon'}</p>
-        <p>Will be added when final URL is available</p>
-      </div>`;
-  const rolesLine = (data.roleTargets || [])
-    .map(r => r.role)
-    .join(' · ')
-    || (data.resume?.targetRoles || []).slice(0, 5).join(' · ');
-  const remoteNote = data.site?.availability || data.resumeRouting?.workArrangement || '';
+  const pos = data.positioning || {};
+  const publicRepos = data.repos.filter(p => p.github && !p.private);
+  const repoLinks = publicRepos.map(p => `<li>
+      <a href="${esc(p.github)}" target="_blank" rel="noopener">${esc(p.displayName || p.name)}</a>
+      ${p.readme ? `<span class="repo-link-meta"><a href="${esc(p.readme)}" target="_blank" rel="noopener">README</a></span>` : ''}
+    </li>`).join('');
+  const roles = (pos.roleClusters || []).map(c => c.title).join(' · ');
+  const avail = pos.availability ? `${pos.availability.headline}. ${pos.availability.detail}` : site.availability;
   grid.innerHTML = `
     <div class="contact-card contact-card--primary">
-      <h3>Get in Touch</h3>
-      <p>${remoteNote}</p>
-      <a href="mailto:${site.email}" class="btn btn-primary" style="margin-top:0.75rem;">Send Email</a>
-      <p class="contact-note">Email is available via the button above — not displayed on the public homepage.</p>
+      <h3>Get in touch</h3>
+      <p>${esc(avail)}</p>
+      <a href="mailto:${esc(site.email)}" class="btn btn-primary" style="margin-top:0.75rem;">Send email</a>
+      <p class="contact-note">I reply to recruiter, client and partner enquiries by email.</p>
+    </div>
+    <div class="contact-card">
+      <h3>Résumé</h3>
+      <p><a href="${esc(site.resumePdf)}" class="btn btn-secondary btn-sm" download>Résumé (PDF)</a></p>
+      <p style="margin-top:0.5rem;"><a href="${esc(site.resumeView || 'resume-preview.html')}">View online</a> · <a href="${esc(site.resumeHub || 'resume.html')}">Résumé hub</a></p>
+    </div>
+    ${site.linkedin ? `<div class="contact-card"><h3>LinkedIn</h3><p><a href="${esc(site.linkedin)}" target="_blank" rel="noopener">View LinkedIn profile</a></p></div>` : ''}
+    <div class="contact-card">
+      <h3>Roles I'm seeking</h3>
+      <p>${esc(roles)}</p>
     </div>
     <div class="contact-card contact-card--github">
       <h3>GitHub</h3>
-      <p><a href="${site.github}" target="_blank" rel="noopener">${site.github.replace('https://', '')}</a></p>
-      <p>7 public repositories in the Daniel AI Suite. Portfolio demos track the <code>dev</code> branch:</p>
+      <p><a href="${esc(site.github)}" target="_blank" rel="noopener">${esc(site.github.replace('https://', ''))}</a></p>
+      <p>Public Daniel AI Suite repositories (development branches). The Data Quality Checker and Robotics Lab repositories are private.</p>
       <ul class="repo-link-list">${repoLinks}</ul>
-    </div>
-    ${linkedInCard}
-    <div class="contact-card">
-      <h3>Resume</h3>
-      <p><a href="${site.resumePdf || '#'}" class="btn btn-secondary btn-sm" download>Resume (PDF)</a></p>
-      <p style="margin-top:0.5rem;"><a href="${site.resumeHub || 'resume.html'}">Resume Hub</a> · <a href="${site.resumeView || 'resume-preview.html'}">Preview</a></p>
-    </div>
-    <div class="contact-card">
-      <h3>Areas of Work</h3>
-      <p>${rolesLine}</p>
-      <p style="margin-top:0.5rem;font-size:0.9rem;color:var(--muted);">${remoteNote}</p>
-    </div>
-  `;
+    </div>`;
 }
 
 function renderLinkedIn(data) {
   const container = document.getElementById('linkedin-posts');
   if (!container) return;
-
-  const anchors = data.repos.filter(p => p.tier === 1);
-  container.innerHTML = anchors.map(p => `
+  container.innerHTML = data.repos.filter(p => p.tier === 1).map(p => `
     <div class="content-block">
-      <h3>${p.name}</h3>
+      <h3>${esc(p.displayName || p.name)}</h3>
       <p style="color:var(--muted);margin-bottom:0.75rem;">${p.executiveSummary}</p>
-      <p><strong>Technologies:</strong> ${p.technologies.join(' · ')}</p>
-      <p style="margin-top:0.5rem;font-style:italic;">${p.recruiterTakeaway}</p>
-      <p style="margin-top:0.75rem;"><a href="${p.github}" target="_blank">${p.github}</a></p>
+      <p><strong>Technologies:</strong> ${(p.technologies || []).map(esc).join(' · ')}</p>
       <button class="copy-btn" onclick="copyText(this)">Copy to clipboard</button>
-    </div>
-  `).join('');
+    </div>`).join('');
 }
 
 function copyText(btn) {
@@ -622,30 +374,18 @@ function copyText(btn) {
   });
 }
 
-function setActiveNav() {
-  const page = document.body.dataset.page;
-  if (!page) return;
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    if (a.dataset.page === page) a.classList.add('active');
-  });
-}
-
 async function init() {
   try {
-    screenshotManifest = await loadManifest();
     const data = await loadData();
-    setActiveNav();
-    renderSkills(data);
-    renderSummary(data);
-    renderRoleTargets(data);
+    renderHero(data);
+    renderRoleClusters(data);
     renderRecruiterQuickScan(data);
-    renderFeaturedAnalytics(data);
-    renderAboutMe(data);
+    renderDqSpotlight(data);
+    renderQaHome(data);
+    renderSuite(data);
+    renderFounder(data);
     renderSkillsDashboard(data);
-    renderShowcaseProjects(data);
-    renderCaseStudies(data);
-    renderHomeTiers(data);
-    renderHeroCta(data);
+    renderEducation(data);
     renderCtaSection(data);
     renderProjectsByCategory(data, 'analytics', 'analytics-projects');
     renderProjectsByCategory(data, 'ai', 'ai-projects');
@@ -653,16 +393,8 @@ async function init() {
     renderProjectsByCategory(data, 'infrastructure', 'infra-projects');
     renderSqlWorkbooks(data);
     renderResumeBullets(data);
-    renderResumeCta(data);
     renderContactPage(data);
     renderLinkedIn(data);
-
-    const title = document.getElementById('site-title');
-    if (title) title.textContent = data.site.title;
-    const tagline = document.getElementById('site-tagline');
-    if (tagline) tagline.textContent = data.site.tagline;
-    const availability = document.getElementById('site-availability');
-    if (availability) availability.textContent = data.site.availability || '';
   } catch (err) {
     console.error(err);
   }

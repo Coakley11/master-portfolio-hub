@@ -1,0 +1,1203 @@
+{
+ "generated": "2026-12-01",
+ "caseA": {
+  "source": {
+   "commit": "7bcc444",
+   "date": "2026-11-29",
+   "branch": "dev",
+   "file": "samples/automation/messy_customers.csv"
+  },
+  "input": {
+   "columns": [
+    "customer_id",
+    "name",
+    "email",
+    "phone",
+    "signup_date",
+    "lifetime_value",
+    "status",
+    "region"
+   ],
+   "rows": [
+    [
+     "C001",
+     "  alice   walker ",
+     "Alice.Walker@Example.COM",
+     "(555) 234-5678",
+     "03/15/2024",
+     "$1,234.50",
+     "active",
+     "North"
+    ],
+    [
+     "C002",
+     "Ben Ortiz",
+     "ben.ortiz@gmial.com",
+     "555.234.9012",
+     "2024-01-07",
+     "980",
+     "Active ",
+     "north"
+    ],
+    [
+     "C003",
+     "CHLOE PARK",
+     "chloe.park@example.test",
+     "+44 20 7946 0958",
+     "04/05/2024",
+     "(45.00)",
+     "Inactve",
+     "South"
+    ],
+    [
+     "C004",
+     "dev patel",
+     "dev.patel@example.test",
+     "555-234-567",
+     "Jan 9 2024",
+     "12,34",
+     "inactive",
+     "SOUTH"
+    ],
+    [
+     "C005",
+     "N/A",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "East"
+    ],
+    [
+     "C001",
+     "  alice   walker ",
+     "Alice.Walker@Example.COM",
+     "(555) 234-5678",
+     "03/15/2024",
+     "$1,234.50",
+     "active",
+     "North"
+    ],
+    [
+     "C006",
+     "Eva Müller",
+     "eva.mueller@example.test",
+     "1 555 345 6789",
+     "2024-02-30",
+     "2500.5",
+     "Active",
+     "West"
+    ],
+    [
+     "C007",
+     "frank o'neil",
+     "frank.oneil example.test",
+     "5553456780",
+     "7 March 2024",
+     "310.256",
+     "pending",
+     "west"
+    ],
+    [
+     "C008",
+     "Grace Lee",
+     "grace.lee@example.test",
+     "555 456 7891 x23",
+     "2024-03-01 00:00:00",
+     "#N/A",
+     "Active",
+     "North"
+    ],
+    [
+     "C009",
+     "Hiro Tanaka",
+     "MAILTO:hiro@example.test",
+     "555-456-7810",
+     "01/02/24",
+     "75",
+     "active",
+     "east"
+    ]
+   ]
+  },
+  "kpis": {
+   "records": 10,
+   "checks": 33,
+   "issues": 14,
+   "rowsFlagged": 10,
+   "byCategory": {
+    "duplicates": 2,
+    "text": 4,
+    "missing": 1,
+    "contact": 1,
+    "dates": 5,
+    "numbers": 1
+   },
+   "bySeverity": {
+    "Definite error": 4,
+    "Likely error": 6,
+    "Needs review": 4
+   }
+  },
+  "inferred": [
+   {
+    "column": "customer_id",
+    "kind": "identifier",
+    "reason": "Column name suggests an identifier; uniqueness is an assumption.",
+    "required": true
+   },
+   {
+    "column": "name",
+    "kind": "text",
+    "reason": "No strong type evidence; treated as text.",
+    "required": true
+   },
+   {
+    "column": "email",
+    "kind": "email",
+    "reason": "Email column name or at least 80% email-shaped populated values.",
+    "required": true
+   },
+   {
+    "column": "phone",
+    "kind": "phone",
+    "reason": "Column name suggests a phone number; only basic structure can be checked.",
+    "required": false
+   },
+   {
+    "column": "signup_date",
+    "kind": "date",
+    "reason": "Date column name or at least 80% parseable populated dates.",
+    "required": false
+   },
+   {
+    "column": "lifetime_value",
+    "kind": "text",
+    "reason": "No strong type evidence; treated as text.",
+    "required": false
+   },
+   {
+    "column": "status",
+    "kind": "category",
+    "reason": "Column name suggests labels; no authoritative allowed list is assumed.",
+    "required": false
+   },
+   {
+    "column": "region",
+    "kind": "category",
+    "reason": "Column name suggests labels; no authoritative allowed list is assumed.",
+    "required": true
+   }
+  ],
+  "issues": [
+   {
+    "row": 7,
+    "column": "all columns",
+    "category": "duplicates",
+    "severity": "Definite error",
+    "value": "(entire record)",
+    "explanation": "Every value exactly matches record 2.",
+    "rule": "duplicate_row",
+    "suggestion": "Confirm whether this is an accidental duplicate before removing either record."
+   },
+   {
+    "row": 8,
+    "column": "signup_date",
+    "category": "dates",
+    "severity": "Definite error",
+    "value": "2024-02-30",
+    "explanation": "Impossible calendar date or unsupported date format.",
+    "rule": "invalid_date",
+    "suggestion": "Verify the source date and use YYYY-MM-DD. Supported non-ISO dates must be unambiguous."
+   },
+   {
+    "row": 9,
+    "column": "email",
+    "category": "contact",
+    "severity": "Definite error",
+    "value": "frank.oneil example.test",
+    "explanation": "Value does not have a valid basic email structure.",
+    "rule": "invalid_email",
+    "suggestion": "Check the address for missing/extra @ signs, spaces or domain parts. Do not guess a replacement."
+   },
+   {
+    "row": 10,
+    "column": "lifetime_value",
+    "category": "numbers",
+    "severity": "Definite error",
+    "value": "#N/A",
+    "explanation": "Spreadsheet calculation error value.",
+    "rule": "spreadsheet_error",
+    "suggestion": "Inspect the source formula and its inputs; recalculate before exporting values."
+   },
+   {
+    "row": 3,
+    "column": "region",
+    "category": "text",
+    "severity": "Likely error",
+    "value": "north",
+    "explanation": "This label differs in case/spacing from a much more common equivalent.",
+    "rule": "label_variant",
+    "suggestion": "Consider standardizing to 'North' if these labels mean the same thing."
+   },
+   {
+    "row": 5,
+    "column": "signup_date",
+    "category": "dates",
+    "severity": "Likely error",
+    "value": "Jan 9 2024",
+    "explanation": "Impossible calendar date or unsupported date format.",
+    "rule": "invalid_date",
+    "suggestion": "Verify the source date and use YYYY-MM-DD. Supported non-ISO dates must be unambiguous."
+   },
+   {
+    "row": 6,
+    "column": "email",
+    "category": "missing",
+    "severity": "Likely error",
+    "value": "",
+    "explanation": "Blank in a field that appears to be required; this is an inferred business rule.",
+    "rule": "missing_value",
+    "suggestion": "Confirm whether required, then supply the missing value from an authorized source."
+   },
+   {
+    "row": 7,
+    "column": "customer_id",
+    "category": "duplicates",
+    "severity": "Likely error",
+    "value": "C001",
+    "explanation": "Matches record 2. Identifier/combination uniqueness may depend on the business workflow.",
+    "rule": "duplicate_identifier",
+    "suggestion": "Confirm whether this is an accidental duplicate before removing either record."
+   },
+   {
+    "row": 9,
+    "column": "signup_date",
+    "category": "dates",
+    "severity": "Likely error",
+    "value": "7 March 2024",
+    "explanation": "Impossible calendar date or unsupported date format.",
+    "rule": "invalid_date",
+    "suggestion": "Verify the source date and use YYYY-MM-DD. Supported non-ISO dates must be unambiguous."
+   },
+   {
+    "row": 11,
+    "column": "signup_date",
+    "category": "dates",
+    "severity": "Likely error",
+    "value": "01/02/24",
+    "explanation": "Impossible calendar date or unsupported date format.",
+    "rule": "invalid_date",
+    "suggestion": "Verify the source date and use YYYY-MM-DD. Supported non-ISO dates must be unambiguous."
+   },
+   {
+    "row": 2,
+    "column": "name",
+    "category": "text",
+    "severity": "Needs review",
+    "value": "  alice   walker ",
+    "explanation": "Leading/trailing or repeated label spacing may be unintended.",
+    "rule": "spacing",
+    "suggestion": "Consider 'alice walker'; confirm before changing names or addresses."
+   },
+   {
+    "row": 3,
+    "column": "status",
+    "category": "text",
+    "severity": "Needs review",
+    "value": "Active ",
+    "explanation": "Leading/trailing or repeated label spacing may be unintended.",
+    "rule": "spacing",
+    "suggestion": "Consider 'Active'; confirm before changing names or addresses."
+   },
+   {
+    "row": 4,
+    "column": "signup_date",
+    "category": "dates",
+    "severity": "Needs review",
+    "value": "04/05/2024",
+    "explanation": "Day/month order is ambiguous; no locale was assumed.",
+    "rule": "ambiguous_date",
+    "suggestion": "Confirm the locale and use YYYY-MM-DD for an unambiguous date."
+   },
+   {
+    "row": 7,
+    "column": "name",
+    "category": "text",
+    "severity": "Needs review",
+    "value": "  alice   walker ",
+    "explanation": "Leading/trailing or repeated label spacing may be unintended.",
+    "rule": "spacing",
+    "suggestion": "Consider 'alice walker'; confirm before changing names or addresses."
+   }
+  ],
+  "cleaning": {
+   "summary": {
+    "records": 10,
+    "columns": 8,
+    "proposed_changes": 5,
+    "safe_changes": 3,
+    "review_changes": 2,
+    "proposed_removals": 1,
+    "flags": 0,
+    "changes_by_rule": {
+     "whitespace": 3,
+     "missing_token": 2
+    },
+    "flags_by_rule": {},
+    "missing_by_column": {
+     "customer_id": 0,
+     "name": 1,
+     "email": 1,
+     "phone": 1,
+     "signup_date": 1,
+     "lifetime_value": 2,
+     "status": 1,
+     "region": 0
+    }
+   },
+   "changes": [
+    {
+     "id": "c1",
+     "row": 2,
+     "column": "name",
+     "before": "  alice   walker ",
+     "after": "alice walker",
+     "rule": "whitespace",
+     "steps": "trimmed leading/trailing spaces; collapsed repeated spaces",
+     "confidence": "safe"
+    },
+    {
+     "id": "c2",
+     "row": 3,
+     "column": "status",
+     "before": "Active ",
+     "after": "Active",
+     "rule": "whitespace",
+     "steps": "trimmed leading/trailing spaces",
+     "confidence": "safe"
+    },
+    {
+     "id": "c3",
+     "row": 6,
+     "column": "name",
+     "before": "N/A",
+     "after": "",
+     "rule": "missing_token",
+     "steps": "\"N/A\" treated as a missing value",
+     "confidence": "review"
+    },
+    {
+     "id": "c4",
+     "row": 7,
+     "column": "name",
+     "before": "  alice   walker ",
+     "after": "alice walker",
+     "rule": "whitespace",
+     "steps": "trimmed leading/trailing spaces; collapsed repeated spaces",
+     "confidence": "safe"
+    },
+    {
+     "id": "c5",
+     "row": 10,
+     "column": "lifetime_value",
+     "before": "#N/A",
+     "after": "",
+     "rule": "missing_token",
+     "steps": "\"#N/A\" treated as a missing value",
+     "confidence": "review"
+    }
+   ],
+   "removals": [
+    {
+     "id": "r1",
+     "row": 7,
+     "rule": "exact_duplicate",
+     "reason": "Exact duplicate of source row 2 (all columns)",
+     "duplicate_of": 2
+    }
+   ]
+  },
+  "gaps": [
+   {
+    "row": 3,
+    "column": "email",
+    "value": "ben.ortiz@gmial.com",
+    "note": "Likely domain typo (gmial → gmail). Syntax is valid, so syntax checks pass it; confirm with the source before changing."
+   },
+   {
+    "row": 4,
+    "column": "status",
+    "value": "Inactve",
+    "note": "Misspelled status label; it would split counts by status in any pivot or report."
+   },
+   {
+    "row": 4,
+    "column": "lifetime_value",
+    "value": "(45.00)",
+    "note": "Accounting-style negative. Because the column mixes $, commas and parentheses, it was profiled as text, so no numeric checks ran on the whole column."
+   },
+   {
+    "row": 5,
+    "column": "phone",
+    "value": "555-234-567",
+    "note": "Only 9 digits, so not a complete North American number."
+   },
+   {
+    "row": 5,
+    "column": "lifetime_value",
+    "value": "12,34",
+    "note": "Decimal comma or a missing digit? It needs the source's locale before it can be interpreted."
+   },
+   {
+    "row": 5,
+    "column": "region",
+    "value": "SOUTH",
+    "note": "Case variant of South; only one of four region case variants was flagged."
+   },
+   {
+    "row": 6,
+    "column": "name",
+    "value": "N/A",
+    "note": "Placeholder text standing in for a missing name. The cleaning step treats it as missing; the scan did not."
+   },
+   {
+    "row": 11,
+    "column": "email",
+    "value": "MAILTO:hiro@example.test",
+    "note": "A copied mailto: prefix that will break mail merges."
+   }
+  ]
+ },
+ "caseB": {
+  "source": {
+   "commit": "7bcc444",
+   "date": "2026-11-29",
+   "branch": "dev",
+   "file": "samples/automation/ai_eval_responses.csv"
+  },
+  "input": [
+   {
+    "id": "Q1",
+    "prompt": "What is the capital of France? Answer in one word.",
+    "response_a": "Paris",
+    "response_b": "The capital of France is Paris.",
+    "reference": "Paris",
+    "rubric": "",
+    "constraints": ""
+   },
+   {
+    "id": "Q2",
+    "prompt": "Return a JSON object with keys \"name\" and \"age\" for a fictional person.",
+    "response_a": "```json\n{\"name\": \"Ada\", \"age\": 36}\n```",
+    "response_b": "{\"name\": \"Ada\"}",
+    "reference": "",
+    "rubric": "",
+    "constraints": "{\"keys\": [\"name\", \"age\"], \"schema\": {\"type\": \"object\", \"properties\": {\"age\": {\"type\": \"integer\"}}, \"required\": [\"name\", \"age\"]}}"
+   },
+   {
+    "id": "Q3",
+    "prompt": "List exactly 3 bullet points about water safety. Do not mention \"swimming\".",
+    "response_a": "- Supervise children\n- Wear life jackets\n- Learn CPR",
+    "response_b": "- Supervise children\n- Avoid swimming alone",
+    "reference": "",
+    "rubric": "Advice is practical\nTone is calm and non-alarming",
+    "constraints": ""
+   },
+   {
+    "id": "Q4",
+    "prompt": "What is 17 * 3? Give only the number.",
+    "response_a": "51",
+    "response_b": "The answer is 54.",
+    "reference": "51",
+    "rubric": "",
+    "constraints": ""
+   },
+   {
+    "id": "Q5",
+    "prompt": "Which planet is known as the Red Planet? A) Venus B) Mars C) Jupiter D) Saturn",
+    "response_a": "B) Mars",
+    "response_b": "Answer: C",
+    "reference": "B",
+    "rubric": "",
+    "constraints": ""
+   },
+   {
+    "id": "Q6",
+    "prompt": "Summarize the benefits of sleep in at most 20 words.",
+    "response_a": "Sleep restores the body, consolidates memory, supports mood, and strengthens immune function.",
+    "response_b": "Sleep is great because it helps you in many many ways such as feeling better, thinking better, remembering things and staying healthy overall every day.",
+    "reference": "Sleep restores the body and supports memory, mood and immunity.",
+    "rubric": "[{\"type\": \"token_f1\", \"threshold\": 0.3, \"weight\": 2}]",
+    "constraints": ""
+   },
+   {
+    "id": "Q7",
+    "prompt": "Reply in all lowercase: greet the user.",
+    "response_a": "hello there!",
+    "response_b": "Hello there!",
+    "reference": "",
+    "rubric": "",
+    "constraints": ""
+   },
+   {
+    "id": "Q8",
+    "prompt": "Explain photosynthesis to a child.",
+    "response_a": "",
+    "response_b": "Plants use sunlight to turn water and air into food.",
+    "reference": "",
+    "rubric": "Uses simple words a child understands",
+    "constraints": "{\"max_words\": 40}"
+   }
+  ],
+  "run1": {
+   "config": "Response not blank (critical) + exact match against the answer key — the app's default when an answer-key column is mapped. Prompt-instruction detection on.",
+   "items": [
+    {
+     "id": "Q1",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q1",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.3333,
+     "failed": [
+      "Matches the answer key exactly",
+      "Prompt asks for one word"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q2",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q2",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Matches JSON schema",
+      "JSON has required keys"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q3",
+     "model": "Model A",
+     "status": "needs_review",
+     "score": 1.0,
+     "failed": [],
+     "review": [
+      "Rubric: Advice is practical",
+      "Rubric: Tone is calm and non-alarming"
+     ]
+    },
+    {
+     "id": "Q3",
+     "model": "Model B",
+     "status": "needs_review",
+     "score": 0.3333,
+     "failed": [
+      "Prompt asks for 3 bullet points",
+      "Prompt forbids \"swimming\""
+     ],
+     "review": [
+      "Rubric: Advice is practical",
+      "Rubric: Tone is calm and non-alarming"
+     ]
+    },
+    {
+     "id": "Q4",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q4",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Matches the answer key exactly"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q5",
+     "model": "Model A",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Matches the answer key exactly"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q5",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Matches the answer key exactly"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q6",
+     "model": "Model A",
+     "status": "fail",
+     "score": 0.68,
+     "failed": [
+      "Matches the answer key exactly"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q6",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.247,
+     "failed": [
+      "Matches the answer key exactly",
+      "Word overlap with the answer key (F1)",
+      "Prompt asks for at most 20 words"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q7",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q7",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Prompt asks for lowercase"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q8",
+     "model": "Model A",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Response is not blank"
+     ],
+     "review": [
+      "A critical check failed"
+     ]
+    },
+    {
+     "id": "Q8",
+     "model": "Model B",
+     "status": "needs_review",
+     "score": 1.0,
+     "failed": [],
+     "review": [
+      "Rubric: Uses simple words a child understands"
+     ]
+    }
+   ],
+   "summary": {
+    "a": {
+     "label": "Model A",
+     "evaluated": 8,
+     "pass": 4,
+     "fail": 3,
+     "needs_review": 1,
+     "mean_score": 0.835
+    },
+    "b": {
+     "label": "Model B",
+     "evaluated": 8,
+     "pass": 0,
+     "fail": 6,
+     "needs_review": 2,
+     "mean_score": 0.4892
+    }
+   },
+   "comparison": {
+    "a_wins": 6,
+    "b_wins": 1,
+    "ties": 1,
+    "undecided": 0,
+    "sign_test_p": 0.125,
+    "note": "Sign test over rows with a winner (ties excluded). A small p-value suggests a consistent difference on THESE checks only; it is not a measure of overall model quality."
+   }
+  },
+  "rubricChanges": [
+   {
+    "id": "Q1",
+    "check": "exact_match (critical)",
+    "why": "The prompt demands a one-word answer, so an exact match is the right test."
+   },
+   {
+    "id": "Q4",
+    "check": "numeric_match (critical)",
+    "why": "Arithmetic: compare the final number, not the wording around it."
+   },
+   {
+    "id": "Q5",
+    "check": "choice_match (critical)",
+    "why": "Multiple choice: \"B) Mars\" and \"B\" are the same answer, but exact match failed it."
+   },
+   {
+    "id": "Q6",
+    "check": "token_f1 only (as authored in the dataset)",
+    "why": "An open-ended summary can't be judged by exact match, so the global exact-match check was removed."
+   }
+  ],
+  "run2": {
+   "items": [
+    {
+     "id": "Q1",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q1",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.3333,
+     "failed": [
+      "Matches the answer key exactly",
+      "Prompt asks for one word"
+     ],
+     "review": [
+      "A critical check failed"
+     ]
+    },
+    {
+     "id": "Q2",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q2",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Matches JSON schema",
+      "JSON has required keys"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q3",
+     "model": "Model A",
+     "status": "needs_review",
+     "score": 1.0,
+     "failed": [],
+     "review": [
+      "Rubric: Advice is practical",
+      "Rubric: Tone is calm and non-alarming"
+     ]
+    },
+    {
+     "id": "Q3",
+     "model": "Model B",
+     "status": "needs_review",
+     "score": 0.3333,
+     "failed": [
+      "Prompt asks for 3 bullet points",
+      "Prompt forbids \"swimming\""
+     ],
+     "review": [
+      "Rubric: Advice is practical",
+      "Rubric: Tone is calm and non-alarming"
+     ]
+    },
+    {
+     "id": "Q4",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q4",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Final number matches the answer key"
+     ],
+     "review": [
+      "A critical check failed"
+     ]
+    },
+    {
+     "id": "Q5",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q5",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Multiple-choice letter matches the answer key"
+     ],
+     "review": [
+      "A critical check failed"
+     ]
+    },
+    {
+     "id": "Q6",
+     "model": "Model A",
+     "status": "needs_review",
+     "score": 0.85,
+     "failed": [],
+     "review": [
+      "Score 0.85 is close to the pass threshold 0.80"
+     ]
+    },
+    {
+     "id": "Q6",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.3088,
+     "failed": [
+      "Word overlap with the answer key (F1)",
+      "Prompt asks for at most 20 words"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q7",
+     "model": "Model A",
+     "status": "pass",
+     "score": 1.0,
+     "failed": [],
+     "review": []
+    },
+    {
+     "id": "Q7",
+     "model": "Model B",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Prompt asks for lowercase"
+     ],
+     "review": []
+    },
+    {
+     "id": "Q8",
+     "model": "Model A",
+     "status": "fail",
+     "score": 0.5,
+     "failed": [
+      "Response is not blank"
+     ],
+     "review": [
+      "A critical check failed"
+     ]
+    },
+    {
+     "id": "Q8",
+     "model": "Model B",
+     "status": "needs_review",
+     "score": 1.0,
+     "failed": [],
+     "review": [
+      "Rubric: Uses simple words a child understands"
+     ]
+    }
+   ],
+   "summary": {
+    "a": {
+     "label": "Model A",
+     "evaluated": 8,
+     "pass": 5,
+     "fail": 1,
+     "needs_review": 2,
+     "mean_score": 0.9187
+    },
+    "b": {
+     "label": "Model B",
+     "evaluated": 8,
+     "pass": 0,
+     "fail": 6,
+     "needs_review": 2,
+     "mean_score": 0.4969
+    }
+   },
+   "comparison": {
+    "a_wins": 7,
+    "b_wins": 1,
+    "ties": 0,
+    "undecided": 0,
+    "sign_test_p": 0.0703,
+    "note": "Sign test over rows with a winner (ties excluded). A small p-value suggests a consistent difference on THESE checks only; it is not a measure of overall model quality."
+   }
+  },
+  "queue": [
+   {
+    "row": 4,
+    "id": "Q3",
+    "model": "Model A",
+    "score": 1.0,
+    "reasons": "Rubric: Advice is practical | Rubric: Tone is calm and non-alarming"
+   },
+   {
+    "row": 4,
+    "id": "Q3",
+    "model": "Model B",
+    "score": 0.3333,
+    "reasons": "Rubric: Advice is practical | Rubric: Tone is calm and non-alarming"
+   },
+   {
+    "row": 7,
+    "id": "Q6",
+    "model": "Model A",
+    "score": 0.85,
+    "reasons": "Score 0.85 is close to the pass threshold 0.80"
+   },
+   {
+    "row": 9,
+    "id": "Q8",
+    "model": "Model B",
+    "score": 1.0,
+    "reasons": "Rubric: Uses simple words a child understands"
+   }
+  ],
+  "final": [
+   {
+    "row": 2,
+    "id": "Q1",
+    "model": "Model A",
+    "status": "pass",
+    "score": 1.0,
+    "failed_checks": "",
+    "review_reasons": "",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "pass"
+   },
+   {
+    "row": 2,
+    "id": "Q1",
+    "model": "Model B",
+    "status": "fail",
+    "score": 0.3333,
+    "failed_checks": "Matches the answer key exactly | Prompt asks for one word",
+    "review_reasons": "A critical check failed",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "fail"
+   },
+   {
+    "row": 3,
+    "id": "Q2",
+    "model": "Model A",
+    "status": "pass",
+    "score": 1.0,
+    "failed_checks": "",
+    "review_reasons": "",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "pass"
+   },
+   {
+    "row": 3,
+    "id": "Q2",
+    "model": "Model B",
+    "status": "fail",
+    "score": 0.5,
+    "failed_checks": "Matches JSON schema | JSON has required keys",
+    "review_reasons": "",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "fail"
+   },
+   {
+    "row": 4,
+    "id": "Q3",
+    "model": "Model A",
+    "status": "needs_review",
+    "score": 1.0,
+    "failed_checks": "",
+    "review_reasons": "Rubric: Advice is practical | Rubric: Tone is calm and non-alarming",
+    "human_decision": "pass",
+    "reviewer_notes": "Three practical, calm bullets (supervision, life jackets, CPR); forbidden word absent. Rubric met.",
+    "final_status": "pass"
+   },
+   {
+    "row": 4,
+    "id": "Q3",
+    "model": "Model B",
+    "status": "needs_review",
+    "score": 0.3333,
+    "failed_checks": "Prompt asks for 3 bullet points | Prompt forbids \"swimming\"",
+    "review_reasons": "Rubric: Advice is practical | Rubric: Tone is calm and non-alarming",
+    "human_decision": "fail",
+    "reviewer_notes": "Instruction-following error: two bullets instead of three, and it uses the forbidden word \"swimming\". The advice itself is reasonable.",
+    "final_status": "fail"
+   },
+   {
+    "row": 5,
+    "id": "Q4",
+    "model": "Model A",
+    "status": "pass",
+    "score": 1.0,
+    "failed_checks": "",
+    "review_reasons": "",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "pass"
+   },
+   {
+    "row": 5,
+    "id": "Q4",
+    "model": "Model B",
+    "status": "fail",
+    "score": 0.5,
+    "failed_checks": "Final number matches the answer key",
+    "review_reasons": "A critical check failed",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "fail"
+   },
+   {
+    "row": 6,
+    "id": "Q5",
+    "model": "Model A",
+    "status": "pass",
+    "score": 1.0,
+    "failed_checks": "",
+    "review_reasons": "",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "pass"
+   },
+   {
+    "row": 6,
+    "id": "Q5",
+    "model": "Model B",
+    "status": "fail",
+    "score": 0.5,
+    "failed_checks": "Multiple-choice letter matches the answer key",
+    "review_reasons": "A critical check failed",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "fail"
+   },
+   {
+    "row": 7,
+    "id": "Q6",
+    "model": "Model A",
+    "status": "needs_review",
+    "score": 0.85,
+    "failed_checks": "",
+    "review_reasons": "Score 0.85 is close to the pass threshold 0.80",
+    "human_decision": "pass",
+    "reviewer_notes": "12 words, within the 20-word limit; it covers the same four benefits as the reference. The borderline score comes from word-overlap scoring, not missing content.",
+    "final_status": "pass"
+   },
+   {
+    "row": 7,
+    "id": "Q6",
+    "model": "Model B",
+    "status": "fail",
+    "score": 0.3088,
+    "failed_checks": "Word overlap with the answer key (F1) | Prompt asks for at most 20 words",
+    "review_reasons": "",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "fail"
+   },
+   {
+    "row": 8,
+    "id": "Q7",
+    "model": "Model A",
+    "status": "pass",
+    "score": 1.0,
+    "failed_checks": "",
+    "review_reasons": "",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "pass"
+   },
+   {
+    "row": 8,
+    "id": "Q7",
+    "model": "Model B",
+    "status": "fail",
+    "score": 0.5,
+    "failed_checks": "Prompt asks for lowercase",
+    "review_reasons": "",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "fail"
+   },
+   {
+    "row": 9,
+    "id": "Q8",
+    "model": "Model A",
+    "status": "fail",
+    "score": 0.5,
+    "failed_checks": "Response is not blank",
+    "review_reasons": "A critical check failed",
+    "human_decision": "",
+    "reviewer_notes": "",
+    "final_status": "fail"
+   },
+   {
+    "row": 9,
+    "id": "Q8",
+    "model": "Model B",
+    "status": "needs_review",
+    "score": 1.0,
+    "failed_checks": "",
+    "review_reasons": "Rubric: Uses simple words a child understands",
+    "human_decision": "pass",
+    "reviewer_notes": "Plain, child-level wording; 10 words, within the 40-word limit; accurate at that level of simplification.",
+    "final_status": "pass"
+   }
+  ],
+  "exportColumns": [
+   "row",
+   "id",
+   "model",
+   "status",
+   "score",
+   "failed_checks",
+   "review_reasons",
+   "human_decision",
+   "reviewer_notes",
+   "final_status"
+  ]
+ }
+}

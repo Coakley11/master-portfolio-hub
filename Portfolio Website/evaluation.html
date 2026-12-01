@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Evaluation &amp; Data Quality Case Studies — Daniel Cohen</title>
+  <meta name="description" content="Two worked case studies from Daniel Cohen's AI Data Quality Checker: spreadsheet data-quality review and rubric-based AI response evaluation, shown with the engine's real output on synthetic data.">
+  <link rel="canonical" href="https://coakley11.github.io/master-portfolio-hub/evaluation.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI Evaluation & Data Quality Case Studies — Daniel Cohen">
+  <meta property="og:description" content="Spreadsheet data-quality review and rubric-based AI response evaluation: findings, rubric decisions, reviewer notes and exports.">
+  <meta property="og:image" content="https://coakley11.github.io/master-portfolio-hub/assets/social-card.png">
+  <meta name="theme-color" content="#0f1419">
+  <link rel="icon" href="assets/brand/suite-mark.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/refresh.css">
+</head>
+<body data-page="evaluation">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo logo-mark"><span>Daniel Cohen<small>Founder · Daniel AI Suite</small></span></a>
+      <nav><ul class="nav-links"></ul></nav>
+    </div>
+  </header>
+
+  <main id="main">
+  <section class="hero hero--compact">
+    <div class="container">
+      <a href="index.html#data-quality" class="back-link">← Home</a>
+      <h1>AI Evaluation &amp; Data Quality</h1>
+      <p class="tagline">Two worked case studies: reviewing a messy spreadsheet, and evaluating AI responses against a rubric. Both use the real engine of my AI Data Quality Checker on synthetic data.</p>
+      <div class="detail-status-row" id="eval-status"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items:start;">
+        <div>
+          <h2 class="section-title">The project</h2>
+          <p class="pro-lead" id="dq-intro"></p>
+          <p class="engine-note" id="provenance"></p>
+        </div>
+        <div>
+          <h2 class="section-title">How this maps to evaluator and QA roles</h2>
+          <div class="table-wrap">
+            <table class="data-table" id="role-map">
+              <thead><tr><th scope="col">Role duty</th><th scope="col">Where you can see it here</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="case-a" aria-labelledby="case-a-title">
+    <div class="container">
+      <span class="eyebrow">Case Study A</span>
+      <h2 class="section-title" id="case-a-title">Spreadsheet data quality: a messy customer list</h2>
+      <p class="section-desc">From raw spreadsheet, to findings ranked by severity, to proposed corrections, to a human follow-up on what automation missed.</p>
+      <p class="callout" style="margin-bottom:1.5rem;"><strong>Portfolio demonstration.</strong> The customer records are synthetic sample data that ship with the checker, and every person and organisation in them is invented. The findings and cleaning proposals are the checker's actual output; the reviewer notes in step 5 were written for this demonstration and checked against that output.</p>
+      <div class="steps" id="case-a-steps"></div>
+    </div>
+  </section>
+
+  <section class="section" id="case-b" aria-labelledby="case-b-title">
+    <div class="container">
+      <span class="eyebrow">Case Study B</span>
+      <h2 class="section-title" id="case-b-title">AI response evaluation: two models, eight prompts, one rubric</h2>
+      <p class="section-desc">Deterministic checks first, then a rubric correction when the default settings produced false failures, then documented human decisions for the cases automation can't judge.</p>
+      <p class="callout" style="margin-bottom:1.5rem;"><strong>Portfolio demonstration.</strong> The prompts and both "model" responses are synthetic examples from the checker's sample file. They are not real model outputs, and they are not from any employer, client or recruitment test. The scores and statuses are the checker's actual output; the review decisions and notes in step 5 were entered for this demonstration.</p>
+      <div class="steps" id="case-b-steps"></div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="scope" aria-labelledby="scope-title">
+    <div class="container">
+      <h2 class="section-title" id="scope-title">Scope and limitations</h2>
+      <div class="grid-2">
+        <div class="card"><h3>What the checker does today</h3><ul id="does-list"></ul></div>
+        <div class="card"><h3>What it does not do (yet)</h3><ul id="doesnt-list"></ul></div>
+      </div>
+      <p class="honesty-note">This is independent project work. It is not a paid evaluation engagement, and no employer, client or recruitment-test material is used anywhere on this page.</p>
+      <div class="showcase-actions" style="margin-top:1.25rem;">
+        <a href="project.html?id=daniel-ai-data-quality-checker" class="btn btn-secondary btn-sm">Full project page</a>
+        <a href="qa.html" class="btn btn-ghost btn-sm">QA across the suite</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Contact me</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>Daniel Cohen · AI Quality Evaluation · Data Analytics · Founder of Daniel AI Suite</p></div>
+  </footer>
+
+  <script src="js/site-nav.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/evaluation.js"></script>
+</body>
+</html>

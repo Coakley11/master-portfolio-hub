@@ -36,16 +36,17 @@ CONTACT = [
 ]
 PORTFOLIO = "coakley11.github.io/master-portfolio-hub"
 
-HEADLINE = "Quantitative Analysis  •  Software Projects  •  Excel  •  Python & SQL"
+HEADLINE = "AI Quality Evaluation  •  Data Quality & Analytics  •  Product Management  •  Founder, Daniel AI Suite"
 
 SUMMARY = (
-    "Quantitative professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & "
+    "Analytical and product professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & "
     "Investments (Finance GPA 4.00), and Society of Actuaries Exams P, FM, and MFE. More than a decade of paid work "
-    "teaching college and K–12 mathematics and statistics, with hands-on responsibility for electronic records, grading "
-    "and scoring, accuracy review, written feedback, Excel, and remote instruction, plus earlier bookkeeping and "
-    "bank-reconciliation work. Separately builds independent technical projects in Python, SQL, and Excel — applications "
-    "and workbooks involving statistical modeling, simulation, data validation, and AI-output evaluation practice. "
-    "Open to remote part-time, contract, and project-based analytical work."
+    "teaching college and K–12 mathematics and statistics, with hands-on responsibility for grading and scoring against "
+    "answer keys, accuracy review, written feedback, electronic records, Excel, and remote instruction, plus earlier "
+    "bookkeeping and bank-reconciliation work. Founder and product owner of Daniel AI Suite (independent project work): "
+    "defines requirements and acceptance criteria, directs AI-assisted development, and evaluates and verifies "
+    "AI-generated work. Seeking remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality "
+    "assurance, spreadsheet QA, and data analysis."
 )
 
 # (title, org, period, [bullets]) — periods must match projects.json (checked below)
@@ -82,30 +83,30 @@ EXPERIENCE = [
 ]
 
 PROJECTS_INTRO = (
-    "Independent technical projects involving quantitative analysis, software development, and AI-assisted applications "
-    "(2024–Present): seven deployed Python/Streamlit applications plus SQL and Excel workbooks."
+    "Founder & Product Owner, Daniel AI Suite (independent project work, 2024–Present; not employment, no paid "
+    "subscriptions live). Defines requirements, priorities and acceptance criteria; directs AI development agents; "
+    "evaluates and verifies AI-generated work, documents defects, and re-tests fixes on desktop and mobile."
 )
 PROJECTS = [
-    ("AI Music Practice Coach", "Python, Streamlit, OpenAI API, Supabase",
-     "A nine-page practice studio — song catalog, section-focused practice, generated backing tracks, composition tools, "
-     "multitrack layering, recording analysis, and practice log — sharing one active-song state, with autosave, optional "
-     "cross-device restore, and a large automated test suite."),
-    ("Baseball Analytics", "Python, Streamlit, scikit-learn, Supabase",
-     "A multi-user fantasy baseball system: Decision Score draft recommendations, live draft rooms, uploaded-draft import "
-     "validation, shared leagues, and lineup and trade tools."),
-    ("Investment Explorer", "Python, Streamlit, yfinance",
-     "Portfolio analysis with a health score, Monte Carlo simulation, efficient-frontier optimization, and ETF overlap "
-     "analysis, presented for both beginner and advanced users."),
-    ("Applied Mathematical Intelligence (AMI) and Command Center", "Python, Streamlit, Supabase",
-     "Modular labs for problem solving, game prediction, expected value, disease modeling, and AI-training visualization, "
-     "with a shared hub that routes users and results across the suite."),
+    ("AI Data Quality Checker", "Python, pandas, Streamlit",
+     "Scans CSV/Excel files across nine categories (duplicates, missing, invalid, inconsistent, cross-column) with "
+     "Definite / Likely / Needs-review severity and plain-English explanations; evaluates AI responses with 22 rubric "
+     "check types, a Model A vs B sign test, and a human review queue whose decisions and notes go into the export."),
+    ("Baseball Explorer", "Python, Streamlit, scikit-learn, Supabase",
+     "Fantasy baseball decision support: explainable Decision Score draft engine, Random Forest projections with holdout "
+     "error, significance-tested comparisons, live multiplayer draft rooms verified on desktop and phone, and a League "
+     "Discussion Room in development."),
+    ("AI Music Practice Coach", "Python, Streamlit, NumPy audio",
+     "Practice studio with Key Cycling through all keys, concert/written/guitar-shape transposition, generated backing "
+     "tracks, improvisation missions, and an instrument-aware AMI coach; musical-correctness QA with baseline-vs-candidate "
+     "regression comparisons."),
+    ("Investment Explorer, Robotics Lab and Command Center", "Python, Streamlit, MuJoCo, Supabase",
+     "Portfolio health, efficient frontier, Monte Carlo and TWR/XIRR analysis; a simulation-first humanoid robotics lab "
+     "with measurable mission criteria; and a suite hub with account-isolated activity tracking."),
     ("SQL & Excel workbooks", "Excel, SQL",
      "Practice workbooks with PivotTables, KPI dashboards, and structured SQL queries across finance, insurance, credit "
      "risk, and sports data, including an AI-evaluation practice workbook (150-row dataset, prompt rating, pairwise "
      "comparison) — independent practice, not paid evaluation work."),
-    ("Other projects", "Python, Streamlit",
-     "NBA Playoff Companion (live games, bracket, matchup analysis) and Future Lens (prototype AI-transition scenario "
-     "simulator)."),
 ]
 
 SKILLS = [
@@ -116,7 +117,8 @@ SKILLS = [
      "Probability, statistical inference, regression, and financial mathematics, from graduate coursework, SOA Exams P/FM/MFE, and college-level teaching."),
     ("Project-based skills",
      "Python (Pandas, NumPy, scikit-learn), SQL, Streamlit, Plotly, APIs, Git/GitHub, Supabase; Monte Carlo simulation and "
-     "portfolio optimization; automated and regression testing; AI-assisted development; AI-output evaluation practice."),
+     "portfolio optimization; rubric-based AI response evaluation; data validation and spreadsheet QA; acceptance criteria, "
+     "regression and browser testing; product management and AI-assisted development."),
 ]
 
 EDUCATION = [

@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""Validate site positioning, links, and screenshots; fail if old PM/TPM positioning reappears.
+"""Validate site positioning, accuracy guardrails, links and screenshots.
+
+December 2026 positioning: AI quality evaluation, data quality and analytics, plus
+founder / product-owner work on Daniel AI Suite. Product-management language is now
+allowed, but these factual guardrails remain:
+
+* Employment history stays factual; Daniel AI Suite is never listed as employment.
+* AI evaluation is framed as project work, not prior paid employment.
+* No claims that unverified or planned features are live (billing, physical robot,
+  sheet-music analysis, an LLM-based AMI, multiplayer production-readiness).
+* No salary figures; availability states remote part-time and 15–20 hours/week.
+* Every referenced screenshot exists; private repositories expose no GitHub links.
 
 Run from anywhere: python scripts/validate-positioning.py
 """
@@ -12,44 +23,44 @@ import sys
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / "Portfolio Website"
-HEADLINE = "Daniel Cohen — Quantitative Analytics, AI & Data Portfolio"
-AVAILABILITY = "Open to remote part-time, contract, project-based, and flexible analytical opportunities."
-TAGLINE = "Statistics • Excel • Python • SQL • AI Evaluation • Data Analysis • Quantitative Modeling"
+HEADLINE_PARTS = ["AI Quality Evaluation", "Data Quality & Analytics", "Product Management", "Founder of Daniel AI Suite"]
 
-# Phrases that signal the retired Product Manager / Technical Manager positioning.
+# Over-claims the portfolio must never make (regex, case-insensitive).
 BANNED = [
-    r"product manager", r"technical manager", r"technical product", r"ai product",
-    r"product owner", r"product strategy", r"product management", r"product ownership",
-    r"product direction", r"release readiness", r"acceptance criteria", r"\bTPM\b",
-    r"fully remote u\.s", r"role targets", r"flagship product",
+    r"subscriptions? (are|is) (now )?live", r"paid subscribers", r"\brevenue of\b", r"customers? (use|rely)",
+    r"physical (humanoid )?robot (has been|was) (built|constructed)", r"robot (can|is able to) walk",
+    r"AMI (analy[sz]es|reads) (your )?(uploaded )?sheet music", r"AMI is (an|a large) language model",
+    r"multiplayer is (fully )?production[- ]ready", r"\$\d{2,3},?\d{3}\b",
+    r"salary (expectation|requirement|range)|(expected|desired) salary",
+    r"AI Evaluation & Response Review", r"years? as an AI evaluator", r"hand-?coded (every|all)",
+    r"1,242 tests", r"151 automated test modules", r"circle of fifths option",
 ]
-SCAN = ["index.html", "resume.html", "career-profile.html", "executive-summary.html", "contact.html",
-        "data/projects.json", "js/main.js", "js/resume-pages.js", "js/project-detail.js"]
-ALLOW_IN_FILES: dict[str, list[str]] = {}  # file -> patterns allowed there
+SCAN = ["index.html", "evaluation.html", "qa.html", "project.html", "resume.html", "career-profile.html",
+        "executive-summary.html", "contact.html", "data/projects.json", "data/case-studies.json",
+        "js/main.js", "js/resume-pages.js", "js/project-detail.js", "js/evaluation.js"]
 
 
 def main() -> int:
     errors: list[str] = []
     data = json.loads((SITE / "data/projects.json").read_text(encoding="utf-8"))
-    site = data["site"]
+    site, pos = data["site"], data.get("positioning", {})
 
-    if site["title"] != HEADLINE:
-        errors.append(f"site.title != approved headline: {site['title']!r}")
-    if site["tagline"] != TAGLINE:
-        errors.append(f"site.tagline != approved supporting line: {site['tagline']!r}")
-    if site.get("availability") != AVAILABILITY:
-        errors.append("site.availability missing or changed")
-    if "Quantitative Analytics, AI &amp; Data" not in (SITE / "index.html").read_text(encoding="utf-8"):
-        errors.append("index.html <h1> does not carry the approved headline")
+    if pos.get("headlineParts") != HEADLINE_PARTS:
+        errors.append(f"positioning.headlineParts changed: {pos.get('headlineParts')!r}")
+    avail = json.dumps(pos.get("availability", {}), ensure_ascii=False) + site.get("availability", "")
+    for needle in ("remote", "part-time", "15–20"):
+        if needle not in avail:
+            errors.append(f"availability must mention {needle!r}")
 
     for rel in SCAN:
         text = (SITE / rel).read_text(encoding="utf-8")
         for pat in BANNED:
-            if pat in ALLOW_IN_FILES.get(rel, []):
-                continue
             for m in re.finditer(pat, text, flags=re.I):
+                before = text[max(0, m.start() - 16):m.start()].lower()
+                if re.search(r"\b(no|not|never)\b[^.]*$|n't\s*$", before):
+                    continue  # negated statement, e.g. "no paid subscriptions are live"
                 line = text.count("\n", 0, m.start()) + 1
-                errors.append(f"{rel}:{line}: banned positioning phrase /{pat}/")
+                errors.append(f"{rel}:{line}: banned over-claim /{pat}/: {m.group(0)!r}")
 
     # Factual employment history vs. independent projects
     exp = data["resume"]["experience"]
@@ -60,42 +71,47 @@ def main() -> int:
     for needle in ("Village Copier", "CureMD", "Independent Tutoring Business"):
         if needle not in titles:
             errors.append(f"employment history missing: {needle}")
-    if "Independent Developer" in titles or "Daniel AI Suite" in titles:
+    if "Daniel AI Suite" in titles or "Founder" in titles:
         errors.append("Daniel AI Suite must not be listed as employment; use resume.independentProjects")
     ip = data["resume"].get("independentProjects")
     if not ip or "not prior corporate" not in ip.get("note", ""):
         errors.append("resume.independentProjects missing its 'not prior corporate ... employment' note")
-    if re.search(r"AI Evaluation & Response Review", json.dumps(data), flags=re.I):
-        errors.append("AI evaluation must be framed as project/practice work, not employment")
 
-    # Resume button label and link
+    # Resume link and label
     if not (SITE / site["resumePdf"]).exists():
         errors.append(f"resume PDF missing: {site['resumePdf']}")
-    js = (SITE / "js/main.js").read_text(encoding="utf-8")
-    if "Resume (PDF)" not in js:
-        errors.append("main.js lacks neutral 'Resume (PDF)' label")
+    if "Résumé (PDF)" not in (SITE / "js/main.js").read_text(encoding="utf-8"):
+        errors.append("main.js lacks the 'Résumé (PDF)' label")
 
-    # Every screenshot referenced by a project must exist
+    # Projects: status, screenshots, private repos
+    valid_status = {"live", "dev", "await", "proto", "planned"}
     for repo in data["repos"]:
-        for rel in repo.get("screenshots", []):
-            if not (SITE / rel).exists():
-                errors.append(f"{repo['id']}: missing screenshot {rel}")
-        hero = repo.get("heroScreenshot")
-        if hero and repo.get("screenshots") and not any(s.endswith("/" + hero) for s in repo["screenshots"]):
-            errors.append(f"{repo['id']}: hero {hero} not in screenshots list")
-    music = next(r for r in data["repos"] if r["id"] == "ai-music-practice-coach")
-    if not 4 <= len(music["screenshots"]) <= 6:
-        errors.append(f"Music Coach should show 4-6 screenshots, has {len(music['screenshots'])}")
-    if re.search(r"\b\d[\d,]*\+?\s+(automated\s+)?tests\b", json.dumps(music), flags=re.I):
-        errors.append("Music Coach copy states a specific test count; describe the suite without a number")
-
-    # Live/GitHub links preserved
-    for repo in data["repos"]:
+        rid = repo["id"]
+        if repo.get("statusKey") not in valid_status:
+            errors.append(f"{rid}: statusKey missing or invalid")
+        for shot in repo.get("screenshots", []):
+            src = shot if isinstance(shot, str) else shot.get("src", "")
+            if not (SITE / src).exists():
+                errors.append(f"{rid}: missing screenshot {src}")
+            if isinstance(shot, dict) and shot.get("status") and shot["status"] not in valid_status:
+                errors.append(f"{rid}: bad screenshot status {shot['status']}")
+        if repo.get("private") and (repo.get("github") or repo.get("readme")):
+            errors.append(f"{rid}: private repository must not expose GitHub links")
         if repo.get("github") and not repo["github"].startswith("https://github.com/Coakley11/"):
-            errors.append(f"{repo['id']}: unexpected github link")
+            errors.append(f"{rid}: unexpected github link")
+        for g in repo.get("featureStatus", []):
+            if g.get("status") not in valid_status:
+                errors.append(f"{rid}: featureStatus group with invalid status {g.get('status')}")
 
-    print("title:", site["title"])
-    print("music screenshots:", len(music["screenshots"]), "hero:", music["heroScreenshot"])
+    major = ["daniel-ai-data-quality-checker", "baseball-stat-app", "ai-music-practice-coach", "daniel-ai-robotics"]
+    for rid in major:
+        repo = next(r for r in data["repos"] if r["id"] == rid)
+        n = len(repo.get("screenshots", []))
+        if n and not 3 <= n <= 10:
+            errors.append(f"{rid}: expected 3–10 screenshots, has {n}")
+
+    print("headline:", " · ".join(pos.get("headlineParts", [])))
+    print("screenshots:", {r["id"]: len(r.get("screenshots", [])) for r in data["repos"]})
     if errors:
         print(f"FAILED ({len(errors)}):")
         for e in errors:

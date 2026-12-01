@@ -1,179 +1,134 @@
 const DATA_PATH = 'data/projects.json';
+const P = window.Portfolio;
+const esc = P.esc;
 
-function humanizeScreenshotName(filename) {
-  const stem = (filename || '').replace(/\.png$/i, '');
-  return stem
-    .replace(/^\d+-/, '')
-    .replace(/[-_]+/g, ' ')
-    .replace(/\b\w/g, (c) => c.toUpperCase());
+const STATUS_ORDER = ['live', 'dev', 'await', 'proto', 'planned'];
+
+function list(items) {
+  return `<ul>${(items || []).map(i => `<li>${i}</li>`).join('')}</ul>`;
 }
 
-function escapeAttr(value) {
-  return String(value || '')
-    .replace(/&/g, '&amp;')
-    .replace(/"/g, '&quot;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
-}
-
-function galleryItemsFromShots(shots, title) {
-  return (shots || []).map((src) => {
-    const fname = src.split('/').pop() || 'screenshot.png';
-    const caption = humanizeScreenshotName(fname);
-    return {
-      src,
-      caption,
-      alt: `${title} — ${caption}`
-    };
-  });
-}
-
-function screenshotImg(src, alt, galleryId, index) {
-  const fname = src.split('/').pop() || 'screenshot.png';
-  const caption = humanizeScreenshotName(fname);
+function featureStatusHtml(groups) {
+  if (!groups || !groups.length) return '';
+  const sorted = groups.slice().sort((a, b) => STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status));
   return `
-    <figure class="screenshot-figure">
-      <button type="button" class="screenshot-trigger"
-        data-lightbox-open data-lightbox-gallery="${escapeAttr(galleryId)}" data-lightbox-index="${Number(index) || 0}"
-        aria-label="Enlarge screenshot: ${escapeAttr(caption)}">
-        <img src="${src}" alt="${escapeAttr(alt)} — ${escapeAttr(caption)}" class="screenshot-img" loading="lazy"
-          onerror="this.classList.add('screenshot-img--missing');this.nextElementSibling?.classList.add('screenshot-missing--show')">
-        <span class="screenshot-missing">Add file: <code>${escapeAttr(fname)}</code></span>
-        <span class="screenshot-zoom-hint" aria-hidden="true">Expand</span>
-      </button>
-      <figcaption class="screenshot-caption">${caption}</figcaption>
-    </figure>`;
-}
-
-function liveAppButton(project) {
-  if (project.liveUrl) {
-    return `<a href="${project.liveUrl}" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live App</a>`;
-  }
-  return `<span class="btn btn-sm btn-disabled" title="Add liveUrl in projects.json">Live App</span>`;
-}
-
-function caseStudyHtml(cs) {
-  if (!cs) return '';
-  const steps = [
-    ['Problem', cs.problem],
-    ['Data', cs.data],
-    ['Analysis', cs.analysis],
-    ['Modeling', cs.modeling],
-    ['Insights', cs.insights],
-    ['Results', cs.results]
-  ];
-  return `
-    <div class="detail-block">
-      <h3>Analytics Case Study</h3>
-      ${steps.map(([label, text]) => `
-        <div class="case-step">
-          <strong>${label}</strong>
-          <p>${text}</p>
-        </div>
-      `).join('')}
+    <div class="detail-block" id="features">
+      <h3>Capabilities by verification status</h3>
+      <p class="sidebar-note">Reviewed against the repository, branches and QA records on December 1, 2026.</p>
+      ${sorted.map(g => `
+        <div class="feature-status-group">
+          <h4>${P.statusBadge(g.status, g.label)}${g.heading ? ` <span>${esc(g.heading)}</span>` : ''}</h4>
+          ${list(g.items)}
+        </div>`).join('')}
     </div>`;
 }
 
-function analyticalFramingHtml(pf) {
-  if (!pf) return '';
-  const decisions = (pf.keyDecisions || [])
-    .map(d => `<li>${d}</li>`).join('');
+function sectionsHtml(sections) {
+  return (sections || []).map(sec => `
+    <div class="detail-block"${sec.id ? ` id="${esc(sec.id)}"` : ''}>
+      <h3>${esc(sec.title)}${sec.status ? ' ' + P.statusBadge(sec.status) : ''}</h3>
+      ${sec.body ? `<p>${sec.body}</p>` : ''}
+      ${sec.items ? list(sec.items) : ''}
+    </div>`).join('');
+}
+
+function qaHtml(project) {
+  if (!project.qaExamples || !project.qaExamples.length) return '';
+  return `
+    <div class="detail-block" id="qa">
+      <h3>Quality assurance examples</h3>
+      ${project.qaSummary ? `<p>${project.qaSummary}</p>` : ''}
+      ${project.qaExamples.map(e => `<div class="qa-example"><b>${esc(e.title)}</b><span>${esc(e.text)}</span>${e.ref ? ` <span class="ref">${esc(e.ref)}</span>` : ''}</div>`).join('')}
+      <a class="card-link" href="qa.html">QA approach across the suite →</a>
+    </div>`;
+}
+
+function transferHtml(items) {
+  if (!items || !items.length) return '';
   return `
     <div class="detail-block">
-      <h3>Analytical Framing</h3>
-      <div class="case-step">
-        <strong>Problem</strong>
-        <p>${pf.problem}</p>
-      </div>
-      <div class="case-step">
-        <strong>My role</strong>
-        <p>${pf.myRole}</p>
-      </div>
-      ${decisions ? `
-      <div class="case-step">
-        <strong>Key analytical &amp; technical decisions</strong>
-        <ul>${decisions}</ul>
-      </div>` : ''}
-      <div class="case-step">
-        <strong>Why this matters</strong>
-        <p>${pf.whyItMatters}</p>
-      </div>
+      <h3>Transferable skills shown by this project</h3>
+      <ul class="transfer-list">${items.map(t => `<li><b>${esc(t.skill)}</b>${esc(t.text)}</li>`).join('')}</ul>
     </div>`;
 }
 
 function renderProject(project) {
   const title = project.displayName || project.name;
   document.getElementById('project-title').textContent = title;
-  document.getElementById('project-tagline').textContent = project.oneLiner || project.purpose;
+  document.getElementById('project-tagline').innerHTML = project.oneLiner || '';
+  const statusRow = document.getElementById('project-status');
+  if (statusRow) {
+    statusRow.innerHTML = `${P.statusBadge(project.statusKey, project.statusLabel)}${project.private ? '<span class="tech-tag">Private repository</span>' : ''}`;
+  }
   document.title = `${title} — Daniel Cohen Portfolio`;
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute('content', `${title}: ${(project.oneLiner || '').replace(/<[^>]+>/g, '')}`);
 
   const shots = project.screenshots || [];
-  if (window.PortfolioLightbox && shots.length) {
-    window.PortfolioLightbox.registerGallery(project.id, galleryItemsFromShots(shots, title));
-  }
-  const hero = shots.length ? screenshotImg(shots[0], title, project.id, 0) : '';
+  P.registerGallery(project.id, shots, title);
+  const hero = shots.length ? P.shotFigure(shots[0], { galleryId: project.id, index: 0, title }) : '';
   const gallery = shots.length > 1
-    ? `<div class="screenshot-gallery">${shots.slice(1).map((s, i) => screenshotImg(s, title, project.id, i + 1)).join('')}</div>`
+    ? `<div class="screenshot-gallery">${shots.slice(1).map((s, i) => P.shotFigure(s, { galleryId: project.id, index: i + 1, title })).join('')}</div>`
     : '';
+  const shotNote = project.screenshotNote ? `<p class="engine-note">${project.screenshotNote}</p>` : '';
 
-  const highlights = (project.detailHighlights || [])
-    .map(h => `<li>${h}</li>`).join('');
-  const features = (project.keyFeatures || [])
-    .map(f => `<li>${f}</li>`).join('');
+  const pf = project.analyticalFraming || {};
+  const features = (project.keyFeatures || []).map(f => `<li>${f}</li>`).join('');
 
   document.getElementById('project-detail').innerHTML = `
     <div class="detail-layout">
       <div class="detail-main">
         ${hero}
         ${gallery}
+        ${shotNote}
         <div class="detail-block">
           <h3>Overview</h3>
           <p>${project.executiveSummary}</p>
         </div>
-        ${analyticalFramingHtml(project.analyticalFraming)}
+        ${pf.myRole ? `
         <div class="detail-block">
-          <h3>Analytics & Business Value</h3>
-          <p>${project.businessValue}</p>
-          <p style="margin-top:0.75rem;font-style:italic;">${project.recruiterTakeaway}</p>
-        </div>
-        ${highlights ? `
-          <div class="detail-block">
-            <h3>Portfolio Highlights</h3>
-            <ul>${highlights}</ul>
-          </div>` : ''}
-        ${(project.detailSections || []).map(sec => `
-          <div class="detail-block">
-            <h3>${sec.title}</h3>
-            <p>${sec.body}</p>
-          </div>
-        `).join('')}
-        ${caseStudyHtml(project.caseStudy)}
+          <h3>My role</h3>
+          <p>${pf.myRole}</p>
+          ${pf.keyDecisions && pf.keyDecisions.length ? `<h4 style="margin-top:0.75rem;">Key decisions</h4>${list(pf.keyDecisions)}` : ''}
+        </div>` : ''}
+        ${featureStatusHtml(project.featureStatus)}
+        ${sectionsHtml(project.detailSections)}
+        ${qaHtml(project)}
+        ${transferHtml(project.transferable)}
+        ${project.limitations && project.limitations.length ? `
+        <div class="detail-block">
+          <h3>Known limitations &amp; what this page does not claim</h3>
+          ${list(project.limitations)}
+        </div>` : ''}
       </div>
-      <aside class="detail-sidebar">
-        <h4>Actions</h4>
-        <div class="showcase-actions" style="margin-bottom:1.25rem;">
-          ${liveAppButton(project)}
-          <a href="${project.github}" class="btn btn-outline btn-sm" target="_blank" rel="noopener">GitHub</a>
-          <a href="${project.readme}" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">README</a>
-        </div>
+      <aside class="detail-sidebar" aria-label="Project facts">
         <h4>Status</h4>
-        <p style="color:var(--accent-2);font-size:0.88rem;margin-bottom:1rem;">${project.status}</p>
-        <h4>Readiness</h4>
-        <p style="color:var(--gold);font-size:0.88rem;margin-bottom:1rem;">${project.readiness}/10</p>
+        <div style="margin-bottom:0.6rem;">${P.statusBadge(project.statusKey, project.statusLabel)}</div>
+        ${project.statusNote ? `<p class="sidebar-note">${project.statusNote}</p>` : ''}
+        ${project.liveUrl || project.github ? `
+        <h4>Links</h4>
+        <div class="showcase-actions" style="margin-bottom:0.5rem;">
+          ${project.liveUrl ? `<a href="${esc(project.liveUrl)}" class="btn btn-primary btn-sm" target="_blank" rel="noopener">${esc(project.liveLabel || 'Open app')}</a>` : ''}
+          ${project.github ? `<a href="${esc(project.github)}" class="btn btn-outline btn-sm" target="_blank" rel="noopener">GitHub</a>` : ''}
+        </div>` : ''}
+        ${project.id === 'daniel-ai-data-quality-checker' ? '<p style="margin-bottom:1rem;"><a href="evaluation.html" class="btn btn-primary btn-sm">View the case studies</a></p>' : ''}
+        ${project.liveUrlNote ? `<p class="sidebar-note">${esc(project.liveUrlNote)}</p>` : ''}
+        ${project.private ? '<p class="sidebar-note">Source code is in a private repository; available to discuss on request.</p>' : ''}
+        ${project.evidence && project.evidence.length ? `<h4>Verification evidence</h4><ul style="padding-left:1rem;margin-bottom:1rem;">${project.evidence.map(e => `<li style="font-size:0.82rem;color:var(--muted);margin-bottom:0.35rem;">${e}</li>`).join('')}</ul>` : ''}
         <h4>Technologies</h4>
-        <div class="tech-tags" style="margin-bottom:1rem;">${(project.technologies || []).map(t => `<span class="tech-tag">${t}</span>`).join('')}</div>
-        ${(project.capabilityTags || []).length ? `<h4>Capabilities Demonstrated</h4><div class="tech-tags" style="margin-bottom:1rem;">${project.capabilityTags.map(t => `<span class="tech-tag tech-tag--cap">${t}</span>`).join('')}</div>` : ''}
-        ${features ? `<h4>Key Features</h4><ul style="list-style:none;padding:0;">${features.replace(/<li>/g, '<li style="font-size:0.84rem;color:var(--muted);margin-bottom:0.35rem;">▸ ')}</ul>` : ''}
+        <div class="tech-tags" style="margin-bottom:1rem;">${(project.technologies || []).map(t => `<span class="tech-tag">${esc(t)}</span>`).join('')}</div>
+        ${(project.capabilityTags || []).length ? `<h4>Capabilities demonstrated</h4><div class="tech-tags" style="margin-bottom:1rem;">${project.capabilityTags.map(t => `<span class="tech-tag tech-tag--cap">${esc(t)}</span>`).join('')}</div>` : ''}
+        ${features ? `<h4>Highlights</h4><ul style="padding-left:1rem;">${features.replace(/<li>/g, '<li style="font-size:0.84rem;color:var(--muted);margin-bottom:0.35rem;">')}</ul>` : ''}
       </aside>
-    </div>
-  `;
+    </div>`;
 }
 
 async function init() {
   const params = new URLSearchParams(window.location.search);
   const id = params.get('id');
+  const root = document.getElementById('project-detail');
   if (!id) {
-    document.getElementById('project-detail').innerHTML = '<p>Project not specified. <a href="index.html#projects">Return to projects</a>.</p>';
+    root.innerHTML = '<p>Project not specified. <a href="index.html#suite">Return to projects</a>.</p>';
     return;
   }
   try {
@@ -181,13 +136,13 @@ async function init() {
     const data = await res.json();
     const project = data.repos.find(p => p.id === id);
     if (!project) {
-      document.getElementById('project-detail').innerHTML = '<p>Project not found. <a href="index.html#projects">Return to projects</a>.</p>';
+      root.innerHTML = '<p>Project not found. <a href="index.html#suite">Return to projects</a>.</p>';
       return;
     }
     renderProject(project);
   } catch (err) {
     console.error(err);
-    document.getElementById('project-detail').innerHTML = '<p>Failed to load project data.</p>';
+    root.innerHTML = '<p>Failed to load project data.</p>';
   }
 }
 

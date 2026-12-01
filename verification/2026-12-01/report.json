@@ -1,0 +1,295 @@
+{
+ "desktop:index.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 19,
+  "ok": true
+ },
+ "desktop:evaluation.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "desktop:qa.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "desktop:resume.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "desktop:resume-preview.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "desktop:career-profile.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "desktop:executive-summary.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "desktop:contact.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 1,
+  "ok": true
+ },
+ "desktop:sql-excel.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "desktop:project.html?id=daniel-ai-data-quality-checker": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "desktop:project.html?id=baseball-stat-app": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 11,
+  "ok": true
+ },
+ "desktop:project.html?id=ai-music-practice-coach": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 8,
+  "ok": true
+ },
+ "desktop:project.html?id=daniel-ai-robotics": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 4,
+  "ok": true
+ },
+ "desktop:project.html?id=investment-portfolio-analyzer": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 7,
+  "ok": true
+ },
+ "desktop:project.html?id=daniel-ai-command-center": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 4,
+  "ok": true
+ },
+ "desktop:project.html?id=applied-mathematical-intelligence": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "desktop:project.html?id=nba-playoff-companion-ai": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "desktop:project.html?id=future-lens-ai-transition-simulator": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "mobile:index.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 19,
+  "ok": true
+ },
+ "mobile:evaluation.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "mobile:qa.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "mobile:resume.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "mobile:resume-preview.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "mobile:career-profile.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "mobile:executive-summary.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 0,
+  "ok": true
+ },
+ "mobile:contact.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 1,
+  "ok": true
+ },
+ "mobile:sql-excel.html": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "mobile:project.html?id=daniel-ai-data-quality-checker": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "mobile:project.html?id=baseball-stat-app": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 11,
+  "ok": true
+ },
+ "mobile:project.html?id=ai-music-practice-coach": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 8,
+  "ok": true
+ },
+ "mobile:project.html?id=daniel-ai-robotics": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 4,
+  "ok": true
+ },
+ "mobile:project.html?id=investment-portfolio-analyzer": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 7,
+  "ok": true
+ },
+ "mobile:project.html?id=daniel-ai-command-center": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 4,
+  "ok": true
+ },
+ "mobile:project.html?id=applied-mathematical-intelligence": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "mobile:project.html?id=nba-playoff-companion-ai": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "mobile:project.html?id=future-lens-ai-transition-simulator": {
+  "console_errors": [],
+  "broken_images": [],
+  "overflow_px": 0,
+  "missing_text": [],
+  "images": 5,
+  "ok": true
+ },
+ "mobile:menu": {
+  "evaluation_link_visible": true,
+  "aria_expanded": "true",
+  "ok": true
+ }
+}

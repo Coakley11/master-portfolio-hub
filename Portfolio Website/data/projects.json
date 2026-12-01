@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Daniel Cohen \u2014 Quantitative Analytics, AI & Data Portfolio",
-    "tagline": "Statistics \u2022 Excel \u2022 Python \u2022 SQL \u2022 AI Evaluation \u2022 Data Analysis \u2022 Quantitative Modeling",
+    "title": "Daniel Cohen — AI Quality Evaluation · Data Quality & Analytics · Product Management · Founder of Daniel AI Suite",
+    "tagline": "AI Quality Evaluation · Data Quality & Analytics · Product Management · Founder of Daniel AI Suite",
     "github": "https://github.com/Coakley11",
     "email": "daniel.cohen11@yahoo.com",
     "linkedin": "https://www.linkedin.com/in/daniel-cohen-355319340/",
@@ -15,13 +15,13 @@
     "resumeProjectBullets": "assets/docs/resume-project-descriptions.md",
     "careerProfile": "career-profile.html",
     "executiveSummary": "executive-summary.html",
-    "resumeNote": "A resume aligned to quantitative, data, and AI-evaluation work is being prepared; the PDF linked here is the current general resume.",
-    "availability": "Open to remote part-time, contract, project-based, and flexible analytical opportunities."
+    "resumeNote": "Two-page résumé: education, employment history, and Daniel AI Suite listed separately as independent project work.",
+    "availability": "Available for remote, part-time work (about 15–20 hours per week)."
   },
   "resume": {
     "name": "Daniel Cohen",
-    "headline": "Quantitative Analytics \u00b7 AI Evaluation \u00b7 Data Analysis \u00b7 Excel / Python / SQL",
-    "summary": "Quantitative professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & Investments (Finance GPA 4.00), and SOA Exams P, FM, MFE. More than a decade of paid work in college and K\u201312 mathematics instruction involving electronic records, grading and scoring, accuracy review, written feedback, Excel, remote teaching, and independent responsibility, plus earlier bookkeeping and bank-reconciliation work. Separately, independent technical projects \u2014 seven Python/Streamlit applications and SQL/Excel workbooks, including AI-evaluation practice \u2014 apply statistical modeling, simulation, and testing; this is independent project work, not prior corporate analytics, AI-evaluation, or software-engineering employment. Open to remote part-time, contract, project-based, and flexible analytical opportunities.",
+    "headline": "AI Quality Evaluation · Data Quality & Analytics · Product Management · Founder, Daniel AI Suite",
+    "summary": "Analytical and product professional with an M.A. in Statistics & Applied Mathematics (GPA 3.93), an MBA in Finance & Investments (Finance GPA 4.00) and SOA Exams P, FM, MFE. More than a decade of paid work in college and K–12 mathematics instruction involving grading and scoring, accuracy review, written feedback, electronic records, Excel and remote teaching, plus earlier bookkeeping and bank-reconciliation work. Founder and product owner of Daniel AI Suite (independent project work, not prior employment): defines requirements and acceptance criteria, directs AI-assisted development, and evaluates and verifies AI-generated work across products in data quality, sports analytics, music education, finance and robotics. Seeking remote, part-time work (about 15–20 hours/week) in AI quality evaluation, data quality assurance, spreadsheet QA and data analysis.",
     "education": [
       {
         "degree": "M.A. Statistics & Applied Mathematics",
@@ -30,18 +30,18 @@
       },
       {
         "degree": "MBA Finance & Investments",
-        "school": "Baruch College \u2014 Zicklin School of Business",
-        "detail": "Overall GPA: 3.88 \u00b7 Finance GPA: 4.00"
+        "school": "Baruch College — Zicklin School of Business",
+        "detail": "Overall GPA: 3.88 · Finance GPA: 4.00"
       },
       {
         "degree": "B.A. Mathematics & Economics",
         "school": "Queens College (CUNY Honors College)",
-        "detail": "Magna Cum Laude \u00b7 Arthur D. Gayer Memorial Award in Economics"
+        "detail": "Magna Cum Laude · Arthur D. Gayer Memorial Award in Economics"
       }
     ],
     "credentials": [
-      "Society of Actuaries \u2014 Exam P/1 (Probability), FM/2 (Financial Mathematics), MFE (Models for Financial Economics)",
-      "NYS Certification \u2014 CST Mathematics (004), Educating All Students (EAS)"
+      "Society of Actuaries — Exam P/1 (Probability), FM/2 (Financial Mathematics), MFE (Models for Financial Economics)",
+      "NYS Certification — CST Mathematics (004), Educating All Students (EAS)"
     ],
     "experience": [
       {
@@ -55,10 +55,10 @@
       {
         "title": "Full-Time High School Mathematics Teacher",
         "organization": "The Montfort Academy",
-        "period": "2024 \u2014 2026",
+        "period": "2024 — 2026",
         "bullets": [
           "Taught Algebra II, Geometry, and Pre-Calculus with emphasis on quantitative reasoning, functions, and data interpretation; supported Chemistry and Physics laboratory sessions requiring measurement and precision",
-          "Maintained electronic student records \u2014 grades, attendance, rosters, and assignment completion \u2014 including updates and corrections to recorded information",
+          "Maintained electronic student records — grades, attendance, rosters, and assignment completion — including updates and corrections to recorded information",
           "Created, administered, graded, and recorded exams, homework, quizzes, and written responses; reviewed work for mathematical accuracy, reasoning, and completeness",
           "Tracked student performance across marking periods and used grades, tests, and assignments to prepare progress information and communicate professionally with parents",
           "Created worksheets, assessments, instructional materials, reports, and professional correspondence using common office and school systems"
@@ -67,21 +67,21 @@
       {
         "title": "Permanent Full-Time Substitute Teacher",
         "organization": "Yeshiva Har Torah",
-        "period": "2021 \u2014 2024",
+        "period": "2021 — 2024",
         "bullets": [
-          "Delivered K\u20138 secular and Judaic studies instruction across multiple subjects and grade levels, following detailed teacher plans and school procedures across changing classrooms and schedules",
+          "Delivered K–8 secular and Judaic studies instruction across multiple subjects and grade levels, following detailed teacher plans and school procedures across changing classrooms and schedules",
           "Frequently received unfamiliar assignments on short notice, reviewed the available materials, and independently determined how to deliver the lesson and maintain classroom continuity",
           "Maintained and reviewed student work and classroom records while adapting to different teachers' requirements and routines; prepared science laboratory materials"
         ]
       },
       {
         "title": "College Mathematics & Statistics Instructor",
-        "organization": "Kingsborough Community College \u00b7 Queens College \u00b7 Pace University \u00b7 Yeshiva University",
-        "period": "2012 \u2014 2020 (institution-specific dates below)",
+        "organization": "Kingsborough Community College · Queens College · Pace University · Yeshiva University",
+        "period": "2012 — 2020 (institution-specific dates below)",
         "bullets": [
-          "Kingsborough Community College (CUNY), 2014\u20132019 \u2014 Full-Time Lecturer / Adjunct Lecturer: Quantitative Reasoning, College and Intermediate Algebra, Principles of Mathematics, Pre-Algebra; Scantron-based assessment",
-          "Queens College (CUNY) \u2014 Business Statistics Lab Professor (2012), with Excel and computer-lab instruction; Adjunct Lecturer (2015\u20132019): Probability & Statistics, Pre-Calculus, Calculus, College Algebra",
-          "Pace University (2020) \u2014 Mathematics for Life, College Algebra, and Calculus I, taught remotely by Zoom; Yeshiva University (2020) \u2014 Calculus III Problem Solving Seminar, taught remotely by Zoom",
+          "Kingsborough Community College (CUNY), 2014–2019 — Full-Time Lecturer / Adjunct Lecturer: Quantitative Reasoning, College and Intermediate Algebra, Principles of Mathematics, Pre-Algebra; Scantron-based assessment",
+          "Queens College (CUNY) — Business Statistics Lab Professor (2012), with Excel and computer-lab instruction; Adjunct Lecturer (2015–2019): Probability & Statistics, Pre-Calculus, Calculus, College Algebra",
+          "Pace University (2020) — Mathematics for Life, College Algebra, and Calculus I, taught remotely by Zoom; Yeshiva University (2020) — Calculus III Problem Solving Seminar, taught remotely by Zoom",
           "Independently taught college mathematics and statistics courses, prepared syllabi and instructional materials, managed course requirements, and met grading and reporting deadlines",
           "Graded exams, homework, and multi-step quantitative solutions; identified the step at which reasoning or calculations became incorrect and assigned partial credit",
           "Used answer keys and established scoring procedures, and entered and maintained student results in electronic grading systems or spreadsheets",
@@ -91,7 +91,7 @@
       {
         "title": "College Assistant & Academic Tutor",
         "organization": "Queens College",
-        "period": "2011 \u2014 2014",
+        "period": "2011 — 2014",
         "bullets": [
           "Tutored and reviewed student work in Statistics, Economics, and Finance; identified errors and provided targeted explanations and written feedback",
           "Diagnosed knowledge gaps and built targeted practice for data interpretation and financial quantitative reasoning"
@@ -99,8 +99,8 @@
       },
       {
         "title": "Mathematics & Statistics Tutor (employed / affiliated tutoring)",
-        "organization": "Tutor Doctor \u00b7 Club Z \u00b7 Private \u00b7 SAT Prep",
-        "period": "2011 \u2014 2024",
+        "organization": "Tutor Doctor · Club Z · Private · SAT Prep",
+        "period": "2011 — 2024",
         "bullets": [
           "Provided individualized instruction in Mathematics, Economics, Statistics, and Finance from remedial through advanced undergraduate levels, and SAT mathematics preparation",
           "Reviewed student work, identified errors, and gave targeted explanations and feedback"
@@ -109,7 +109,7 @@
       {
         "title": "Bookkeeping / Accounting Support",
         "organization": "Village Copier",
-        "period": "c. 2009 \u2014 2010",
+        "period": "c. 2009 — 2010",
         "bullets": [
           "Performed bookkeeping-related spreadsheet work and bank reconciliation, comparing printed and online bank records with electronic records and investigating discrepancies",
           "Entered financial information, used Excel calculations such as sums and averages, and corrected entries when amounts or records did not match",
@@ -126,200 +126,204 @@
       }
     ],
     "technicalSkills": [
-      "Statistics",
-      "Quantitative Modeling",
-      "Data Analysis",
+      "AI Response Evaluation",
+      "Rubric-Based Assessment",
+      "Data Validation",
+      "Data Quality Analysis",
+      "Spreadsheet QA",
       "Excel",
-      "Pivot Tables",
+      "PivotTables",
+      "Statistics",
+      "Hypothesis Testing",
+      "Regression",
+      "Monte Carlo Simulation",
       "SQL",
       "Python",
-      "Pandas",
-      "Data Visualization",
-      "Model-Output Validation",
-      "Data Validation / Accuracy Review",
-      "Simulation",
-      "Optimization",
+      "pandas",
       "Regression Testing",
-      "Streamlit",
-      "APIs",
-      "Supabase",
-      "Git / GitHub",
+      "Acceptance Criteria",
+      "Product Management",
       "AI-Assisted Development",
-      "AI Evaluation (project practice)"
+      "Streamlit",
+      "Supabase",
+      "Git / GitHub"
     ],
     "targetRoles": [
-      "Quantitative & Data Analysis",
-      "Excel & Spreadsheet Analytics",
-      "Records, Review & Scoring",
-      "AI Evaluation (project & practice work)",
-      "Data Validation, QA & Quantitative Review",
-      "Python / SQL Analytical Projects"
+      "AI Quality / Response / Model Evaluator",
+      "AI Training & Data Quality Specialist",
+      "AI Quality Assurance Analyst",
+      "Data Quality Analyst / Data Validation Specialist",
+      "Excel & Spreadsheet QA Analyst",
+      "Data, Statistical & Research Analyst"
     ],
     "targetRoleGroups": [
       {
-        "label": "Roles of interest",
+        "label": "Roles I'm seeking (remote, part-time, about 15–20 hours/week)",
         "roles": [
-          "Quantitative & Data Analysis",
-          "Excel & Spreadsheet Analytics",
-          "Records, Review & Scoring",
-          "AI Evaluation (project & practice work)",
-          "Data Validation, QA & Quantitative Review"
+          "AI Quality / Response / Model Evaluator",
+          "AI Training & Data Quality Specialist",
+          "AI Quality Assurance Analyst",
+          "Data Quality Analyst / Data Validation Specialist",
+          "Excel & Spreadsheet QA Analyst",
+          "Data, Statistical & Research Analyst"
         ]
       }
     ],
     "projectBullets": [
       {
+        "name": "AI Data Quality Checker",
+        "tech": "Python · pandas · Streamlit",
+        "bullets": [
+          "Spreadsheet QA across nine categories with Definite / Likely / Needs-review severity, plain-English explanations and CSV/JSON/Excel reports",
+          "Rubric-based AI response evaluation: answer-key, instruction and format checks, Model A vs B sign test, and a human review queue with documented decisions"
+        ]
+      },
+      {
+        "name": "Baseball Explorer",
+        "tech": "Python · Streamlit · scikit-learn · Supabase",
+        "bullets": [
+          "Explainable Decision Score draft engine, Random Forest projections and significance-tested player comparisons over Lahman data (1871–2025)",
+          "Live multiplayer draft rooms verified on desktop and phone; data-correctness fixes for name variants, rate-stat weighting and save ordering"
+        ]
+      },
+      {
         "name": "AI Music Practice Coach",
-        "tech": "Python \u00b7 Streamlit \u00b7 OpenAI \u00b7 Supabase",
+        "tech": "Python · Streamlit · NumPy audio",
         "bullets": [
-          "Built a nine-page practice studio sharing one active-song state across catalog, custom, and composed sources, with generated backing tracks, composition tools, practice logging, and AI coaching",
-          "Engineered key/state resolution, autosave and optional cloud restore, and a large automated test suite with documented acceptance checks"
+          "Key Cycling practice method with concert, written-key and guitar-shape transposition; generated backing tracks; practice missions; AMI music coach",
+          "Musical-correctness QA (chord qualities, keys, registers, tempo) with baseline-vs-candidate regression comparisons of 11,000+ tests"
         ]
       },
       {
-        "name": "Baseball Analytics",
-        "tech": "Python \u00b7 Streamlit \u00b7 scikit-learn \u00b7 Supabase",
+        "name": "Investment Explorer · Robotics Lab · Command Center",
+        "tech": "Python · Streamlit · MuJoCo · Supabase",
         "bullets": [
-          "Built shared leagues, live draft rooms, uploaded-draft import validation, lineup/trade workflows, and Decision Score recommendations as a multi-user system",
-          "Validated persistence, permissions, and collaborative behavior across the draft-to-season workflow"
-        ]
-      },
-      {
-        "name": "AI Command Center + AMI",
-        "tech": "Python \u00b7 Streamlit \u00b7 Supabase",
-        "bullets": [
-          "Built suite orchestration: resumable workflows, context handoffs, activity tracking, and modular AI decision labs",
-          "Returned explainable analytical insights across sibling applications through a shared activity schema"
-        ]
-      },
-      {
-        "name": "Investment Explorer",
-        "tech": "Python \u00b7 Streamlit \u00b7 yfinance",
-        "bullets": [
-          "Implemented Monte Carlo simulation, efficient-frontier optimization, and portfolio health scoring on a shared analytics core",
-          "Presented complex quantitative methods as adjustable, explainable analyses for beginner and advanced users"
+          "Portfolio health scoring, efficient frontier, Monte Carlo and TWR/XIRR performance measurement",
+          "Simulation-first humanoid robotics lab with measurable mission criteria; suite hub with account-isolated activity tracking"
         ]
       }
     ],
     "independentProjects": {
-      "title": "Independent Technical Projects \u2014 Daniel AI Suite",
-      "period": "2024 \u2014 Present",
-      "note": "Independent portfolio and project work \u2014 not prior corporate analytics, AI-evaluation, or software-engineering employment.",
+      "title": "Founder & Product Owner — Daniel AI Suite (independent project work)",
+      "period": "2024 — Present",
+      "note": "Independent portfolio and project work — not prior corporate analytics, AI-evaluation, or software-engineering employment. No paid subscriptions are live.",
       "bullets": [
-        "Designed, built, and maintained seven interconnected Streamlit applications covering statistical modeling, simulation, optimization, and decision support",
-        "Implemented multi-page systems with persistence, multi-user state, APIs, recommendation engines, and cross-app data handoffs (Supabase-backed patterns)",
-        "Created Excel/SQL practice workbooks with formulas, structured tables, PivotTables, KPI dashboards, and validation, including AI-evaluation practice datasets",
-        "Validated expected vs. actual behavior, diagnosed defects, and regression-tested changes using automated and manual checks"
+        "Founded and lead a portfolio of AI-assisted software products: AI Data Quality Checker, Baseball Explorer, AI Music Practice Coach, Robotics Lab, Investment Explorer and a central Command Center",
+        "Define requirements, priorities and acceptance criteria; direct multiple AI development agents on isolated branches; review and verify every result before release",
+        "Evaluate AI-generated code, recommendations and exercises for correctness; document defects with evidence; coordinate fixes and regression-test them on desktop and mobile",
+        "Built a data-quality and AI-response evaluation tool: nine-category spreadsheet scanning with severity levels, 22 rubric check types, a human review queue and audit-ready exports",
+        "Designed statistical and decision models: explainable draft recommendations, Random Forest projections with holdout error, Monte Carlo and efficient-frontier portfolio analysis"
       ]
     }
   },
   "careerProfile": {
     "title": "Career Profile",
-    "subtitle": "Quantitative training and teaching experience, supported by independent technical projects in Python, SQL, Excel, and AI tools \u00b7 Open to remote part-time, contract, and project-based work",
+    "subtitle": "Statistics, finance and a decade of teaching and assessment, applied as founder of Daniel AI Suite · Available for remote, part-time work (about 15–20 hours/week)",
     "sections": {
       "professionalBackground": {
         "title": "Professional Background",
         "paragraphs": [
-          "Daniel Cohen holds an M.A. in Statistics & Applied Mathematics (Hunter College, GPA 3.93), an MBA in Finance & Investments (Baruch College \u2014 Zicklin, Finance GPA 4.00), and a B.A. in Mathematics & Economics (Queens College \u2014 Magna Cum Laude). Society of Actuaries exams P/1, FM/2, and MFE ground his work in probability, financial mathematics, and risk thinking.",
-          "Paid work history spans more than a decade of college and K\u201312 mathematics instruction \u2014 Business Statistics labs with Excel, grading and scoring against answer keys, partial-credit decisions, written feedback, electronic grade and attendance records, progress reporting, and remote college teaching by Zoom \u2014 plus earlier bookkeeping and bank-reconciliation work at Village Copier. These roles built accuracy, clear communication, and independent responsibility."
+          "Daniel Cohen holds an M.A. in Statistics & Applied Mathematics (Hunter College, GPA 3.93), an MBA in Finance & Investments (Baruch College — Zicklin, Finance GPA 4.00), and a B.A. in Mathematics & Economics (Queens College — Magna Cum Laude). Society of Actuaries exams P/1, FM/2, and MFE ground his work in probability, financial mathematics, and risk thinking.",
+          "Paid work history spans more than a decade of college and K–12 mathematics instruction — Business Statistics labs with Excel, grading and scoring against answer keys, partial-credit decisions, written feedback, electronic grade and attendance records, progress reporting, and remote college teaching by Zoom — plus earlier bookkeeping and bank-reconciliation work at Village Copier. These roles built accuracy, clear communication, and independent responsibility."
         ]
       },
       "analyticsAiTransition": {
-        "title": "Independent Technical Projects",
+        "title": "Founder of Daniel AI Suite (independent project work)",
         "paragraphs": [
-          "Alongside that employment history, Daniel built a body of independent technical work. The Daniel AI Suite \u2014 seven deployed Streamlit applications plus SQL/Excel workbooks \u2014 applies statistical modeling, simulation, optimization, and testing to problems in finance, sports, music, and decision support.",
-          "In these projects he designs the analysis, implements it in Python, SQL, and Excel, checks results for accuracy, tests expected against actual behavior, diagnoses defects, and iterates, using AI-assisted tooling that he directs and verifies personally. This is independent project work and practice, not prior corporate analytics, AI-evaluation, or software-engineering employment.",
-          "Together \u2014 documented employment in teaching, scoring, records, and Excel, and demonstrated technical capability \u2014 these support part-time, contract, and project-based analytical assignments."
+          "Since 2024 Daniel has built Daniel AI Suite, a portfolio of AI-assisted products: an AI Data Quality Checker, Baseball Explorer, an AI Music Practice Coach, a Robotics Lab, Investment Explorer and a central Command Center.",
+          "His role is founder, product owner and lead reviewer. He identifies the problem, defines requirements and acceptance criteria, sets priorities, directs AI development agents, and evaluates their output: testing it against expected results, documenting defects, coordinating fixes and re-verifying before release. He does not hand-write every line of code; the domain logic, quality bar and decisions are his.",
+          "This is independent project work, not prior corporate analytics, AI-evaluation or software-engineering employment. It is the practical basis for the evaluation, data-quality and QA roles he is now seeking."
         ]
       },
       "portfolioHighlights": {
         "title": "Portfolio Highlights",
         "items": [
           {
-            "title": "AI Music Practice Coach (featured)",
-            "text": "Complex application logic: shared state across nine pages, generated audio, composition tools, persistence, AI coaching, and a large automated test suite."
+            "title": "AI Data Quality Checker",
+            "text": "Spreadsheet QA and rubric-based AI response evaluation, with a human review queue. See the two case studies."
           },
           {
-            "title": "Baseball Analytics",
-            "text": "Multi-user analytics system: shared leagues, live draft, import validation, permissions, lineup/trade tools, and recommendation scoring."
+            "title": "Baseball Explorer",
+            "text": "Explainable draft recommendations, ML projections, live multiplayer drafts, and a League Discussion Room in development."
           },
           {
-            "title": "Command Center + AMI",
-            "text": "Modular decision labs with explainable outputs, resumable work, and cross-application context handoffs."
+            "title": "AI Music Practice Coach",
+            "text": "Key Cycling, instrument-aware transposition, generated backing, missions and the AMI music coach."
           },
           {
-            "title": "Investment Explorer",
-            "text": "Quantitative finance: portfolio health scoring, efficient frontier, Monte Carlo simulation, and ETF overlap analysis."
+            "title": "Robotics Lab",
+            "text": "A simulation-first humanoid research platform with measurable mission criteria and safety gates."
           },
           {
-            "title": "Supporting suite",
-            "text": "NBA Playoff Companion, Future Lens, and SQL/Excel workbooks add live-data, scenario-modeling, and spreadsheet depth."
+            "title": "Investment Explorer & Command Center",
+            "text": "Portfolio analytics, and the suite hub with account-isolated activity tracking."
           }
         ]
       },
       "coreTechnicalSkills": {
         "title": "Core Quantitative & Technical Skills",
         "skills": [
-          "Statistics",
-          "Quantitative Modeling",
+          "AI Response Evaluation",
+          "Rubric-Based Assessment",
+          "Data Validation",
+          "Data Quality Analysis",
+          "Spreadsheet QA",
           "Excel",
+          "PivotTables",
+          "Statistics",
+          "Hypothesis Testing",
+          "Regression",
+          "Monte Carlo Simulation",
           "SQL",
           "Python",
-          "Pandas",
-          "AI Evaluation",
-          "Data Validation / QA",
-          "Data Visualization",
-          "Simulation",
-          "Optimization",
-          "Experimentation",
+          "pandas",
+          "Regression Testing",
+          "Acceptance Criteria",
+          "Product Management",
+          "AI-Assisted Development",
           "Streamlit",
-          "APIs",
           "Supabase",
           "Git / GitHub"
         ]
       },
       "targetRoles": {
-        "title": "Areas of Work",
-        "intro": "Open to remote part-time, contract, project-based, and flexible analytical opportunities in the areas below.",
+        "title": "Roles I'm Seeking",
+        "intro": "Available for remote, part-time work: about 15–20 hours per week.",
         "roles": [
           {
-            "role": "Quantitative & Data Analysis",
-            "fit": "Statistical analysis, modeling, simulation, and optimization \u2014 implemented in Python and SQL and demonstrated in the Investment Explorer, Baseball Analytics, and AMI projects."
+            "role": "AI Evaluation & AI Quality Assurance",
+            "fit": "Judging AI-generated responses for accuracy, completeness, relevance and instruction adherence; applying rubrics consistently; identifying factual and analytical errors; handling ambiguous cases with written reasoning."
           },
           {
-            "role": "Excel & Spreadsheet Analytics",
-            "fit": "Formulas, sorting, charts, and PivotTables used in college statistics labs, grade records, and bookkeeping reconciliation, plus KPI dashboards and pivot practice in the SQL & Excel portfolio."
+            "role": "Data Quality & Validation",
+            "fit": "Finding missing, duplicate, invalid and inconsistent records; verifying accuracy against sources and business rules; ranking findings by severity and documenting them clearly."
           },
           {
-            "role": "Records, Review & Scoring",
-            "fit": "Grading and scoring against answer keys and criteria, partial-credit decisions, written feedback, and maintaining electronic records across more than a decade of teaching."
+            "role": "Excel & Spreadsheet QA",
+            "fit": "Checking spreadsheet values, formats, error codes and calculations; cross-checking records against source documents; PivotTables and structured reporting."
           },
           {
-            "role": "AI Evaluation (project & practice work)",
-            "fit": "Independent practice rating prompts, comparing responses, and checking model outputs in the AI Evaluator workbook and the Music Coach \u2014 project work, not prior paid AI-evaluation employment."
-          },
-          {
-            "role": "Data Validation, QA & Quantitative Review",
-            "fit": "Accuracy checking and mathematical review from teaching and bookkeeping-reconciliation work, plus import validation and regression testing in independent projects."
+            "role": "Data, Statistical & Research Analysis",
+            "fit": "Hypothesis testing, regression, simulation and forecasting; turning a question into a defensible, explained answer."
           }
         ]
       }
     }
   },
   "executiveSummaryDoc": {
-    "title": "Daniel Cohen \u2014 Quantitative Analytics, AI & Data",
-    "subtitle": "Statistics, Excel, Python, SQL, and AI evaluation \u00b7 Open to remote part-time, contract, project-based, and flexible analytical opportunities",
+    "title": "Daniel Cohen — AI Quality Evaluation · Data Quality & Analytics · Founder of Daniel AI Suite",
+    "subtitle": "Available for remote, part-time work: about 15–20 hours per week — AI evaluation, data quality, spreadsheet QA and analysis",
     "keyStrengths": [
       "Quantitative training: M.A. Statistics & Applied Mathematics (3.93), MBA Finance (4.00), SOA Exams P, FM, MFE",
-      "More than a decade of paid teaching work: electronic records, grading and scoring, partial-credit review, written feedback, Excel, and remote college instruction",
-      "Earlier bookkeeping and bank-reconciliation work: Excel, source-document cross-checking, and discrepancy investigation",
-      "Independent technical projects: seven deployed Python/Streamlit applications and SQL/Excel workbooks, with expected-vs-actual testing and regression checks",
-      "AI-evaluation practice: self-built workbooks for prompt rating, pairwise comparison, and output checking (independent practice, not prior paid AI-evaluation employment)",
-      "Reliable independent work: deadline-driven, detail-oriented, and experienced working remotely"
+      "More than a decade of paid teaching: grading and scoring against answer keys, partial-credit decisions, written feedback, electronic records, Excel",
+      "Earlier bookkeeping and bank reconciliation: source-document cross-checking and discrepancy investigation",
+      "Founder and product owner of Daniel AI Suite: requirements, acceptance criteria, prioritisation, directing AI development agents",
+      "Evaluation and QA in practice: rubric-based AI response evaluation, spreadsheet data-quality review, regression and browser verification (independent project work)",
+      "Reliable independent remote work, about 15–20 hours/week"
     ],
     "quantitativeBackground": {
       "title": "Quantitative Background",
-      "text": "M.A. Statistics & Applied Mathematics, Hunter College (GPA 3.93). MBA Finance & Investments, Baruch College \u2014 Zicklin School of Business (Overall GPA 3.88, Finance GPA 4.00). B.A. Mathematics & Economics, Queens College \u2014 Magna Cum Laude, Arthur D. Gayer Memorial Award in Economics. Passed SOA Exams P/1, FM/2, and MFE. College lecturer at Kingsborough Community College and Queens College (Probability & Statistics, Calculus, Quantitative Reasoning); Business Statistics Lab Professor at Queens College with Excel instruction; high school mathematics teacher at The Montfort Academy (2024\u20132026)."
+      "text": "M.A. Statistics & Applied Mathematics, Hunter College (GPA 3.93). MBA Finance & Investments, Baruch College — Zicklin School of Business (Overall GPA 3.88, Finance GPA 4.00). B.A. Mathematics & Economics, Queens College — Magna Cum Laude, Arthur D. Gayer Memorial Award in Economics. Passed SOA Exams P/1, FM/2, and MFE. College lecturer at Kingsborough Community College and Queens College (Probability & Statistics, Calculus, Quantitative Reasoning); Business Statistics Lab Professor at Queens College with Excel instruction; high school mathematics teacher at The Montfort Academy (2024–2026)."
     },
     "technicalSkills": {
       "title": "Technical Skills",
@@ -343,240 +347,167 @@
       ]
     },
     "engineeringEvidence": {
-      "title": "Independent Project Evidence",
+      "title": "Evaluation & QA Evidence",
       "items": [
-        "Identified problems and built analytical tools across finance, sports, music, and suite orchestration",
-        "Designed multi-page workflows with persistence, state, APIs, and multi-user behavior (draft rooms, shared leagues)",
-        "Built recommendation and ranking systems (Decision Score, portfolio health, simulation-based decision support)",
-        "Validated behavior against expected results, diagnosed root causes, and regression-checked fixes",
-        "Practiced evaluating AI-generated outputs in self-built evaluator workbooks and in the Music Coach and AMI projects (independent practice)",
-        "Deployed and maintained working applications on Streamlit Cloud with honest scope labels where prototype"
+        "Baseball Explorer: \"Bobby Witt\" vs \"Bobby Witt Jr.\" made already-drafted players draftable again, and a second Max Muncy was hidden. Fixed with consistent name normalisation.",
+        "Music Practice Coach: The built-in Ebmaj7 guitar shape sounded a plain triad. It now includes its major seventh, and every built-in seventh-chord shape is checked automatically.",
+        "AI Data Quality Checker: On a 100-record fictional order file with an answer key of 26 planted problems, the automatic scan detected all 26 (31 findings on 26 records).",
+        "Robotics Lab: A mission passes only when the measured joint angle is within 0.08 rad of its target. It is never judged by eye.",
+        "Suite security & accounts: Every signed-in account was being clamped onto the owner's workspace in Investment Explorer. A type check rejected Streamlit's session object, and a cache returned one user's ID to everyone. The unit tests had missed it because they used plain dictionaries."
       ]
     },
     "analyticsProjects": {
       "title": "Analytics Projects",
       "items": [
-        "Portfolio health scoring, efficient frontier, Monte Carlo, ETF overlap (Investment Explorer)",
-        "Decision Score draft engine, shared leagues, lineup/trade workflows (Baseball Analytics)",
-        "EV, sports prediction, disease modeling, AI training labs (Applied Mathematical Intelligence)",
-        "Live playoff command center with matchup and legacy analytics (Basketball Playoff Companion)",
-        "SQL & Excel workbooks with KPI dashboards, pivot exercises, and AI evaluator practice"
+        "Spreadsheet data-quality scanning and AI response evaluation (AI Data Quality Checker)",
+        "Decision Score draft engine, Random Forest projections and significance-tested comparisons (Baseball Explorer)",
+        "Portfolio health, efficient frontier, Monte Carlo, TWR/XIRR (Investment Explorer)",
+        "EV, sports prediction and disease modeling labs (Applied Mathematical Intelligence)",
+        "SQL & Excel workbooks with KPI dashboards, pivot exercises and AI-evaluator practice"
       ]
     },
     "aiRelatedWork": {
       "title": "AI-Related Work",
       "items": [
-        "AI Evaluator & Analytics workbook (independent practice) \u2014 prompt rating, pairwise comparison, hallucination KPIs",
-        "AMI Train-an-AI / overfitting visualization and cross-app analytical insight handoffs",
-        "AI Music Practice Coach \u2014 adaptive practice tooling and optional AI coaching",
-        "Future Lens \u2014 taxonomy-driven AI transition scenarios through 2050",
-        "Command Center \u2014 suite activity, coach insights, and resume/continue orchestration"
+        "AI Data Quality Checker: deterministic rubric-based response evaluation with a human review queue",
+        "Directing and evaluating AI coding agents across the suite (requirements → review → verification)",
+        "AMI assistants: a rule-based Baseball draft coach and an instrument-aware Music coach",
+        "Robotics Lab: simulation-first humanoid research with a planned local-model conversation layer",
+        "AI Evaluator & Analytics workbook (independent practice): prompt rating, pairwise comparison"
       ]
     },
     "careerDirection": {
       "title": "Availability & Focus",
-      "text": "Daniel is open to remote part-time, contract, project-based, and flexible analytical work \u2014 quantitative and data analysis, Excel and spreadsheet work, records and scoring review, data validation and quantitative review, and Python/SQL assignments. His employment history is in teaching and earlier bookkeeping; the Daniel AI Suite is independent project work showing the technical depth he can bring."
+      "text": "Daniel is available for remote, part-time work (about 15–20 hours/week) as an AI quality or response evaluator, AI training and data-quality specialist, data-quality or spreadsheet QA analyst, or data/statistical/research analyst. His employment history is in teaching and earlier bookkeeping; Daniel AI Suite is independent project work showing the evaluation, QA and product skills he brings."
     }
   },
-  "aboutMe": {
-    "headline": "Quantitative Analytics \u00b7 AI Evaluation \u00b7 Data Analysis \u00b7 Excel / Python / SQL",
-    "subheadline": "M.A. Statistics \u00b7 MBA Finance \u00b7 SOA Exams \u00b7 Open to remote part-time, contract, and project-based work",
-    "paragraphs": [
-      "I analyze, model, and check quantitative information. My training \u2014 an M.A. in Statistics & Applied Mathematics, an MBA in Finance, and three SOA exams \u2014 is applied in seven independent projects: live applications and workbooks that use statistical modeling, simulation, optimization, and testing.",
-      "My employment history is in teaching and earlier bookkeeping: more than a decade of grading and scoring, maintaining electronic records, working in Excel, giving written feedback, teaching remotely, and meeting deadlines independently. Those jobs built the same habits good analytical work needs \u2014 accuracy, clear explanation, and reliability.",
-      "I am open to remote part-time, contract, project-based, and flexible analytical work \u2014 data analysis, Excel and SQL, records and scoring review, and quantitative or mathematical review."
-    ],
-    "pillars": [
-      {
-        "title": "Quantitative Analysis",
-        "text": "Statistics, probability, simulation, optimization, and financial modeling implemented in Python, SQL, and Excel."
-      },
-      {
-        "title": "Accuracy & Review",
-        "text": "Grading, scoring, and bookkeeping reconciliation experience, plus expected-vs-actual testing and regression checks in my projects."
-      },
-      {
-        "title": "AI Evaluation Practice",
-        "text": "Independent practice rating prompts, comparing responses, and checking model outputs, plus AI-assisted features built into applications."
-      },
-      {
-        "title": "Independent Projects",
-        "text": "Seven deployed applications and SQL/Excel workbooks designed, built, tested, and maintained end to end."
-      }
-    ]
-  },
-  "featuredAnalytics": [
-    {
-      "icon": "\ud83c\udfaf",
-      "title": "Accuracy & Validation",
-      "text": "Check results against expected behavior, document edge cases, and regression-test changes before release."
-    },
-    {
-      "icon": "\ud83e\udded",
-      "title": "Structured Analytical Workflows",
-      "text": "Multi-step workflows with clear inputs, outputs, and handoffs between analysis stages."
-    },
-    {
-      "icon": "\ud83d\udd17",
-      "title": "Data & State Management",
-      "text": "Persistence, shared state, imports, and cross-application context handled reliably across sessions and users."
-    },
-    {
-      "icon": "\ud83e\udd16",
-      "title": "AI Evaluation Practice",
-      "text": "Practice rating, comparing, and checking AI outputs, plus AI-assisted features built into real applications."
-    },
-    {
-      "icon": "\ud83d\udcca",
-      "title": "Quantitative Modeling",
-      "text": "Simulation, optimization, and statistical methods turned into adjustable, explainable analyses."
-    },
-    {
-      "icon": "\ud83e\uddea",
-      "title": "Test \u00b7 Diagnose \u00b7 Iterate",
-      "text": "Expected-vs-actual testing, root-cause diagnosis, and iterative improvement on live systems."
-    }
-  ],
-  "skillsDashboard": [
-    {
-      "name": "Python",
-      "level": 92,
-      "category": "Engineering"
-    },
-    {
-      "name": "SQL",
-      "level": 88,
-      "category": "Data"
-    },
-    {
-      "name": "Streamlit",
-      "level": 90,
-      "category": "Engineering"
-    },
-    {
-      "name": "Pandas",
-      "level": 90,
-      "category": "Data"
-    },
-    {
-      "name": "Statistics",
-      "level": 88,
-      "category": "Analytics"
-    },
-    {
-      "name": "Machine Learning",
-      "level": 82,
-      "category": "Analytics"
-    },
-    {
-      "name": "Data Visualization",
-      "level": 86,
-      "category": "Analytics"
-    },
-    {
-      "name": "Excel",
-      "level": 85,
-      "category": "Data"
-    },
-    {
-      "name": "Git / GitHub",
-      "level": 88,
-      "category": "Engineering"
-    },
-    {
-      "name": "AI-Assisted Development",
-      "level": 90,
-      "category": "Engineering"
-    }
-  ],
   "flagshipIds": [
-    "ai-music-practice-coach",
+    "daniel-ai-data-quality-checker",
     "baseball-stat-app",
-    "daniel-ai-command-center",
-    "investment-portfolio-analyzer"
+    "ai-music-practice-coach",
+    "daniel-ai-robotics",
+    "investment-portfolio-analyzer",
+    "daniel-ai-command-center"
   ],
   "summary": {
-    "headline": "Quantitative Analytics, AI & Data",
+    "headline": "AI Quality Evaluation · Data Quality & Analytics · Product Management · Founder of Daniel AI Suite",
     "paragraphs": [
-      "With an M.A. in Statistics, an MBA in Finance, and more than a decade of teaching, grading, and records work, I build and check quantitative tools \u2014 seven independent Python applications and SQL/Excel workbooks that apply statistical modeling, simulation, and careful validation."
+      "I'm an analytical and product professional with graduate training in <strong>statistics</strong> (M.A., GPA 3.93) and <strong>finance</strong> (MBA, Finance GPA 4.00), three passed actuarial exams, and more than a decade of teaching, grading and assessment work in mathematics and statistics.",
+      "I'm also the founder and product owner of <strong>Daniel AI Suite</strong>, a portfolio of AI-assisted software products in sports analytics, music education, data quality, investment analysis and robotics. I define what each product must do, set priorities and acceptance criteria, direct AI development agents, and verify the results. Much of that work is evaluating AI-generated output, finding defects, and documenting what is and isn't correct.",
+      "I'm looking for flexible, remote, part-time work in <strong>AI quality evaluation, data quality assurance, spreadsheet QA, data analysis</strong> and related analytical services."
     ],
     "skills": [
-      "Statistics",
-      "Quantitative Modeling",
-      "Data Analysis",
+      "Rubric-based evaluation",
+      "Accuracy & completeness review",
+      "Instruction-adherence checks",
+      "Factual & analytical error detection",
+      "Edge cases & ambiguous cases",
+      "Documented reasoning",
+      "Acceptance criteria",
+      "Regression testing",
+      "Desktop & mobile browser QA",
+      "Data validation",
+      "Missing / duplicate / invalid detection",
+      "Consistency checks",
+      "Reconciliation",
       "Excel",
-      "SQL",
-      "Python",
-      "Data Validation",
-      "Simulation",
-      "Optimization",
-      "Pandas",
-      "Streamlit",
-      "Supabase",
-      "AI Evaluation (practice)"
+      "PivotTables",
+      "Formula & error-value checks"
     ]
   },
   "recruiterQuickScan": [
     {
-      "question": "What work?",
-      "answer": "Quantitative and data analysis, Excel/SQL/Python assignments, records and scoring review, data validation, and AI-evaluation practice work."
+      "question": "What I'm looking for",
+      "answer": "Remote, part-time work (about 15–20 hours/week): AI evaluation, data quality, spreadsheet QA, and data or statistical analysis."
     },
     {
-      "question": "Availability?",
-      "answer": "Open to remote part-time, contract, project-based, and flexible analytical opportunities."
+      "question": "Background",
+      "answer": "M.A. Statistics &amp; Applied Mathematics, MBA Finance &amp; Investments, SOA Exams P/FM/MFE. More than ten years of teaching, grading and scoring."
     },
     {
-      "question": "Employment history?",
-      "answer": "10+ years teaching college and K\u201312 mathematics (grading and scoring, electronic records, Excel, remote instruction); earlier bookkeeping and bank-reconciliation work."
+      "question": "Evaluation & QA evidence",
+      "answer": "<a href=\"evaluation.html\">Two worked case studies</a> on synthetic data, plus <a href=\"qa.html\">documented defects and verification</a> across five products."
     },
     {
-      "question": "Independent projects?",
-      "answer": "Seven deployed Python/Streamlit applications and SQL/Excel workbooks \u2014 independent project work, listed separately from employment."
+      "question": "Founder work",
+      "answer": "Founder and product owner of <a href=\"#suite\">Daniel AI Suite</a>: requirements, priorities, acceptance criteria and review of AI-assisted development."
     },
     {
-      "question": "Where is the resume?",
-      "answer": "Resume (PDF) on the homepage and in the Resume Hub."
+      "question": "How it's framed",
+      "answer": "My evaluation and QA experience comes from my own products and case studies, not from prior paid evaluation roles. My employment history is in teaching and bookkeeping."
+    },
+    {
+      "question": "Résumé & contact",
+      "answer": "<a href=\"assets/docs/daniel-cohen-resume.pdf\" download>Résumé (PDF)</a> · <a href=\"resume-preview.html\">view online</a> · <a href=\"contact.html\">contact</a>."
     }
   ],
   "resumeRouting": {
-    "workArrangement": "Open to remote part-time, contract, project-based, and flexible analytical opportunities.",
+    "workArrangement": "Available for remote, part-time work: about 15–20 hours per week.",
     "defaultPdf": "assets/docs/daniel-cohen-resume.pdf",
-    "intro": "Lead projects below by area of work.",
+    "intro": "Lead with the evidence that matches the role.",
     "tracks": [
       {
-        "id": "quant",
-        "label": "Quantitative & Data Analysis",
-        "leadWith": "Investment Explorer, Baseball Analytics, AMI",
-        "emphasis": "Statistical modeling, simulation, optimization, and Python/SQL analysis (independent projects)."
-      },
-      {
-        "id": "excel",
-        "label": "Excel & Spreadsheet Analytics",
-        "leadWith": "SQL & Excel portfolio workbooks; Business Statistics lab teaching",
-        "emphasis": "PivotTables, KPI dashboards, formulas, and workbook-based reporting."
-      },
-      {
-        "id": "records",
-        "label": "Records, Review & Scoring",
-        "leadWith": "Teaching history",
-        "emphasis": "Grading and scoring, partial credit, written feedback, and electronic records."
-      },
-      {
         "id": "ai-eval",
-        "label": "AI Evaluation (project & practice work)",
-        "leadWith": "AI Evaluator workbook, AI Music Practice Coach, AMI",
-        "emphasis": "Independent practice: prompt rating, pairwise comparison, and output checking."
+        "label": "AI Evaluation & AI QA",
+        "leadWith": "Case Study B; QA across Daniel AI Suite",
+        "emphasis": "Rubric adherence, accuracy and instruction checks, documented decisions on ambiguous cases."
       },
       {
-        "id": "validation",
-        "label": "Data Validation & Quantitative Review",
-        "leadWith": "Teaching and bookkeeping reconciliation; Baseball import validation; Music Coach tests",
-        "emphasis": "Accuracy checking, mathematical review, and regression testing."
+        "id": "data-quality",
+        "label": "Data Quality & Validation",
+        "leadWith": "AI Data Quality Checker; Case Study A; Baseball data-correctness fixes",
+        "emphasis": "Missing, duplicate, invalid and inconsistent records; severity triage; reporting."
+      },
+      {
+        "id": "spreadsheet",
+        "label": "Excel & Spreadsheet QA",
+        "leadWith": "Case Study A; SQL & Excel workbooks; bookkeeping reconciliation",
+        "emphasis": "Error values, formats, reconciliation, PivotTables."
+      },
+      {
+        "id": "analysis",
+        "label": "Data, Statistical & Research Analysis",
+        "leadWith": "Investment Explorer; Baseball Explorer projections",
+        "emphasis": "Hypothesis testing, regression, simulation, optimisation."
+      },
+      {
+        "id": "product",
+        "label": "Product & AI-Assisted Development",
+        "leadWith": "Founder of Daniel AI Suite",
+        "emphasis": "Requirements, acceptance criteria, prioritisation, directing AI development agents, release decisions."
       }
     ],
     "supportingDoc": "assets/docs/resume-project-descriptions.md"
   },
   "capabilityGroups": [
+    {
+      "name": "AI Evaluation & Quality Assurance",
+      "skills": [
+        "Rubric-based evaluation",
+        "Accuracy & completeness review",
+        "Instruction-adherence checks",
+        "Factual & analytical error detection",
+        "Edge cases & ambiguous cases",
+        "Documented reasoning",
+        "Acceptance criteria",
+        "Regression testing",
+        "Desktop & mobile browser QA"
+      ]
+    },
+    {
+      "name": "Data Quality & Spreadsheets",
+      "skills": [
+        "Data validation",
+        "Missing / duplicate / invalid detection",
+        "Consistency checks",
+        "Reconciliation",
+        "Excel",
+        "PivotTables",
+        "Formula & error-value checks",
+        "Data cleaning",
+        "Structured reporting"
+      ]
+    },
     {
       "name": "Quantitative & Statistical Analysis",
       "skills": [
@@ -584,50 +515,26 @@
         "Probability",
         "Hypothesis testing",
         "Regression",
-        "Simulation / Monte Carlo",
+        "Monte Carlo simulation",
         "Optimization",
-        "Financial modeling",
-        "Experimentation",
-        "Data visualization"
+        "Forecasting",
+        "Financial modeling"
       ]
     },
     {
-      "name": "Data, Excel & SQL",
+      "name": "Product & Technical",
       "skills": [
-        "Excel",
-        "PivotTables",
-        "Formulas / sorting / charts",
-        "KPI dashboards",
-        "SQL",
-        "Pandas",
-        "Data cleaning",
-        "Import validation",
-        "Reconciliation / cross-checking"
-      ]
-    },
-    {
-      "name": "AI Evaluation Practice & Testing",
-      "skills": [
-        "Prompt / response rating",
-        "Pairwise comparison",
-        "Model-output validation",
-        "Hallucination checks",
-        "Failure-mode reasoning",
-        "Edge cases",
-        "Regression testing",
-        "QA / UAT"
-      ]
-    },
-    {
-      "name": "Python & Application Development",
-      "skills": [
+        "Product management",
+        "Requirements",
+        "Feature prioritization",
+        "UX design",
+        "System design",
+        "AI-assisted development",
         "Python",
+        "SQL",
         "Streamlit",
         "Supabase",
-        "APIs",
-        "Persistence / state management",
-        "Git / GitHub",
-        "AI-assisted development"
+        "Git / GitHub"
       ]
     }
   ],
@@ -645,7 +552,7 @@
     "applications": {
       "id": "applications",
       "name": "AI & Interactive Applications",
-      "description": "Multi-page applications with persistence, state management, and domain-specific analysis \u2014 designed, built, and tested independently."
+      "description": "Multi-page applications with persistence, state management, and domain-specific analysis — designed, built, and tested independently."
     },
     "infrastructure": {
       "id": "infrastructure",
@@ -660,16 +567,1050 @@
   },
   "repos": [
     {
+      "id": "daniel-ai-data-quality-checker",
+      "name": "daniel-ai-data-quality-checker",
+      "displayName": "AI Data Quality Checker",
+      "logo": "assets/brand/logo-data-quality.png",
+      "private": true,
+      "oneLiner": "Checks CSV and Excel files for missing, duplicate, invalid and inconsistent data, explains every finding in plain English, and evaluates AI-generated responses against rubrics, with a human review queue and auditable exports.",
+      "statusKey": "dev",
+      "statusLabel": "In development · not yet hosted",
+      "statusNote": "Implemented on the development branch (Nov 22–29, 2026) and run locally. A private hosted deployment has been prepared but not launched. In the Command Center it appears as \"Hosting pending\".",
+      "liveUrl": "",
+      "github": "",
+      "readme": "",
+      "tier": 1,
+      "category": "ai",
+      "secondaryCategories": [
+        "analytics"
+      ],
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "pandas",
+        "NumPy",
+        "openpyxl",
+        "jsonschema",
+        "Altair",
+        "Supabase Auth"
+      ],
+      "capabilityTags": [
+        "Data validation",
+        "Spreadsheet QA",
+        "Rubric-based AI evaluation",
+        "Severity triage",
+        "Human-in-the-loop review",
+        "Audit-ready exports"
+      ],
+      "keyFeatures": [
+        "Automatic scan across nine categories, with each finding rated Definite error, Likely error or Needs review",
+        "Explicit business-rule engine: required, unique, types, allowed values, ranges, cross-column comparisons",
+        "AI response evaluation with 22 check types, per-row rubrics, answer keys, Model A vs B comparison and a human review queue",
+        "Approval-only data cleaning with an audit log; reconciliation, profiling and modeling tools",
+        "Exports to CSV, JSON and Excel, with formula-injection protection"
+      ],
+      "spotlight": {
+        "points": [
+          "<strong>Spreadsheet QA:</strong> duplicates, missing values, invalid emails and phone numbers, impossible or ambiguous dates, spreadsheet error codes, outliers, rare categories and cross-column contradictions",
+          "<strong>AI response evaluation:</strong> rubric checks for accuracy against an answer key, instruction adherence, format and JSON validity, with pass / fail / needs-review routing",
+          "<strong>Human judgment where it belongs:</strong> ambiguous cases go to a review queue where each decision is recorded with notes",
+          "<strong>Built to be trusted:</strong> runs locally by default, uses no AI model for scoring (every check is deterministic), and states its assumptions"
+        ],
+        "kpis": [
+          {
+            "value": "9",
+            "label": "scan categories"
+          },
+          {
+            "value": "22",
+            "label": "evaluation check types"
+          },
+          {
+            "value": "26/26",
+            "label": "planted errors found in a 100-record benchmark"
+          }
+        ],
+        "table": {
+          "caption": "Portfolio demonstration: sample findings from Case Study A, the checker's real engine output on a synthetic customer file.",
+          "head": [
+            "Value",
+            "Severity",
+            "Finding"
+          ],
+          "rows": [
+            [
+              "2024-02-30",
+              "<span class=\"sev sev--definite\">Definite error</span>",
+              "Impossible calendar date"
+            ],
+            [
+              "frank.oneil example.test",
+              "<span class=\"sev sev--definite\">Definite error</span>",
+              "Not a valid email structure"
+            ],
+            [
+              "#N/A",
+              "<span class=\"sev sev--definite\">Definite error</span>",
+              "Spreadsheet calculation error value"
+            ],
+            [
+              "north",
+              "<span class=\"sev sev--likely\">Likely error</span>",
+              "Case variant of a more common label"
+            ],
+            [
+              "04/05/2024",
+              "<span class=\"sev sev--review\">Needs review</span>",
+              "Day/month order is ambiguous"
+            ]
+          ]
+        }
+      },
+      "executiveSummary": "The AI Data Quality Checker is a working tool for the kind of review that data-quality, spreadsheet-QA and AI-evaluation roles do every day. Upload a CSV or Excel file and it profiles each column, runs checks across nine categories, and returns findings ranked by severity, each with a plain-English explanation and a suggested action. Its evaluation workspace scores AI-generated responses against rubrics, answer keys and instructions detected in the prompt. It compares two models with an exact sign test, and routes anything it can't judge mechanically to a human reviewer, whose decision and notes go into the export. Every score is deterministic, so results are reproducible and auditable.",
+      "analyticalFraming": {
+        "myRole": "Founder and product owner. I defined the problem (trustworthy, explainable data and AI-output review), the severity model, the evaluation workflow and the principle that the tool must never guess: it flags, explains and routes ambiguous cases to a person. I wrote the requirements and acceptance criteria, directed the AI-assisted implementation, and verified the results against synthetic files with known answers.",
+        "keyDecisions": [
+          "Three severity levels (Definite error, Likely error, Needs review) so reviewers can triage",
+          "Every inferred rule is labelled as an assumption, for example \"column name suggests an identifier\"",
+          "Scoring is deterministic: no language model judges responses, and the optional AI-assist interface is disabled",
+          "Cleaning proposes changes and never applies them silently; uncertain fixes are marked \"needs review\"",
+          "Local-Only Processing Mode is on by default, so files aren't sent to any cloud service"
+        ]
+      },
+      "featureStatus": [
+        {
+          "status": "dev",
+          "heading": "Implemented on the development branch",
+          "items": [
+            "Automatic and custom scan over nine categories: duplicates (exact rows, identifiers, chosen column combinations), missing information, text and spelling inconsistencies, invalid emails and phone numbers, invalid or ambiguous dates, malformed numbers and spreadsheet error values, unusual values (IQR-based), rare categories, and cross-column checks (amount vs paid, order vs ship date, status vs ship date)",
+            "Business-rule engine with a guided builder or JSON: required, unique, composite-unique, data types, allowed values, ranges, full-row duplicates, case-insensitive matching, cross-column comparisons",
+            "CSV and XLSX input with safety limits; findings export as CSV, JSON summary and an Excel workbook (Findings, Checks, Summary)",
+            "<strong>AI Evaluation</strong>: map columns to prompt, response, second response, answer key, rubric and constraints. 22 check types cover format, length, required or forbidden text, JSON validity and schema, exact, numeric, multiple-choice and token-F1 answer matching, and human-judgement items. Checks can be weighted and marked critical; there is a pass threshold with a review band",
+            "Prompt-instruction detection (\"at most N words\", \"N bullet points\", JSON, lowercase, forbidden words), labelled as detected",
+            "Model A vs B comparison with an exact sign test and its own caveat about scope",
+            "Human review queue: Decision (pending / pass / fail) and notes per item, carried into the results export alongside the automatic status",
+            "Suite sign-in and branding; Local-Only Processing Mode on by default; hosting-aware privacy notices"
+          ]
+        },
+        {
+          "status": "await",
+          "heading": "Added Nov 28, 2026, with targeted tests (full suite not yet re-run)",
+          "items": [
+            "Data Cleaning with safe vs needs-review proposals, approval-only changes and an audit log",
+            "Reconciliation of two files with tolerance-based matching",
+            "Analysis (profiling, Pearson/Spearman correlation, IQR/MAD outliers, charts) and Modeling (OLS and logistic regression, baseline forecasts)",
+            "Saved Workflows (session-based, JSON import/export)"
+          ]
+        },
+        {
+          "status": "proto",
+          "heading": "Interface only",
+          "items": [
+            "Optional AI reviewer: a redacted request preview exists, but no provider is connected and the button is disabled by design"
+          ]
+        },
+        {
+          "status": "planned",
+          "heading": "Roadmap",
+          "items": [
+            "Conditional rules and column mapping; labelled evaluation datasets; continuous integration",
+            "Optional AI review, but only after deterministic accuracy has been validated",
+            "A private hosted deployment and a company document library with scan history"
+          ]
+        }
+      ],
+      "roleMap": [
+        {
+          "duty": "Evaluate AI responses for accuracy and instruction adherence",
+          "where": "<a href=\"#case-b\">Case Study B</a>, steps 2–4: answer-key checks, detected prompt instructions, a rubric corrected per question type"
+        },
+        {
+          "duty": "Apply a rubric consistently; avoid false positives and negatives",
+          "where": "Case Study B, step 2: two false failures found in the default settings and corrected before results were accepted"
+        },
+        {
+          "duty": "Handle ambiguous cases with documented reasoning",
+          "where": "Case Study B, step 5: review queue decisions with written notes and named error types"
+        },
+        {
+          "duty": "Find missing, duplicate, invalid and inconsistent records",
+          "where": "<a href=\"#case-a\">Case Study A</a>, step 3: 14 findings ranked by severity"
+        },
+        {
+          "duty": "Verify accuracy and know a tool's limits",
+          "where": "Case Study A, step 5: eight values the automatic scan missed, each verified and explained"
+        },
+        {
+          "duty": "Spreadsheet QA: error codes, formats, calculations",
+          "where": "Case Study A: <code>#N/A</code>, impossible dates, mixed currency formats, ambiguous decimals"
+        },
+        {
+          "duty": "Report findings clearly",
+          "where": "Both case studies, step 6: structured CSV, JSON and Excel outputs that keep automatic and human results side by side"
+        }
+      ],
+      "scope": {
+        "does": [
+          "Profiles CSV and Excel files and flags problems in nine categories, ranked by severity",
+          "Applies explicit business rules you define",
+          "Scores AI responses with 22 deterministic check types and per-item rubrics",
+          "Routes ambiguous items to a human review queue and exports the decisions",
+          "Proposes cleaning changes for approval, with an audit log"
+        ],
+        "doesNot": [
+          "Use an AI model to judge responses: the AI-assist interface is disabled",
+          "Score subjective rubric dimensions (helpfulness or tone scales) automatically: those go to a person",
+          "Provide severity or error-category fields for evaluation results: those are recorded in reviewer notes",
+          "Persist review decisions between sessions; workflows are session-based",
+          "Run as a public hosted service yet"
+        ]
+      },
+      "detailSections": [
+        {
+          "title": "Worked case studies",
+          "body": "Two step-by-step case studies with the engine's real output on synthetic data are on the <a href=\"evaluation.html\">AI Evaluation &amp; Data Quality</a> page: (A) a messy customer spreadsheet, from findings to cleaning proposals to a reviewer's follow-up, and (B) eight prompts answered by two models, evaluated with a rubric, corrected for false failures, reviewed by hand and exported."
+        }
+      ],
+      "qaSummary": "The checker is itself tested against files with known answers: a 100-record benchmark with 26 planted conditions, and regression fixtures with reviewed expected counts.",
+      "qaExamples": [
+        {
+          "title": "Benchmark",
+          "text": "All 26 planted conditions in a 100-record fictional order file were detected (31 findings on 26 records).",
+          "ref": "benchmark/REPORT.md"
+        },
+        {
+          "title": "Regression fixture",
+          "text": "A seven-record fixture has a reviewed expectation of exactly 18 findings across five flagged records.",
+          "ref": "samples/expected_results.json"
+        },
+        {
+          "title": "Tests",
+          "text": "79 tests passed in the last full run (Nov 22, 2026); tools added on Nov 28 have targeted tests only.",
+          "ref": "TEST_REPORT.md"
+        }
+      ],
+      "transferable": [
+        {
+          "skill": "AI response evaluation",
+          "text": "Rubrics, answer keys, instruction checks, pairwise comparison."
+        },
+        {
+          "skill": "Data quality analysis",
+          "text": "Profiling, validation rules, severity triage."
+        },
+        {
+          "skill": "Spreadsheet QA",
+          "text": "Error values, formats, dates, reconciliation."
+        },
+        {
+          "skill": "Documentation",
+          "text": "Every finding explained; every human decision recorded."
+        }
+      ],
+      "limitations": [
+        "Not yet hosted publicly; the repository is private",
+        "Phone checks cover North American formats; dates are handled at day precision",
+        "Live database access rules, browser visuals and large-file performance are not yet verified"
+      ],
+      "evidence": [
+        "Engine output reproduced for the case studies from the dev branch (commit 7bcc444, Nov 29, 2026)",
+        "Benchmark: 26/26 planted conditions detected",
+        "79 tests passed (Nov 22, 2026)"
+      ],
+      "screenshotNote": "The app requires an account sign-in, and interface screenshots haven't been captured yet. The images here are rendered from the checker's real engine output on bundled synthetic files. Full tables are on the <a href=\"evaluation.html\">case-study page</a>.",
+      "recruiterTakeaway": "Directly demonstrates the work of AI evaluators, data-quality analysts and spreadsheet QA specialists.",
+      "skills": [
+        "Data validation",
+        "AI evaluation",
+        "Spreadsheet QA",
+        "Python",
+        "Product management"
+      ],
+      "screenshots": [
+        {
+          "src": "assets/screenshots/Data-Quality/01-case-a-findings-by-severity.png",
+          "title": "Case A: findings ranked by severity",
+          "status": "dev",
+          "badge": "Portfolio demonstration · synthetic data",
+          "caption": "The checker's real scan output on a synthetic customer file: 14 findings from 33 checks, each with a severity, an explanation and a suggested action. Rendered from engine output; not an app screenshot."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/02-case-a-what-automation-missed.png",
+          "title": "Case A: what the automation missed",
+          "status": "dev",
+          "badge": "Portfolio demonstration · synthetic data",
+          "caption": "Eight values a reviewer still questions. Each was verified to have no matching engine finding, and their root cause is traced to a column-profiling assumption."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/03-case-b-false-failures-caught.png",
+          "title": "Case B: false failures caught in the rubric",
+          "status": "dev",
+          "badge": "Portfolio demonstration · synthetic data",
+          "caption": "Default exact-match scoring failed two correct answers; the rubric was corrected per question type before results were accepted."
+        },
+        {
+          "src": "assets/screenshots/Data-Quality/04-case-b-review-decisions.png",
+          "title": "Case B: human review decisions",
+          "status": "dev",
+          "badge": "Portfolio demonstration · synthetic data",
+          "caption": "Ambiguous items resolved by hand, with written reasoning and the error type named. These decisions were entered for this demonstration."
+        }
+      ],
+      "heroScreenshot": "01-case-a-findings-by-severity.png"
+    },
+    {
+      "id": "baseball-stat-app",
+      "name": "baseball-stat-app",
+      "displayName": "Baseball Explorer",
+      "oneLiner": "A fantasy baseball decision-support platform: 150 years of statistics, machine-learning projections, an explainable draft-recommendation engine, live multiplayer drafts and an AI draft coach.",
+      "liveUrl": "https://baseball-stat-app-d4jlymjc4iptaadc3kquwx.streamlit.app",
+      "featured": true,
+      "detailSections": [
+        {
+          "title": "How the draft recommendations work",
+          "body": "First, filter: take undrafted players and, while starter slots are open, keep only those who can legally fill an open position. Next, score: the <strong>Decision Score</strong> is a weighted blend of projected value (Player Grade and Expected Fantasy Value), Roster Fit, positional scarcity (the drop-off to replacement level) and category need, minus risk. Projections blend stabilised three-, four- and five-year statistics with market rankings, plus an optional machine-learning component. Market Rank (ADP) is compared against Model Rank, and the difference is shown as <em>Fantasy Edge</em>. A survival estimate says whether a player is likely to last until your next pick. Auto-pick uses the same scoring path, so the computer drafts by the same rules it explains to you."
+        },
+        {
+          "title": "Why it matters outside baseball",
+          "body": "The same skills apply in any decision-support or analytics role: building a scoring model from several weighted signals, explaining each recommendation, testing that the model behaves correctly at edge cases (name variants, accented characters, partial data), and verifying multi-user consistency so that what one user sees matches the server and every other user."
+        }
+      ],
+      "keyFeatures": [
+        "Historical research across Lahman data (1871–2025): leaderboards, career totals, significance-tested player comparisons, Hall of Fame case mode",
+        "Draft Assistant: an explainable Decision Score combining projected value, Roster Fit, positional scarcity and category need",
+        "Draft Strategy, Draft Strategy Pro, Draft Room Simulator and Draft Lab mock drafts",
+        "Live Draft Room, Solo and Shared: room codes, snake order, timers, auto-pick and team claims",
+        "Baseball AMI: a draft coach that reads the open draft board and answers strategy questions"
+      ],
+      "detailHighlights": [
+        "Decision Score separates market rank from model/roster-fit value",
+        "Draft → season ops continuum (lineups, waivers, trades)",
+        "Shared leagues and draft import for real-league workflows"
+      ],
+      "tier": 1,
+      "category": "analytics",
+      "secondaryCategories": [
+        "applications"
+      ],
+      "github": "https://github.com/Coakley11/baseball-stat-app/tree/dev",
+      "readme": "https://github.com/Coakley11/baseball-stat-app/blob/dev/README.md",
+      "status": "Active / Evolving portfolio product",
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "pandas",
+        "scikit-learn",
+        "SciPy",
+        "Supabase",
+        "Lahman database",
+        "FantasyPros ADP"
+      ],
+      "languages": [
+        "Python ~85%",
+        "CSV ~10%",
+        "Markdown ~5%"
+      ],
+      "frameworks": [
+        "streamlit",
+        "pandas",
+        "scikit-learn",
+        "statsmodels",
+        "pybaseball",
+        "plotly"
+      ],
+      "executiveSummary": "Baseball Explorer started as a statistics dashboard and has grown into a fantasy-baseball management and decision-support platform. It combines a century and a half of historical data with machine-learning projections, a transparent recommendation engine for drafts, real-time multiplayer draft rooms, season tools (lineups, trades, waivers) and a rule-based AI draft coach. A collaborative League Discussion Room is in development. Every recommendation shows its reasons, and every number traces back to a stated method.",
+      "skills": [
+        "Statistics",
+        "Machine learning",
+        "Recommendation design",
+        "Product management",
+        "QA"
+      ],
+      "recruiterTakeaway": "Shows quantitative modeling, explainable recommendation design and disciplined multi-user QA in one product.",
+      "capabilityTags": [
+        "Statistical analysis",
+        "Machine-learning projections",
+        "Recommendation logic",
+        "Multiplayer state",
+        "Data correctness",
+        "Regression testing"
+      ],
+      "screenshotFolder": "Baseball",
+      "heroScreenshot": "01-draft-assistant.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/Baseball/01-draft-assistant.png",
+          "title": "Draft Assistant recommendations",
+          "status": "",
+          "caption": "\"Best pick for your team now\" vs \"Highest raw value\": Decision Score, Player Grade, Roster Fit, and Market Rank vs Model Rank, with projected stats. Development build, captured Dec 1, 2026."
+        },
+        {
+          "src": "assets/screenshots/Baseball/02-ml-projections.png",
+          "title": "Machine-learning projections with stated accuracy",
+          "status": "",
+          "caption": "2026 OPS projections. The page reports its own holdout error (OPS off by about .073 on held-out seasons, R² 0.31) and labels confidence as a model label, not a statistical range."
+        },
+        {
+          "src": "assets/screenshots/Baseball/03-compare-players.png",
+          "title": "Compare Players",
+          "status": "",
+          "caption": "Head-to-head over the same seasons, with at-bat counts and the caveat that there is no overall winner without your category priorities."
+        },
+        {
+          "src": "assets/screenshots/Baseball/04-trend-statistics.png",
+          "title": "Trend statistics",
+          "status": "",
+          "caption": "Per-player slope, volatility, consistency and R², with a written interpretation of what the trend does and doesn't support."
+        },
+        {
+          "src": "assets/screenshots/Baseball/05-draft-lab.png",
+          "title": "Draft Lab simulation",
+          "status": "",
+          "caption": "A four-team computer mock draft graded by team score, with the best pick explained (Fantasy Edge +27, Decision Score 86.65)."
+        },
+        {
+          "src": "assets/screenshots/Baseball/06-leaderboards.png",
+          "title": "Leaderboards",
+          "status": "",
+          "caption": "Ranked 2020–2025 score leaders from Lahman data, with adjustable stat weights."
+        },
+        {
+          "src": "assets/screenshots/Baseball/07-shared-draft-phone.png",
+          "title": "Shared Live Draft on a phone",
+          "status": "",
+          "caption": "Guest view of a two-manager Shared draft room: room code, commissioner and claimed teams. From the Nov 29, 2026 signed-in verification pass, with QA test accounts."
+        },
+        {
+          "src": "assets/screenshots/Baseball/08-baseball-ami.png",
+          "title": "Baseball AMI draft coach",
+          "status": "await",
+          "caption": "AMI answers a strategy-fit question about the open draft board, next to the live recommendation table. Merged Dec 1, 2026; hosted check pending. QA test session."
+        },
+        {
+          "src": "assets/screenshots/Baseball/09-league-discussion-room.png",
+          "title": "League Discussion Room",
+          "status": "await",
+          "caption": "League chat with a pinned commissioner announcement, a confirmed league rule and private messages, plus Standings, Rosters, Trades and Rules tabs. Development branch; QA test session with filler messages."
+        },
+        {
+          "src": "assets/screenshots/Baseball/10-discussion-trades.png",
+          "title": "Discussion Room: trades tab",
+          "status": "await",
+          "caption": "A trade offer proposed inside the league room. In-room trade acceptance has not yet been verified end to end."
+        }
+      ],
+      "analyticalFraming": {
+        "myRole": "Founder and product owner. I defined the product's direction (from statistics explorer to year-round league platform), designed the draft-decision model and its explanations, wrote requirements and acceptance criteria for each feature, prioritised releases, and directed and reviewed the AI-assisted implementation. I also verified the statistics and recommendations against expected results, and ran or directed the desktop, phone and multiplayer verification passes.",
+        "keyDecisions": [
+          "Recommendations must explain themselves: every pick card shows a Decision Score, its components and 2–4 \"why this pick\" reasons backed by projected stats",
+          "Legal-roster filtering first: while starter slots are open, only players who can fill an open position are ranked",
+          "Category need is measured against the player pool (below 92% of the pool median), not a fixed target",
+          "The AI draft coach stays rule-based and only reads the open board, never drafting or queuing on the user's behalf",
+          "Multiplayer features ship only after multi-account browser verification; until then they stay on a branch"
+        ]
+      },
+      "logo": "assets/brand/logo-baseball.png",
+      "statusKey": "live",
+      "statusLabel": "Live · active development",
+      "statusNote": "The live app deploys from the dev branch. Core analytics and Solo and Shared Live Drafts were browser-verified on desktop and phone (Nov 29, 2026). Newer work is labelled by status below.",
+      "liveLabel": "Open live app",
+      "liveUrlNote": "Hosted on Streamlit Community Cloud; it may take a moment to wake up.",
+      "transferNote": "Statistical modeling, explainable scoring, data-identity correctness and multi-user QA, all relevant well beyond baseball.",
+      "featureStatus": [
+        {
+          "status": "live",
+          "heading": "Statistics & research",
+          "items": [
+            "Historical Explorer, Career Totals and Leaderboards across Lahman data, 1871–2025",
+            "Compare Players with statistical significance testing; Trend Value, Valuation, Sleepers &amp; Busts",
+            "ML Predictions: Random Forest models predicting next-season stats from multi-season lookback windows, with holdout MAE, R² and feature importance shown",
+            "Hall of Fame Case Mode"
+          ]
+        },
+        {
+          "status": "live",
+          "heading": "Draft intelligence",
+          "items": [
+            "Draft Assistant with Decision Score, Player Grade, Roster Fit, Market Rank vs Model Rank (\"Fantasy Edge\") and survival probability to your next pick",
+            "Draft Strategy and Draft Strategy · Pro saved strategies; Draft Room Simulator; Draft Lab (computer-drafted four-team mock)",
+            "Uploaded draft import with validation; Saved Draft Library"
+          ]
+        },
+        {
+          "status": "live",
+          "heading": "Live drafts & league operations",
+          "items": [
+            "Live Draft Room: Solo and Shared modes with a six-character room code, snake order, pick timer, auto-pick and team claims. Browser-verified signed-in on desktop and phone, including a host and guest in sync across 28 picks (Nov 29, 2026)",
+            "Shared Leagues with invitations and team claims; lineup management; Trade Center with legality checks; basic Waiver Wire",
+            "Accounts with per-user cloud save and workspaces; mobile layouts verified across 16 pages at four widths"
+          ]
+        },
+        {
+          "status": "await",
+          "heading": "Merged Dec 1, 2026, awaiting the hosted check",
+          "items": [
+            "Baseball AMI draft coach (A1–A6): category leaders among available players, now-or-wait at a position, strategy fit, positional depth, alternatives and stat floors (for example \"OPS ≥ .820\"). Answers are labelled \"Tailored to this draft\" or \"General advice\". Notes or ranking edits save to a Draft Strategy only after the user confirms. 21 of 21 signed-in browser checks passed"
+          ]
+        },
+        {
+          "status": "await",
+          "heading": "On development branches, awaiting verification or merge",
+          "items": [
+            "<strong>League Discussion Room</strong>: league chat, private messages, commissioner-pinned announcements, who's-online, Standings, Rosters and Trades tabs (propose, accept, decline, counter), and a rules workflow (proposed → under discussion → confirmed, with history) that can update real league settings. It opens from the end of a draft. 18 of 21 multi-account browser checks passed; one open defect blocks reload",
+            "Simulated Next Pick rebuild; Draft Assistant roster slots taken from league settings; plate-appearance and innings-weighted rate categories",
+            "Waiver Wire planned add/drop lists; a Research \"available players only\" fix",
+            "Live Draft chat reliability, commissioner announcements and a synchronised pre-draft countdown (unit-tested only so far)"
+          ]
+        },
+        {
+          "status": "proto",
+          "heading": "Prototypes and staging",
+          "items": [
+            "Subscription billing: entitlement code and a billing service exist, Stripe runs in test mode only, and nothing is paywalled",
+            "A Next.js and TypeScript web front end over a Python API, validated as a prototype; not merged or deployed"
+          ]
+        },
+        {
+          "status": "planned",
+          "heading": "Roadmap",
+          "items": [
+            "Pitcher scoring and projections (the player pool is hitters only today)",
+            "Auction and keeper formats; ESPN and Yahoo league import; a waiver-day setting",
+            "Year-round league collaboration built on the Discussion Room"
+          ]
+        }
+      ],
+      "qaSummary": "Draft and multiplayer work is verified with matched baseline-vs-candidate test runs and signed-in browser walkthroughs on desktop and phone, using dedicated QA accounts and never production data.",
+      "qaExamples": [
+        {
+          "title": "Player identity",
+          "text": "\"Bobby Witt\" vs \"Bobby Witt Jr.\" made drafted players draftable again; a second Max Muncy was hidden.",
+          "ref": "9bb53a8"
+        },
+        {
+          "title": "Rate-stat weighting",
+          "text": "AVG/OBP and ERA category needs are now weighted by PA/AB and IP instead of being averaged plainly.",
+          "ref": "04025d7 · branch"
+        },
+        {
+          "title": "Accented names",
+          "text": "\"Jose Ramirez\" vs \"José Ramírez\": trades executed in the app while the server kept the old rosters.",
+          "ref": "Nov 6, 2026"
+        },
+        {
+          "title": "Save ordering",
+          "text": "An older 15-pick snapshot overwrote a newer 16-pick draft; stale writes are now refused.",
+          "ref": "8e68edb"
+        },
+        {
+          "title": "Save size",
+          "text": "The player pool was saved three times (~10.6 MB), so 0 of 9 cloud saves succeeded; now ~0.8 MB.",
+          "ref": "815ef0a"
+        },
+        {
+          "title": "Draft-room isolation",
+          "text": "An ended Shared room's leftover code relabelled or removed a Solo draft.",
+          "ref": "68b01b8"
+        },
+        {
+          "title": "AI coach context",
+          "text": "AMI answered \"no draft\" during live drafts and suggested already-drafted players.",
+          "ref": "7d00293"
+        },
+        {
+          "title": "Research filter",
+          "text": "\"Available players only\" wrongly hid rostered players from Compare Players.",
+          "ref": "6c46170 · branch"
+        }
+      ],
+      "transferable": [
+        {
+          "skill": "Statistical modeling",
+          "text": "Projections, significance tests, holdout error reporting."
+        },
+        {
+          "skill": "Explainable scoring",
+          "text": "A weighted multi-signal score with stated reasons."
+        },
+        {
+          "skill": "Data correctness",
+          "text": "Identity matching, normalisation, server/client consistency."
+        },
+        {
+          "skill": "Multi-user QA",
+          "text": "Host/guest sync, persistence and isolation verified in real browsers."
+        }
+      ],
+      "limitations": [
+        "The League Discussion Room, chat improvements, countdown, Waiver Wire planned moves and Simulated Next Pick rebuild are not on the live app yet",
+        "In-room trade acceptance has not been verified end to end in the browser; three-seat Shared drafts and a natural 60-second timer expiry are still to be verified",
+        "Baseball AMI is rule-based (not a large language model), uses historical statistics rather than projections, and covers hitters only",
+        "No paid subscriptions: Stripe is in test mode and no features are paywalled",
+        "The automated suite is large but not all-green: comparisons are made against a baseline with known pre-existing failures"
+      ],
+      "evidence": [
+        "Live Draft release: browser-verified on desktop and phone, Nov 29, 2026",
+        "AMI A1–A6: 21/21 signed-in browser checks, merged Dec 1, 2026",
+        "Discussion Room: 18/21 multi-account browser checks, Dec 1, 2026 (branch)",
+        "Mobile: 16 pages × 4 widths stabilisation pass"
+      ]
+    },
+    {
+      "id": "ai-music-practice-coach",
+      "name": "ai-music-practice-coach",
+      "displayName": "AI Music Practice Coach",
+      "oneLiner": "A music practice, accompaniment and coaching studio: about 120 curated song charts, generated backing tracks, Key Cycling through every key, instrument-aware transposition, practice missions, composition, multitrack recording, karaoke and the AMI music coach.",
+      "liveUrl": "https://ai-music-practice-coach-6szqxqxqrqxdmryyewk8sq.streamlit.app",
+      "featured": true,
+      "detailSections": [
+        {
+          "title": "Key Cycling: the practice method",
+          "body": "Jazz and classical teachers have long told students to practise everything in all twelve keys. Key Cycling builds that into the app: you choose a step (semitone, whole tone or the circle of fourths) and a direction, and the band, the lead sheet and your instrument's notation move to the next key together. A tenor saxophonist sees written chords a whole step up while the band plays concert pitch. A guitarist can keep one chord shape and let the capo move. Getting this right takes musical knowledge (which spelling each key uses and how each instrument transposes), educational design (when to change key, and what to show), and careful state handling, so that the audio, the page and the server never disagree about the current key."
+        },
+        {
+          "title": "AMI: today and where it's going",
+          "body": "Today AMI is a deterministic, instrument-aware coach. It routes a request to a specialised solver (warmup, lick, guide tones, scale or arpeggio, technique) and returns an exercise with notation that can be adjusted with follow-ups. It reads the app's state (song, key, instrument, level) but cannot hear your playing or read uploaded files. It answers a fixed set of theory topics and declines what it can't verify, rather than inventing an answer. The planned direction, listed under Roadmap above, is a fuller music-learning assistant that can work from your own uploaded sheet music."
+        },
+        {
+          "title": "Backing tracks",
+          "body": "Backing tracks are generated in Python bar by bar, following the chart's harmonic rhythm, at whatever tempo you choose. Grooves include pop, rock, jazz swing, bossa nova, funk, ballad and several Jewish and klezmer styles. Bass, piano, drums and guitar parts are arranged per style. Recorded-instrument layers and horns are being developed to improve the sound; they are experimental and off by default."
+        }
+      ],
+      "keyFeatures": [
+        "Key Cycling: practise a song or exercise through successive keys by semitone, whole tone or the circle of fourths, ascending or descending",
+        "Instrument-aware transposition: concert vs written keys for B♭ and E♭ instruments, plus guitar shape mode with capo",
+        "Generated backing tracks (pop, rock, jazz swing, bossa nova, funk, ballad) and Style Jam grooves such as blues and Latin, at any tempo",
+        "Practice missions: guide tones, enclosures, bebop lines, motif development and more",
+        "AMI music coach: instrument-aware warmups, licks, guide-tone exercises and follow-ups, with notation"
+      ],
+      "detailHighlights": [
+        "Complex shared state kept consistent across nine pages and three song sources",
+        "Generated audio, composition tools, and recording analysis in one workflow",
+        "Large automated test suite with documented acceptance checks"
+      ],
+      "tier": 1,
+      "category": "applications",
+      "secondaryCategories": [
+        "ai"
+      ],
+      "github": "https://github.com/Coakley11/ai-music-practice-coach/tree/dev",
+      "readme": "https://github.com/Coakley11/ai-music-practice-coach/blob/dev/README.md",
+      "status": "Active / actively developed",
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "NumPy audio synthesis",
+        "ABC notation",
+        "Supabase",
+        "OpenAI (optional)"
+      ],
+      "languages": [
+        "Python ~93%",
+        "Markdown ~5%",
+        "Config ~2%"
+      ],
+      "frameworks": [
+        "streamlit",
+        "openai",
+        "librosa",
+        "numpy",
+        "pandas",
+        "scipy"
+      ],
+      "executiveSummary": "AI Music Practice Coach is a practice studio for working musicians and students. You choose a song or build your own progression, choose your instrument and level, and practise with a generated band, an interactive lead sheet that follows along bar by bar, structured improvisation missions and exercises from the AMI coach. The product combines my decades of musical experience and my years as a teacher with educational design, harmony and transposition rules expressed as code, and an unusually large verification effort, because a wrong chord or a wrong key is a real defect to a musician.",
+      "skills": [
+        "Music theory",
+        "Educational design",
+        "Product management",
+        "QA",
+        "Python"
+      ],
+      "recruiterTakeaway": "Shows expert domain knowledge turned into checkable rules, and a sustained, evidence-based verification process.",
+      "capabilityTags": [
+        "Music theory logic",
+        "Transposition rules",
+        "Educational design",
+        "Audio generation",
+        "State management",
+        "Regression testing"
+      ],
+      "screenshotFolder": "Music",
+      "heroScreenshot": "03-backing-song-card.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/Music/03-backing-song-card.png",
+          "title": "Backing Track song card",
+          "status": "dev",
+          "caption": "Original key, the key you're playing in, style, groove, meter and tempo, plus Lead sheet, Advanced settings and Key Cycling controls."
+        },
+        {
+          "src": "assets/screenshots/Music/01-key-cycling.png",
+          "title": "Key Cycling: circle of fourths",
+          "status": "dev",
+          "caption": "The real settings (Interval: Semitones / Whole tones / Circle of Fourths; Direction; Key Spelling) and the cycle console: current key B♭ major, next key E♭ major, 1 of 12."
+        },
+        {
+          "src": "assets/screenshots/Music/02-written-key-cycling.png",
+          "title": "Key Cycling for a transposing instrument",
+          "status": "dev",
+          "caption": "Alto saxophone with written charts on: the band sounds B♭ major (concert pitch) while the player reads G major, and the next written key is C (sounding E♭)."
+        },
+        {
+          "src": "assets/screenshots/Music/04-ami-guide-tone-exercise.png",
+          "title": "AMI guide-tone exercise with notation",
+          "status": "dev",
+          "caption": "Asked for a guide-tone exercise, AMI returns the 3rd and 7th of B♭ (D and A) written for alto sax as B and F♯, with scale degrees and a staff at the current tempo."
+        },
+        {
+          "src": "assets/screenshots/Music/05-ami-honest-decline.png",
+          "title": "AMI declines rather than guess",
+          "status": "dev",
+          "caption": "Asked for a multi-chord exercise in a transposed key it can't yet spell correctly, AMI says so and suggests alternatives instead of showing wrong notes."
+        },
+        {
+          "src": "assets/screenshots/Music/06-composition-studio.png",
+          "title": "Composition Studio",
+          "status": "",
+          "caption": "Section-by-section chords, melody and lyrics with rule-based harmony suggestions. Captured July 2026 (production build)."
+        },
+        {
+          "src": "assets/screenshots/Music/07-multitrack.png",
+          "title": "Multitrack session workspace",
+          "status": "",
+          "caption": "Session setup (song, BPM, loop, groove, count-in) and per-instrument recording layers. Captured July 2026 (production build)."
+        }
+      ],
+      "analyticalFraming": {
+        "myRole": "Founder, product owner and the musical authority behind the product. I designed the practice methodology (Key Cycling, missions, levels), specified the harmony and transposition rules, chose what to build and in what order, and wrote acceptance criteria in musical terms (\"Gm13 must sound its 13th\", \"a tenor player in written mode must see written chords\"). I direct the AI-assisted implementation and verify the musical correctness of the results by ear and against theory.",
+        "keyDecisions": [
+          "One active-song state shared across every page, so practice, backing, lead sheet and missions always agree on song, key and tempo",
+          "Transposition is owned in one place: concert key, written key for B♭/E♭ instruments, and guitar shape/capo are derived from it, never stored separately",
+          "Key Cycling is a practice method, not just a playback feature: it moves the backing, lead sheet, written key and guitar shape together",
+          "The AMI coach is deterministic, with specialised solvers. It declines topics it can't verify instead of guessing",
+          "Recorded-instrument sound layers stay behind feature flags until they are verified"
+        ]
+      },
+      "logo": "assets/brand/logo-music.png",
+      "statusKey": "dev",
+      "statusLabel": "In active development",
+      "statusNote": "The public link opens the development deployment, which carries the current features. The stable production branch still runs the July 2026 feature set plus security updates. Features are labelled by status below.",
+      "liveLabel": "Open development app",
+      "liveUrlNote": "Development deployment on Streamlit Community Cloud; it may take a moment to wake up.",
+      "transferNote": "Encodes expert domain rules (harmony, transposition) as testable logic, then verifies musical correctness the way a QA analyst verifies data.",
+      "featureStatus": [
+        {
+          "status": "live",
+          "heading": "Core studio (production and development)",
+          "items": [
+            "About 120 curated song charts; Custom Progression Lab for your own songs",
+            "Instrument selection: piano, guitar, bass, saxophones (alto, tenor, soprano, baritone), flute, trumpet, clarinet, voice. Concert vs written key for B♭ and E♭ instruments; guitar capo and shape mode",
+            "Beginner, intermediate and advanced levels; generated backing tracks at any tempo",
+            "Improvisation practice missions with recording; Practice Log with \"Analyze My Practice\" report",
+            "Composition Studio with rule-based chord suggestions and deterministic melody ideas; multitrack recording; karaoke setlists"
+          ]
+        },
+        {
+          "status": "dev",
+          "heading": "In the development build",
+          "items": [
+            "<strong>Key Cycling</strong>: semitones, whole tones or circle of fourths, ascending or descending (descending fourths gives the circle of fifths). Concert, written-key and guitar-shape reading modes, with the capo moving per key. Pause, resume, and previous/next while paused. It works with catalog and custom songs on Backing, Mission examples, Karaoke sets, jams and Practice Melody",
+            "Interactive lead sheet and Live Follow-Along Player: bar and chord highlighted in time with the backing",
+            "Practice Melody generator with notation, a library and handoff to Backing; comfortable registers per instrument and level",
+            "Mission types: guide tones, chord tones, pentatonic, blues scale, chromatic approach, enclosures, bebop line, scale runs, rhythm study, motif development, resolution, tension and release, limited notes, arpeggios, interval patterns, thirds, fourths",
+            "Style Jam: bossa nova, jazz swing, blues, funk, pop, rock, neo soul, fusion, modal vamp, lo-fi and Latin, with mood and intensity controls",
+            "<strong>AMI music coach</strong>: editable warmups (\"make it shorter\", \"change to fourths\"), adaptive lick cells, guide-tone and chord-span exercises, scales and arpeggios, easier/harder follow-ups, articulation and phrasing, note names by level. Fingering diagrams for sax, trumpet, clarinet and flute; sax technique and overtone studies; bass lines with bass TAB",
+            "Guitar TAB for scale and arpeggio exercises; MIDI, MusicXML and hummed-audio melody import (monophonic) in Composition Studio; per-song private PDF storage (\"My Uploaded Melodies\") for viewing your own sheet music",
+            "Durable multitrack project saves, mixer, count-in and export; Home page with recent practice"
+          ]
+        },
+        {
+          "status": "await",
+          "heading": "On development branches, awaiting verification or merge",
+          "items": [
+            "AMI follow-ups: a fixed set of verified theory topics and modes, with an honest decline for unknown topics; a real-browser QA round on desktop and mobile (Dec 1, 2026)",
+            "Multitrack placement, reopen sync and Clear All; catalog horn parts; Composition recording timing; Custom song activation hardening"
+          ]
+        },
+        {
+          "status": "proto",
+          "heading": "Experimental (off by default)",
+          "items": [
+            "Recorded sample layers to improve sound quality: drum kit, piano, upright bass, rock guitar, a horn section (tenor sax, trumpet, trombone), Samba ensemble and band balance. All are behind feature flags",
+            "Optional strings section; optional AI lyric suggestions (requires an API key)",
+            "Subscription billing: entitlement code and a staging front end with checkout disabled. Billing deployment and payment testing are explicitly not approved yet"
+          ]
+        },
+        {
+          "status": "planned",
+          "heading": "Future AMI and sheet-music direction",
+          "items": [
+            "Upload your own sheet music and ask AMI questions about it: melody, chord progression and form analysis",
+            "Request customised exercises and practice material generated from uploaded music",
+            "Transpose uploaded notation to any key and adapt it for a different instrument",
+            "Send uploaded material to the Backing environment and practise it with accompaniment and Key Cycling",
+            "Build uploaded music into practice missions and personalised learning plans",
+            "More context-aware coaching that draws on practice history"
+          ]
+        }
+      ],
+      "qaSummary": "Musical correctness is tested like data correctness: the chord, the key, the octave and the tempo are all checkable facts. Large regression comparisons run baseline against candidate, and real-browser walkthroughs run at desktop and phone widths.",
+      "qaExamples": [
+        {
+          "title": "Chord quality",
+          "text": "The built-in Ebmaj7 shape sounded a triad; every built-in seventh shape is now checked.",
+          "ref": "3dad061d"
+        },
+        {
+          "title": "Extended harmony",
+          "text": "Gm13 in \"Blue in Green\" sounded as Gm; Cmadd11 came out major.",
+          "ref": "3a49d4d3, 1da9e9f4"
+        },
+        {
+          "title": "Catalog accuracy",
+          "text": "\"Kiss Me\" was stored in capo-1 D shapes rather than the recording's E♭ major.",
+          "ref": "95d594b7"
+        },
+        {
+          "title": "Transposition",
+          "text": "The Key Cycling lead sheet kept concert chords after a switch to Shape Mode or a written key.",
+          "ref": "c65d0090"
+        },
+        {
+          "title": "Cycle boundaries",
+          "text": "The final key of a cycle didn't end the cycle on both page and server; previous/next while paused also fixed.",
+          "ref": "1139f3e1, fa089e50"
+        },
+        {
+          "title": "Register",
+          "text": "Wind and bass staves were an octave off the played register; Practice Melody was drawn an octave high.",
+          "ref": "3409733e, 3fe4a60c"
+        },
+        {
+          "title": "Key restore",
+          "text": "A catalog song with no saved key restored in C instead of its original key.",
+          "ref": "95f2180e"
+        },
+        {
+          "title": "Persistence",
+          "text": "Cloud restore: local timestamps normalised to UTC; an older disk copy no longer overrides the cloud.",
+          "ref": "a415734d"
+        }
+      ],
+      "transferable": [
+        {
+          "skill": "Domain rules as tests",
+          "text": "Expert knowledge turned into checkable acceptance criteria."
+        },
+        {
+          "skill": "Evaluating AI output",
+          "text": "Exercises and code reviewed for musical and factual correctness."
+        },
+        {
+          "skill": "Educational design",
+          "text": "Levels, missions and feedback built from years of teaching."
+        },
+        {
+          "skill": "Regression discipline",
+          "text": "Matched comparisons of 11,000+ tests across baseline and candidate."
+        }
+      ],
+      "limitations": [
+        "AMI is not a general-purpose music chatbot: it does not answer unrestricted theory questions, analyse uploaded sheet music or recordings, or listen to playing",
+        "Sheet-music upload with analysis, transposition and practice is planned; today an uploaded PDF can only be stored and viewed",
+        "Composition Studio is rule-based (with optional AI lyric suggestions); it does not compose with AI",
+        "Recorded instrument layers, horns, strings and Samba are experimental and off by default; karaoke has no pitch scoring",
+        "Known open items include occasional Key Cycling acknowledgement delays under low memory and some catalog accuracy audits; the automated suite has pre-existing failures",
+        "No paid subscriptions: billing has only been rehearsed in staging"
+      ],
+      "evidence": [
+        "Matched regression comparison: 11,122 passed on both baseline and candidate, 0 new failures (Nov 15, 2026)",
+        "AMI follow-ups: real-browser QA at desktop and mobile widths (Dec 1, 2026, branch)",
+        "Mobile verification passes at 1500 / 390 / 360 px"
+      ]
+    },
+    {
+      "id": "daniel-ai-robotics",
+      "name": "daniel-ai-robotics",
+      "displayName": "Daniel AI Robotics Lab",
+      "logo": "assets/brand/logo-robotics.png",
+      "private": true,
+      "oneLiner": "A simulation-first robotics research initiative: a MuJoCo humanoid laboratory with joint control, telemetry, camera views and measurable missions, a 3D Virtual Human Lab, and a staged plan toward a physical near-human-size humanoid.",
+      "statusKey": "proto",
+      "statusLabel": "Simulation prototype · paused",
+      "statusNote": "Development is checkpointed on feature branches (Nov 11–29, 2026) and paused at my request. Nothing is deployed. No physical robot exists.",
+      "liveUrl": "",
+      "github": "",
+      "readme": "",
+      "tier": 1,
+      "category": "ai",
+      "secondaryCategories": [
+        "applications"
+      ],
+      "technologies": [
+        "Python",
+        "MuJoCo 3",
+        "Streamlit",
+        "NumPy",
+        "Three.js",
+        "three-vrm"
+      ],
+      "capabilityTags": [
+        "Systems design",
+        "Simulation",
+        "Safety-first architecture",
+        "Requirements",
+        "Staged roadmap"
+      ],
+      "keyFeatures": [
+        "1.66 m humanoid model with 11 position-controlled joints and 22 sensors, with gravity, collisions and joint limits",
+        "Start, Pause, Step and Reset controls; per-joint targets; live telemetry",
+        "Four camera views and four missions with measurable success criteria",
+        "Robot Designer with a hardware plan; an AI Control Center with an honest status for every capability",
+        "Virtual Human Lab: 3D characters that walk, sit, gesture and play chess, with scripted (not AI) conversation"
+      ],
+      "transferNote": "Defining requirements, safety boundaries and verification criteria for a complex system before building it.",
+      "executiveSummary": "The Robotics Lab is the research foundation for a long-term goal: a physical, near-human-size humanoid robot built from commercially available components. The strategy is simulation first. Each behaviour is designed and verified in a physics simulator, with measurable criteria, before any hardware exists. Today the lab has a 1.66 m MuJoCo humanoid with eleven controllable joints and twenty-two sensors, an engineering interface with simulation controls, telemetry, camera views and missions, and a Virtual Human Lab that explores interaction design with 3D characters. Every capability is labelled honestly as simulated, interface-only, planned or disabled.",
+      "analyticalFraming": {
+        "myRole": "Founder and project owner. I set the objectives and the simulation-first strategy, defined the robot's architecture and the staged roadmap, specified safety boundaries (hardware output disabled until stated prerequisites are met), set measurable mission criteria, and directed and reviewed the AI-assisted engineering. I also made the cost decisions: no paid services, and local models first.",
+        "keyDecisions": [
+          "Simulation first: no behaviour moves to hardware until it is validated in simulation",
+          "Measurable success: a mission passes only when the measured joint is within 0.08 rad of its target",
+          "A hardware gate rejects all physical output by design",
+          "Every capability carries a visible status (simulated, interface, planned, disabled), so the interface never over-claims",
+          "A $0 AI budget, with a local-model-first plan for conversation"
+        ]
+      },
+      "featureStatus": [
+        {
+          "status": "proto",
+          "heading": "Implemented in simulation (feature branches)",
+          "items": [
+            "MuJoCo humanoid, 1.66 m: neck yaw plus left and right shoulder, elbow, hip, knee and ankle, which makes 11 hinge joints and actuators. 22 sensors (joint position and velocity), with gravity, collisions and joint limits. Servos are limited in torque and speed",
+            "Simulation controls: Start, Pause, Step, Reset and return-to-neutral; per-joint targets; live telemetry (position, velocity, target, error, torque, range used)",
+            "Camera views: inspection, front, left side and rear",
+            "Missions: move the left elbow, rotate the head, bend a knee, reset, each with a measured pass criterion",
+            "Engineering interface: Laboratory Home, Virtual Humanoid, Robotics Missions, Robot Designer (hardware plan covering actuators, encoders, IMU, foot sensors, cameras, microphones, hands, computer, battery, frame and E-stop) and AI Control Center",
+            "Virtual Human Lab: a 3D apartment with characters, validated actions (walk, sit, stand, look, point, wave, nod, shrug, expressions, speak), Avatar Studio, a verified chess engine (labelled \"not AI\"), and a deny-by-default permission broker. Conversation is scripted keyword matching, labelled \"scripted — not AI\"",
+            "Suite sign-in and a Command Center card (open disabled until hosting exists)"
+          ]
+        },
+        {
+          "status": "planned",
+          "heading": "Staged roadmap",
+          "items": [
+            "Balance with a free-floating base (today the pelvis is fixed), then walking and coordinated movement",
+            "Object manipulation; vision and environmental perception; speech and recognition",
+            "Intelligent assistance and human interaction, starting with a local language model in the Virtual Human Lab",
+            "Physical construction from commercial components, only after the safety prerequisites are met",
+            "Long-term goals: computer interaction, sports activities including basketball, and companionship"
+          ]
+        }
+      ],
+      "detailSections": [
+        {
+          "title": "Simulation-first strategy",
+          "body": "Real hardware is expensive, and mistakes with it can be dangerous. The lab therefore validates behaviour in simulation first, against numeric criteria, before anything is built. The roadmap runs in eight stages: joint control (verified in simulation), balance, walking, manipulation, perception, intelligence, physical construction, and basketball. The safety prerequisites for any hardware work are written down now: operator authorisation, validated limits, supervision, collision detection and a tested physical emergency stop."
+        },
+        {
+          "title": "What exists, and what doesn't",
+          "body": "There is no physical robot. The simulated humanoid's pelvis is fixed, so it does not balance or walk. It does not perceive, speak or act autonomously. There is no AI model connected: the Virtual Human's conversation is scripted and labelled as such. These limits are shown in the lab's own interface, not just here."
+        }
+      ],
+      "qaSummary": "Verification is checkpointed per phase, and the lab's interface reports each capability's true state.",
+      "qaExamples": [
+        {
+          "title": "Numeric pass criteria",
+          "text": "Missions pass only within 0.08 rad of the target joint angle.",
+          "ref": "missions.py"
+        },
+        {
+          "title": "Safety gate",
+          "text": "Physical output is always rejected; hardware prerequisites are documented first.",
+          "ref": "interfaces.py"
+        },
+        {
+          "title": "Checkpointed tests",
+          "text": "16 tests at Phase 1A, 36 after sign-in, 133 passing at the current pause.",
+          "ref": "VALIDATION.md, SESSION_HANDOFF.md"
+        },
+        {
+          "title": "Render check",
+          "text": "An OpenGL render smoke test passed (first render in about 0.6 s); a render-thread defect was fixed in the interface refinement.",
+          "ref": "1e8986b"
+        }
+      ],
+      "transferable": [
+        {
+          "skill": "Requirements & safety",
+          "text": "Prerequisites and pass criteria defined before building."
+        },
+        {
+          "skill": "Systems design",
+          "text": "Joints, sensors, interfaces and hardware plan as one architecture."
+        },
+        {
+          "skill": "Honest status reporting",
+          "text": "Simulated, interface, planned and disabled, labelled in the product."
+        },
+        {
+          "skill": "Staged delivery",
+          "text": "An eight-stage roadmap with verification at each stage."
+        }
+      ],
+      "limitations": [
+        "No physical robot has been built; hardware output is disabled",
+        "The simulated humanoid does not balance, walk, perceive or act autonomously",
+        "No AI model is connected; Virtual Human conversation is scripted",
+        "Not deployed; browser visual QA is still to do; the repository is private"
+      ],
+      "evidence": [
+        "133 tests passing at the development pause (Nov 29, 2026)",
+        "Phase-by-phase checkpoints on feature branches, Nov 11–29, 2026"
+      ],
+      "screenshotNote": "The lab's interface requires a suite sign-in and interface screenshots haven't been captured yet. Images here are rendered offscreen by the lab's own MuJoCo model and camera definitions.",
+      "recruiterTakeaway": "Shows systems thinking, safety-first requirements and disciplined, honest status reporting on an ambitious long-term project.",
+      "skills": [
+        "Systems design",
+        "Simulation",
+        "Requirements",
+        "Product management"
+      ],
+      "screenshots": [
+        {
+          "src": "assets/screenshots/Robotics/01-missions-measured.png",
+          "title": "Missions verified by measured joint angle",
+          "status": "proto",
+          "badge": "Simulation render · no physical robot",
+          "caption": "Neutral pose, then the elbow and knee missions after real physics steps. Each passes only within 0.08 rad of its target. Offscreen render from the lab's own MuJoCo model."
+        },
+        {
+          "src": "assets/screenshots/Robotics/02-camera-perspectives.png",
+          "title": "Robot camera perspectives",
+          "status": "proto",
+          "badge": "Simulation render",
+          "caption": "The same physics state from the inspection, front, left-side and rear cameras defined by the lab."
+        },
+        {
+          "src": "assets/screenshots/Robotics/03-humanoid-inspection.png",
+          "title": "1.66 m humanoid, inspection camera",
+          "status": "proto",
+          "badge": "Simulation render",
+          "caption": "Eleven position-controlled joints and twenty-two sensors; elbow, neck and knee commanded through the simulator."
+        }
+      ],
+      "heroScreenshot": "01-missions-measured.png"
+    },
+    {
       "id": "investment-portfolio-analyzer",
       "name": "Investment Portfolio Analyzer",
       "displayName": "Investment Explorer",
-      "oneLiner": "Quantitative finance: portfolio health, efficient frontier, Monte Carlo simulation, and ETF overlap analysis with explainable results.",
+      "oneLiner": "Quantitative portfolio analysis: portfolio health scoring, efficient-frontier optimisation, Monte Carlo simulation and ETF overlap analysis, explained for beginners and advanced investors.",
       "liveUrl": "https://investment-portfolio-analyzer-ty2sbzumvxsqwbqhkvf6rz.streamlit.app",
       "featured": true,
       "detailSections": [
         {
           "title": "Portfolio Health",
-          "body": "Composite health score across return, risk, diversification, objective alignment, and macro fit \u2014 with explicit strengths and failure modes for the current mix."
+          "body": "Composite health score across return, risk, diversification, objective alignment, and macro fit — with explicit strengths and failure modes for the current mix."
         },
         {
           "title": "Risk & Allocation Modeling",
@@ -685,27 +1626,17 @@
         }
       ],
       "keyFeatures": [
-        "Portfolio Health Score with plain-language what's working / not working",
-        "Live Yahoo Finance ingestion and refreshable holdings",
-        "Monte Carlo scenarios (P(loss), growth distributions)",
-        "Efficient frontier optimizer (max Sharpe / min volatility)",
+        "Four-pillar Portfolio Health score with plain-language strengths and failure modes",
+        "Efficient frontier optimiser (maximum Sharpe, minimum volatility)",
+        "Monte Carlo scenarios: probability of loss and growth distributions",
         "ETF Holdings Explorer for overlap and concentration",
-        "Beginner Mode coaching + Advanced analytics tabs",
-        "Applied Investment Insight \u2192 AMI handoff"
+        "Cash-flow-aware performance for a personal portfolio: time-weighted return, XIRR, NAV history"
       ],
       "detailHighlights": [
         "Health scoring that translates risk metrics into actionable coaching",
         "Monte Carlo and efficient frontier on a shared analytics core",
         "ETF overlap diagnostics beyond ticker-level pie charts"
       ],
-      "caseStudy": {
-        "problem": "Investors need accessible risk-adjusted analytics without institutional terminals or spreadsheet-only workflows.",
-        "data": "Live equity/ETF prices via yfinance; user-defined holdings and benchmark returns.",
-        "analysis": "Return/risk metrics, concentration flags, correlation structure, and health diagnostics.",
-        "modeling": "Monte Carlo simulation, mean-variance optimization, and efficient frontier construction.",
-        "insights": "Rule-based coaching and AMI handoff translate metrics into next questions and actions.",
-        "results": "A live Streamlit product with dual UX modes and suite-integrated insight routing."
-      },
       "tier": 1,
       "category": "analytics",
       "secondaryCategories": [
@@ -714,7 +1645,6 @@
       "github": "https://github.com/Coakley11/investment-portfolio-analyzer/tree/dev",
       "readme": "https://github.com/Coakley11/investment-portfolio-analyzer/blob/dev/README.md",
       "status": "Active / Production-ready",
-      "readiness": 9.0,
       "technologies": [
         "Python",
         "Streamlit",
@@ -735,8 +1665,7 @@
         "scipy",
         "plotly"
       ],
-      "purpose": "Streamlit investment analytics product with beginner and advanced modes, live Yahoo Finance data, portfolio health diagnostics, Monte Carlo, efficient frontier optimization, ETF holdings overlap, and AMI insight handoff.",
-      "executiveSummary": "Built a production investment analytics product that turns live market data into portfolio health scores, risk diagnostics, Monte Carlo scenarios, efficient-frontier optimization, and ETF overlap analysis \u2014 with beginner coaching and advanced quant workflows on the same engine.",
+      "executiveSummary": "Built a production investment analytics product that turns live market data into portfolio health scores, risk diagnostics, Monte Carlo scenarios, efficient-frontier optimization, and ETF overlap analysis — with beginner coaching and advanced quant workflows on the same engine.",
       "skills": [
         "Quantitative finance",
         "Risk modeling",
@@ -745,7 +1674,6 @@
         "Product analytics UX",
         "API integration"
       ],
-      "businessValue": "Makes institutional-style risk and allocation analysis usable for education and decision support without a Bloomberg terminal.",
       "recruiterTakeaway": "Monte Carlo and optimization are implemented as adjustable, explainable analyses for beginners and advanced users.",
       "capabilityTags": [
         "Quantitative modeling",
@@ -755,22 +1683,43 @@
       ],
       "heroScreenshot": "01-portfolio-health.png",
       "screenshots": [
-        "assets/screenshots/Investment/01-portfolio-health.png",
-        "assets/screenshots/Investment/02-efficient-frontier.png",
-        "assets/screenshots/Investment/03-monte-carlo.png",
-        "assets/screenshots/Investment/04-etf-holdings-explorer.png",
-        "assets/screenshots/Investment/05-beginner-coach.png",
-        "assets/screenshots/Investment/06-ami-insight.png"
+        {
+          "src": "assets/screenshots/Investment/01-portfolio-health.png",
+          "title": "Portfolio Health score",
+          "status": "",
+          "caption": "Four-pillar score with plain-language strengths and weaknesses, on a preset sample portfolio. Captured July 2026."
+        },
+        {
+          "src": "assets/screenshots/Investment/02-efficient-frontier.png",
+          "title": "Efficient frontier",
+          "status": "",
+          "caption": "Risk-return frontier with maximum-Sharpe and minimum-volatility portfolios."
+        },
+        {
+          "src": "assets/screenshots/Investment/03-monte-carlo.png",
+          "title": "Monte Carlo simulation",
+          "status": "",
+          "caption": "1,000 simulated paths, distribution of ending values, probability of loss and of reaching a target."
+        },
+        {
+          "src": "assets/screenshots/Investment/04-etf-holdings-explorer.png",
+          "title": "ETF Holdings Explorer",
+          "status": "",
+          "caption": "Fund-level look-through for overlap and concentration."
+        },
+        {
+          "src": "assets/screenshots/Investment/05-beginner-coach.png",
+          "title": "Beginner coaching",
+          "status": "",
+          "caption": "Step-by-step suggestions explaining what each result means and why it matters."
+        },
+        {
+          "src": "assets/screenshots/Investment/06-ami-insight.png",
+          "title": "AMI investment insight",
+          "status": "",
+          "caption": "Handoff to the AMI assistant for follow-up questions about a portfolio."
+        }
       ],
-      "screenshotChecklist": [
-        "01-portfolio-health.png \u2014 Portfolio Health",
-        "02-efficient-frontier.png \u2014 Efficient Frontier",
-        "03-monte-carlo.png \u2014 Monte Carlo",
-        "04-etf-holdings-explorer.png \u2014 Etf Holdings Explorer",
-        "05-beginner-coach.png \u2014 Beginner Coach",
-        "06-ami-insight.png \u2014 Ami Insight"
-      ],
-      "readmeStatus": "Strong \u2014 screenshots refreshed 2026-07-15; keep live URL and feature list current.",
       "analyticalFraming": {
         "problem": "Investors need risk-adjusted analysis without institutional terminals or spreadsheet-only workflows.",
         "myRole": "Designed and built the analytics core and both user modes: portfolio health scoring, Monte Carlo simulation, efficient-frontier optimization, and ETF overlap analysis.",
@@ -782,143 +1731,217 @@
           "AMI insight handoff for follow-up questions"
         ],
         "whyItMatters": "Shows quantitative finance methods implemented correctly and presented clearly: sophistication underneath, readable results on top."
-      }
-    },
-    {
-      "id": "baseball-stat-app",
-      "name": "Baseball Stat App",
-      "displayName": "Baseball Analytics",
-      "oneLiner": "Multi-user fantasy analytics system: shared leagues, live draft, persistence, and season operations.",
-      "liveUrl": "https://baseball-stat-app-d4jlymjc4iptaadc3kquwx.streamlit.app",
-      "featured": true,
-      "detailSections": [
+      },
+      "logo": "assets/brand/logo-investment.png",
+      "statusKey": "live",
+      "statusLabel": "Live · stable",
+      "statusNote": "The public link runs the development deployment; recent work there is account isolation and suite integration rather than new analytics.",
+      "liveLabel": "Open live app",
+      "transferNote": "Applies finance and statistics training: risk-return trade-offs, simulation, and money-weighted vs time-weighted returns.",
+      "featureStatus": [
         {
-          "title": "Draft Intelligence",
-          "body": "Draft Assistant and Live Draft Room combine Decision Score, roster fit, and market/model rank so picks are explained, not just listed."
+          "status": "live",
+          "heading": "Analytics",
+          "items": [
+            "Portfolio Health scoring; efficient frontier; Monte Carlo simulation; ETF Holdings Explorer; Beginner coaching and navigation",
+            "AMI investment-insight handoff for follow-up questions",
+            "My Portfolio: a personal ledger with time-weighted return (TWR), XIRR and NAV history, a Contribution Advisor and contribution recording (development deployment, Sept 2026)"
+          ]
         },
         {
-          "title": "League Operations",
-          "body": "Uploaded draft import, shared league claims, lineup management, and Trade Center support post-draft season management."
-        },
-        {
-          "title": "Research & History",
-          "body": "Research Mode comparisons and HOF Case Mode extend the product beyond fantasy into analytical storytelling."
-        },
-        {
-          "title": "Suite Integration",
-          "body": "Baseball Insight routes analytical questions into AMI while preserving baseball context for return."
+          "status": "dev",
+          "heading": "Recent (Nov 2026)",
+          "items": [
+            "Per-account data isolation and a verified owner profile for admin tools (merged Nov 19, 2026; a related database migration is still a draft)",
+            "Deduplicated activity events and exact Continue links into the Command Center",
+            "Suite branding"
+          ]
         }
       ],
-      "keyFeatures": [
-        "Draft Assistant with Decision Score / roster-fit recommendations",
-        "Live Draft Room (solo + room-code multiplayer)",
-        "Uploaded draft CSV/XLSX import",
-        "Shared league invites and team claims",
-        "Lineup management and Trade Center",
-        "Research Mode player comparison",
-        "HOF Case Mode and historical MLB exploration",
-        "Baseball Insight \u2192 AMI analytical handoff"
+      "qaExamples": [
+        {
+          "title": "Cross-account mixing",
+          "text": "Every account was clamped onto the owner workspace. A type check rejected Streamlit's session object, and the unit tests had missed it because they used plain dictionaries.",
+          "ref": "0aada56"
+        },
+        {
+          "title": "Silent save skip",
+          "text": "Saves outside the owner workspace were skipped while reporting success.",
+          "ref": "0aada56"
+        },
+        {
+          "title": "Lost activity events",
+          "text": "The second write of a resume key returned a conflict and dropped every later event; timestamps were naive local time.",
+          "ref": "230f81f"
+        }
       ],
-      "detailHighlights": [
-        "Decision Score separates market rank from model/roster-fit value",
-        "Draft \u2192 season ops continuum (lineups, waivers, trades)",
-        "Shared leagues and draft import for real-league workflows"
+      "transferable": [
+        {
+          "skill": "Financial analysis",
+          "text": "Portfolio construction, risk and return, diversification."
+        },
+        {
+          "skill": "Statistical modeling",
+          "text": "Monte Carlo simulation and optimisation."
+        },
+        {
+          "skill": "Performance measurement",
+          "text": "TWR vs XIRR, the right return for the question."
+        }
       ],
-      "caseStudy": {
-        "problem": "Fantasy managers need rigorous, workflow-aware tools for draft and in-season decisions \u2014 not disconnected stat tables.",
-        "data": "Lahman historical database, market rankings, roster state, and derived projection features.",
-        "analysis": "Trend, valuation, comparison, and significance-oriented research views.",
-        "modeling": "ML-style projections and Decision Score blending market, scarcity, fit, and model signals.",
-        "insights": "Recommendation cards explain team-fit vs raw-value tradeoffs at the moment of pick.",
-        "results": "A multi-page product covering draft, league ops, research, and AI insight handoff."
-      },
+      "limitations": [
+        "Screenshots use preset planning portfolios. Personal-ledger pages are intentionally not shown because they contain real account data",
+        "Market data comes from a public source and is for education, not investment advice"
+      ],
+      "screenshotNote": "Captured July 2026 on preset planning portfolios. The analytics shown are unchanged; recent work is account isolation and branding. Personal-ledger pages are not shown because they contain private data."
+    },
+    {
+      "id": "daniel-ai-command-center",
+      "name": "Daniel AI Command Center",
+      "liveUrl": "https://daniel-ai-command-center-dexxnd7bf8jalxzqbyq55i.streamlit.app",
       "tier": 1,
-      "category": "analytics",
+      "category": "infrastructure",
       "secondaryCategories": [
-        "applications"
+        "ai"
       ],
-      "github": "https://github.com/Coakley11/baseball-stat-app/tree/dev",
-      "readme": "https://github.com/Coakley11/baseball-stat-app/blob/dev/README.md",
-      "status": "Active / Evolving portfolio product",
-      "readiness": 9.0,
+      "github": "https://github.com/Coakley11/daniel-ai-command-center/tree/dev",
+      "readme": "https://github.com/Coakley11/daniel-ai-command-center/blob/dev/README.md",
+      "status": "Active — suite hub",
       "technologies": [
         "Python",
         "Streamlit",
-        "pybaseball",
-        "scikit-learn",
-        "statsmodels",
-        "plotly",
-        "Supabase"
+        "Supabase/PostgreSQL",
+        "JSON fallback"
       ],
       "languages": [
-        "Python ~85%",
-        "CSV ~10%",
-        "Markdown ~5%"
+        "Python ~90%",
+        "SQL ~2%",
+        "Markdown ~8%"
       ],
       "frameworks": [
         "streamlit",
-        "pandas",
-        "scikit-learn",
-        "statsmodels",
-        "pybaseball",
-        "plotly"
+        "requests",
+        "custom activity/coach modules"
       ],
-      "purpose": "MLB analytics and fantasy baseball decision platform spanning historical exploration, ML projections, draft simulation, live draft rooms, shared leagues, lineup management, trade center, and AMI insight handoff.",
-      "executiveSummary": "Developed a full-season fantasy baseball product with Decision Score draft recommendations, live/multiplayer draft rooms, uploaded draft import, shared league claims, lineup and trade workflows, research comparison, HOF case mode, and Baseball Insight \u2192 AMI handoff.",
+      "executiveSummary": "Architected the AI Command Center as the suite’s product shell: resume where you left off across Music, Investment, Baseball, and more; coach activity insights; workspace profiles; and an app directory that treats the portfolio as one ecosystem.",
       "skills": [
-        "Sports analytics",
-        "Decision scoring systems",
-        "Statistical research UX",
-        "Multiplayer workflow design",
-        "Interactive dashboards",
-        "Test-backed product logic"
+        "Platform architecture",
+        "Activity analytics",
+        "Cross-app integration",
+        "Product systems design"
       ],
-      "businessValue": "Shows how to turn sports data into an operational decision system \u2014 not a static leaderboard.",
-      "recruiterTakeaway": "A system layer beyond analytics: shared leagues, live draft rooms, timers, imports, permissions, recommendations, and lineup/trade workflows.",
+      "recruiterTakeaway": "Cross-application continuity: resume/continue, activity, deep links, and coach insights that treat the suite as one system.",
       "capabilityTags": [
-        "Multi-user systems",
-        "Import validation",
-        "Persistence",
-        "Recommendation scoring"
+        "Orchestration",
+        "Resumable work",
+        "Context handoffs",
+        "Suite navigation"
       ],
-      "screenshotFolder": "Baseball",
-      "heroScreenshot": "01-draft-assistant-recommendations.png",
       "screenshots": [
-        "assets/screenshots/Baseball/01-draft-assistant-recommendations.png",
-        "assets/screenshots/Baseball/02-live-draft-room.png",
-        "assets/screenshots/Baseball/03-uploaded-draft-import.png",
-        "assets/screenshots/Baseball/04-shared-league-claims.png",
-        "assets/screenshots/Baseball/05-lineup-management.png",
-        "assets/screenshots/Baseball/06-trade-center.png",
-        "assets/screenshots/Baseball/07-research-mode-comparison.png",
-        "assets/screenshots/Baseball/08-hof-case-mode.png",
-        "assets/screenshots/Baseball/09-baseball-insight-ami.png"
+        {
+          "src": "assets/screenshots/Command-Center/homepage-continue.png",
+          "title": "Continue where you left off",
+          "status": "",
+          "caption": "Continue cards built from real work in each app. Production build, captured July 2026; the development branch now covers eight apps."
+        },
+        {
+          "src": "assets/screenshots/Command-Center/app-directory.png",
+          "title": "App Directory",
+          "status": "",
+          "caption": "Each app's card shows its last meaningful activity. Production build, July 2026."
+        },
+        {
+          "src": "assets/screenshots/Command-Center/coach-activity.png",
+          "title": "Activity, coach insights and weekly summary",
+          "status": "",
+          "caption": "Meaningful work grouped by app, not raw clicks. Production build, July 2026."
+        }
       ],
-      "screenshotChecklist": [
-        "01-draft-assistant-recommendations.png \u2014 Draft Assistant Recommendations",
-        "02-live-draft-room.png \u2014 Live Draft Room",
-        "03-uploaded-draft-import.png \u2014 Uploaded Draft Import",
-        "04-shared-league-claims.png \u2014 Shared League Claims",
-        "05-lineup-management.png \u2014 Lineup Management",
-        "06-trade-center.png \u2014 Trade Center",
-        "07-research-mode-comparison.png \u2014 Research Mode Comparison",
-        "08-hof-case-mode.png \u2014 Hof Case Mode",
-        "09-baseball-insight-ami.png \u2014 Baseball Insight Ami"
+      "displayName": "AI Command Center",
+      "oneLiner": "The suite's hub: an App Directory for eight products, Continue cards that resume your last real work in each app, activity tracking and a weekly summary, built on shared suite accounts.",
+      "featured": true,
+      "keyFeatures": [
+        "App Directory: eight products, including Robotics Lab and Data Quality Checker (hosting pending)",
+        "Continue cards that open the exact page and item you were working on",
+        "Activity and Weekly Summary that count only completed or saved work, deduplicated",
+        "Shared suite accounts with per-account isolation; admin-only diagnostics"
       ],
-      "readmeStatus": "Feature-rich README; screenshots refreshed 2026-07-15 to match current draft/league ops surface.",
+      "detailHighlights": [
+        "Separates resumable work from simple app launchers",
+        "Cross-app activity makes the suite feel like one product",
+        "Coach insights surface suite-level patterns"
+      ],
+      "detailSections": [
+        {
+          "title": "Continuity UX",
+          "body": "Homepage Continue cards reconstruct active practice, portfolio, and analytics work from suite activity."
+        },
+        {
+          "title": "Ecosystem Shell",
+          "body": "App Directory and deep links keep six applications one click from a shared home."
+        },
+        {
+          "title": "Activity Intelligence",
+          "body": "Coach activity views summarize recent work across the suite for reflection and next steps."
+        }
+      ],
+      "screenshotFolder": "Command-Center",
+      "heroScreenshot": "homepage-continue.png",
       "analyticalFraming": {
-        "problem": "Fantasy managers need reliable analysis and tools from draft through the season, not disconnected stat tables.",
-        "myRole": "Built draft intelligence, league operations, research tools, and insight handoffs; validated persistence, permissions, and collaborative behavior.",
+        "problem": "A multi-app suite fragments without a shared place for resume state, activity, and navigation.",
+        "myRole": "Designed and built the Command Center: what continues, what launches, and how context returns from AMI and sibling apps.",
         "keyDecisions": [
-          "Live/multiplayer draft room behavior and room-code flows",
-          "Shared league invites, claims, and permission-sensitive actions",
-          "Uploaded draft import validation",
-          "Decision Score recommendations vs. raw rankings",
-          "Lineup and Trade Center workflows",
-          "Persistence and reliability for collaborative sessions"
+          "Continue-where-you-left-off cards vs. simple app launchers",
+          "Workspace/account context and activity schemas",
+          "Deep links and routing into Music, Baseball, Investment, AMI, and more",
+          "Supabase + local fallback persistence model",
+          "Coach activity summaries for suite-level next steps"
         ],
-        "whyItMatters": "Shows complex multi-user state, data import validation, and recommendation logic under real workflow pressure."
-      }
+        "whyItMatters": "Shows shared schemas, handoffs, and modular system behavior across applications."
+      },
+      "logo": "assets/brand/logo-command-center.png",
+      "statusKey": "live",
+      "statusLabel": "Live (May build) · updates in development",
+      "statusNote": "The public link opens the production build from May 2026. Activity, Weekly Summary, account isolation and the eight-app directory are on the development branch.",
+      "liveLabel": "Open app (May 2026 build)",
+      "liveUrlNote": "This production build predates the November 2026 work described on this page.",
+      "transferNote": "Cross-application data contracts, deduplication and account-boundary correctness.",
+      "featureStatus": [
+        {
+          "status": "live",
+          "heading": "Production build (May 2026)",
+          "items": [
+            "Continue cards, App Directory for six apps, coach activity, workspace/account panel"
+          ]
+        },
+        {
+          "status": "dev",
+          "heading": "Development branch (Oct–Nov 2026)",
+          "items": [
+            "Meaningful activity: only completed or saved work counts, deduplicated by event, on one consistent clock for \"today\" and the Monday-start week",
+            "App Directory grows to eight cards: Robotics Lab and Data Quality Checker are added with Open disabled until hosted",
+            "Exact Continue links for Music, Baseball and Investment; failed cloud reads now say so instead of showing an empty list",
+            "Per-session account identity with bound profiles; admin-only diagnostics and deployment panels; staging URL overrides"
+          ]
+        }
+      ],
+      "qaExamples": [
+        {
+          "title": "Suite-sync guard",
+          "text": "A dry run showed a sync would have overwritten nine newer Baseball sign-in and billing modules (−1,174 lines). App-owned files are now protected.",
+          "ref": "fac586f"
+        },
+        {
+          "title": "Wrong week",
+          "text": "The Weekly Summary was computed on the server clock against UTC; it now uses one suite clock.",
+          "ref": "c364955"
+        },
+        {
+          "title": "Identity",
+          "text": "Admin rights followed from an email address alone; they now require a bound, verified profile.",
+          "ref": "c364955"
+        }
+      ]
     },
     {
       "id": "applied-mathematical-intelligence",
@@ -932,7 +1955,6 @@
       "github": "https://github.com/Coakley11/Applied-mathematical-intelligence/tree/dev",
       "readme": "https://github.com/Coakley11/Applied-mathematical-intelligence/blob/dev/README.md",
       "status": "Active / v3.6.1 feature-complete",
-      "readiness": 9.0,
       "technologies": [
         "Python",
         "Streamlit",
@@ -951,8 +1973,7 @@
         "numpy",
         "matplotlib"
       ],
-      "purpose": "Mathematical Thinking Lab and decision engine with action labs spanning problem solving, prediction, betting EV, disease modeling, AI training visualization, optimization, and cross-app insight routing.",
-      "executiveSummary": "Designed Applied Mathematical Intelligence as a modular decision engine \u2014 action labs for solving problems, predicting games, exploring math ideas, modeling disease, training AI intuition, and optimizing decisions \u2014 with Command Center routing and insight return into sibling apps.",
+      "executiveSummary": "Designed Applied Mathematical Intelligence as a modular decision engine — action labs for solving problems, predicting games, exploring math ideas, modeling disease, training AI intuition, and optimizing decisions — with Command Center routing and insight return into sibling apps.",
       "skills": [
         "Applied statistics",
         "Simulation design",
@@ -960,7 +1981,6 @@
         "AI interpretation UX",
         "Modular architecture"
       ],
-      "businessValue": "Turns quantitative methods into interactive, interpretable decision tools for non-specialists and analysts alike.",
       "recruiterTakeaway": "Paired with Command Center: modular decision-support design, explainable outputs, and analytical handoffs.",
       "capabilityTags": [
         "AI decision labs",
@@ -971,20 +1991,31 @@
       "screenshotFolder": "Applied-Math",
       "heroScreenshot": "01-home-dashboard.png",
       "screenshots": [
-        "assets/screenshots/Applied-Math/01-home-dashboard.png",
-        "assets/screenshots/Applied-Math/02-solve-a-problem.png",
-        "assets/screenshots/Applied-Math/03-predict-a-game.png",
-        "assets/screenshots/Applied-Math/04-explore-math-idea.png",
-        "assets/screenshots/Applied-Math/05-command-center.png"
+        {
+          "src": "assets/screenshots/Applied-Math/01-home-dashboard.png",
+          "title": "Decision labs",
+          "status": "",
+          "caption": "Problem solving, prediction and simulation labs."
+        },
+        {
+          "src": "assets/screenshots/Applied-Math/02-solve-a-problem.png",
+          "title": "Solve a problem",
+          "status": "",
+          "caption": "Step-by-step applied mathematics with explanations."
+        },
+        {
+          "src": "assets/screenshots/Applied-Math/03-predict-a-game.png",
+          "title": "Predict a game",
+          "status": "",
+          "caption": "Probability-based game prediction."
+        },
+        {
+          "src": "assets/screenshots/Applied-Math/04-explore-math-idea.png",
+          "title": "Explore a math idea",
+          "status": "",
+          "caption": "Interactive exploration of a mathematical concept."
+        }
       ],
-      "screenshotChecklist": [
-        "01-home-dashboard.png \u2014 Home Dashboard",
-        "02-solve-a-problem.png \u2014 Solve A Problem",
-        "03-predict-a-game.png \u2014 Predict A Game",
-        "04-explore-math-idea.png \u2014 Explore Math Idea",
-        "05-command-center.png \u2014 Command Center"
-      ],
-      "readmeStatus": "Strong README; version and screenshots aligned to current AMI surface (2026-07-15).",
       "displayName": "Applied Mathematical Intelligence (AMI)",
       "oneLiner": "Modular AI decision labs with explainable outputs and suite insight routing.",
       "featured": true,
@@ -998,14 +2029,14 @@
         "Cross-app insight routing via Command Center"
       ],
       "detailHighlights": [
-        "Pedagogical pattern: explain \u2192 simulate \u2192 interpret \u2192 math depth",
+        "Pedagogical pattern: explain → simulate → interpret → math depth",
         "Suite-integrated analytical questions with return context",
         "Broad simulation registry across finance, sports, and systems"
       ],
       "detailSections": [
         {
           "title": "Action Labs",
-          "body": "Primary labs focus on real decisions \u2014 solve, predict, explore \u2014 before deeper math reference material."
+          "body": "Primary labs focus on real decisions — solve, predict, explore — before deeper math reference material."
         },
         {
           "title": "Simulation Engines",
@@ -1016,14 +2047,6 @@
           "body": "AMI receives context from Baseball, Investment, and Music and can return structured insight paths through Command Center."
         }
       ],
-      "caseStudy": {
-        "problem": "Quantitative methods are often trapped in lectures or notebooks instead of decision workflows.",
-        "data": "Curated lab scenarios, simulation parameters, and cross-app analytical context.",
-        "analysis": "Structured what/why/run/read/math loops for each lab.",
-        "modeling": "EV, SIR, optimization, and training-curve engines with interpretable outputs.",
-        "insights": "Plain-language interpretation layers keep math actionable.",
-        "results": "A flagship lab product that also powers suite-wide insight handoffs."
-      },
       "analyticalFraming": {
         "problem": "Quantitative methods are often trapped in notebooks instead of tools others can run and interpret.",
         "myRole": "Designed AMI as modular labs with interpretation layers and return paths into sibling apps.",
@@ -1034,13 +2057,36 @@
           "AI training / overfitting interpretation surfaces"
         ],
         "whyItMatters": "Shows structured quantitative and AI-evaluation surfaces with validation-friendly, explainable outputs."
-      }
+      },
+      "logo": "assets/brand/logo-ami.png",
+      "statusKey": "live",
+      "statusLabel": "Live · feature-complete",
+      "statusNote": "Stable since mid-2026; recent changes are security and branding updates. \"AMI\" is also the name of the suite's in-app assistants.",
+      "liveLabel": "Open live app",
+      "featureStatus": [
+        {
+          "status": "live",
+          "heading": "Live app",
+          "items": [
+            "Action labs: Solve a Problem, Predict a Game (probability vs market framing), Explore a Math Idea",
+            "Betting expected value, disease modeling, AI-training and optimisation labs",
+            "Simulation engines and reference domains; insight routing through the Command Center"
+          ]
+        },
+        {
+          "status": "dev",
+          "heading": "Since October 2026",
+          "items": [
+            "Security and branding updates only; no new features"
+          ]
+        }
+      ]
     },
     {
       "id": "nba-playoff-companion-ai",
       "name": "NBA Playoff Companion AI",
       "displayName": "Basketball Playoff Companion",
-      "oneLiner": "Fan-first 2026 playoff command center: live games, bracket, matchup intelligence, and legacy tracking.",
+      "oneLiner": "A playoff companion built for the 2026 NBA postseason: game center, bracket, matchup intelligence and legacy tracking.",
       "liveUrl": "https://nba-playoff-companion-ai-gd4sx677quejdfkvappv6o.streamlit.app",
       "featured": true,
       "detailSections": [
@@ -1070,14 +2116,6 @@
         "Matchup intelligence beyond box scores",
         "Legacy path charts for playoff narrative analysis"
       ],
-      "caseStudy": {
-        "problem": "Playoff fans need one place for live context, matchups, and forward-looking player impact \u2014 not scattered box scores.",
-        "data": "NBA API / CDN scoreboard feeds, curated bracket snapshots, and player/team metadata.",
-        "analysis": "Series outlook, matchup pulse, and round-by-round context cards.",
-        "modeling": "Legacy scoring with comparative path visualization.",
-        "insights": "Trust-aware live modes clarify when data is current vs demo/safe.",
-        "results": "A multi-page sports product with durable offseason continuity."
-      },
       "tier": 2,
       "category": "applications",
       "secondaryCategories": [
@@ -1085,8 +2123,7 @@
       ],
       "github": "https://github.com/Coakley11/nba-playoff-companion-ai/tree/dev",
       "readme": "https://github.com/Coakley11/nba-playoff-companion-ai/blob/dev/README.md",
-      "status": "Active \u2014 2026 playoff product",
-      "readiness": 8.0,
+      "status": "Active — 2026 playoff product",
       "technologies": [
         "Python",
         "Streamlit",
@@ -1108,161 +2145,64 @@
         "nba_api",
         "statsmodels"
       ],
-      "purpose": "Single-team NBA playoff companion with home command center, live game center, bracket, matchup intelligence, player tracker, and legacy scoring.",
-      "executiveSummary": "Built a fan-first Basketball Playoff Companion with live scoreboard resilience, playoff bracket context, matchup intelligence boards, and legacy tracking \u2014 designed as a narrative command center rather than a generic stats dump.",
+      "executiveSummary": "Built a fan-first Basketball Playoff Companion with live scoreboard resilience, playoff bracket context, matchup intelligence boards, and legacy tracking — designed as a narrative command center rather than a generic stats dump.",
       "skills": [
         "Live data integration",
         "Sports analytics",
         "Narrative product UX",
         "Resilient API design"
       ],
-      "businessValue": "Demonstrates live-data craft: trust banners, fallbacks, and story-driven analytics for a high-interest domain.",
-      "recruiterTakeaway": "Live-data analytics \u2014 live ingestion, matchup boards, and legacy scenario storytelling.",
+      "recruiterTakeaway": "Live-data analytics — live ingestion, matchup boards, and legacy scenario storytelling.",
       "screenshotFolder": "NBA",
       "heroScreenshot": "01-home-dashboard.png",
       "screenshots": [
-        "assets/screenshots/NBA/01-home-dashboard.png",
-        "assets/screenshots/NBA/02-live-game-center.png",
-        "assets/screenshots/NBA/03-playoff-bracket.png",
-        "assets/screenshots/NBA/04-matchup-intelligence.png",
-        "assets/screenshots/NBA/05-legacy-tracker.png"
-      ],
-      "screenshotChecklist": [
-        "01-home-dashboard.png \u2014 Home Dashboard",
-        "02-live-game-center.png \u2014 Live Game Center",
-        "03-playoff-bracket.png \u2014 Playoff Bracket",
-        "04-matchup-intelligence.png \u2014 Matchup Intelligence",
-        "05-legacy-tracker.png \u2014 Legacy Tracker"
-      ],
-      "readmeStatus": "Good docs; screenshots refreshed 2026-07-15."
-    },
-    {
-      "id": "ai-music-practice-coach",
-      "name": "AI Music Practice Coach",
-      "displayName": "AI Music Practice Coach",
-      "oneLiner": "Nine-page practice studio sharing one active-song state, with generated backing tracks, composition tools, AI coaching, and a large automated test suite.",
-      "liveUrl": "https://ai-music-practice-coach-6szqxqxqrqxdmryyewk8sq.streamlit.app",
-      "featured": true,
-      "detailSections": [
         {
-          "title": "Song-Aware Practice",
-          "body": "Practice, Song Selection, and Backing share one active-song state, so keys, sections, and tempo stay consistent across a catalog of 100+ songs."
+          "src": "assets/screenshots/NBA/01-home-dashboard.png",
+          "title": "Playoff home",
+          "status": "",
+          "caption": "2026 postseason dashboard (captured during the playoffs)."
         },
         {
-          "title": "Generated Audio & Creative Tools",
-          "body": "Backing Track Studio generates and plays accompaniment; Creative Lab adds jam generation, improvisation and harmony tools."
+          "src": "assets/screenshots/NBA/03-playoff-bracket.png",
+          "title": "Playoff bracket",
+          "status": "",
+          "caption": "Series-by-series bracket view."
         },
         {
-          "title": "Composition & Multitrack",
-          "body": "Composition Studio supports chord, melody, and lyric authoring with a saved library; Multitrack layers recorded takes over generated backing."
+          "src": "assets/screenshots/NBA/04-matchup-intelligence.png",
+          "title": "Matchup intelligence",
+          "status": "",
+          "caption": "Team and player comparison for a series."
         },
         {
-          "title": "Analysis & Continuity",
-          "body": "Upload analysis and Practice Log provide feedback, with autosave and optional cross-device restore."
+          "src": "assets/screenshots/NBA/05-legacy-tracker.png",
+          "title": "Legacy tracker",
+          "status": "",
+          "caption": "Career-legacy context for playoff performances."
         }
       ],
-      "keyFeatures": [
-        "Nine studio pages sharing one active-song state across catalog, custom, and composed songs",
-        "Concert, written, and guitar-shape key handling kept consistent across pages",
-        "Backing Track Studio: generated accompaniment with tempo, scope, and loop controls",
-        "Creative Lab: jam generator, improvisation, and harmony tools",
-        "Composition Studio: chord, melody, and lyric authoring with a saved library",
-        "Multitrack layering, recording analysis, and Practice Log",
-        "Optional AI coaching, autosave, and cross-device restore"
-      ],
-      "detailHighlights": [
-        "Complex shared state kept consistent across nine pages and three song sources",
-        "Generated audio, composition tools, and recording analysis in one workflow",
-        "Large automated test suite with documented acceptance checks"
-      ],
-      "caseStudy": {
-        "problem": "Musicians need song-aware practice, backing, and composition tools that share one consistent context rather than disconnected metronomes, PDFs, and chatbots.",
-        "data": "A curated song catalog with chord charts, user-built progressions and compositions, and recorded practice takes.",
-        "analysis": "Key and section resolution (concert, written, and guitar-shape views), harmonic analysis, and recording feedback.",
-        "modeling": "Programmatic backing-track synthesis and progression/composition generation tied to the active song's key, tempo, and form.",
-        "insights": "Section-focused practice, optional AI coaching, and session history surface what to work on next.",
-        "results": "A nine-page application with persistence, generated audio, and a large automated test suite, built and iterated independently."
-      },
-      "tier": 1,
-      "category": "applications",
-      "secondaryCategories": [
-        "ai"
-      ],
-      "github": "https://github.com/Coakley11/ai-music-practice-coach/tree/dev",
-      "readme": "https://github.com/Coakley11/ai-music-practice-coach/blob/dev/README.md",
-      "status": "Active / actively developed",
-      "readiness": 8.5,
-      "technologies": [
-        "Python",
-        "Streamlit",
-        "OpenAI API",
-        "librosa",
-        "soundfile",
-        "scipy",
-        "Supabase"
-      ],
-      "languages": [
-        "Python ~93%",
-        "Markdown ~5%",
-        "Config ~2%"
-      ],
-      "frameworks": [
-        "streamlit",
-        "openai",
-        "librosa",
-        "numpy",
-        "pandas",
-        "scipy"
-      ],
-      "purpose": "Song-aware music practice studio: curated catalog, section-focused practice, generated backing tracks, creative and composition tools, multitrack layering, recording analysis, and practice log.",
-      "executiveSummary": "Built a nine-page practice studio in which Practice, Backing, Creative Lab, Composition Studio, Multitrack, and Practice Log share one active-song state across catalog, custom, and composed songs. It combines music-theory logic, generated audio, optional AI coaching, persistence with optional cloud restore, and a large automated test suite \u2014 designed, built, tested, and iterated independently.",
-      "skills": [
-        "Complex application logic",
-        "State and data management",
-        "Testing and validation",
-        "AI-assisted features",
-        "Audio / signal processing",
-        "Iterative independent development"
-      ],
-      "businessValue": "Shows ability to build and validate a large domain-specific, AI-assisted application with coherent cross-page state.",
-      "recruiterTakeaway": "Complex application logic, structured workflows, state management, and testing \u2014 a large, independently built and validated application, not just a music app.",
-      "capabilityTags": [
-        "Complex application logic",
-        "State management",
-        "Testing & validation",
-        "AI-assisted features"
-      ],
-      "screenshotFolder": "Music",
-      "heroScreenshot": "04-creative-lab.png",
-      "screenshots": [
-        "assets/screenshots/Music/04-creative-lab.png",
-        "assets/screenshots/Music/01-practice.png",
-        "assets/screenshots/Music/02-song-selection.png",
-        "assets/screenshots/Music/03-backing-studio.png",
-        "assets/screenshots/Music/05-composition-studio.png",
-        "assets/screenshots/Music/06-multitrack.png"
-      ],
-      "screenshotChecklist": [
-        "04-creative-lab.png \u2014 Creative Lab",
-        "01-practice.png \u2014 Practice",
-        "02-song-selection.png \u2014 Song Selection",
-        "03-backing-studio.png \u2014 Backing Track Studio",
-        "05-composition-studio.png \u2014 Composition Studio",
-        "06-multitrack.png \u2014 Multitrack"
-      ],
-      "readmeStatus": "README updated; screenshots refreshed from the current stable version (dev, October 2026).",
-      "analyticalFraming": {
-        "problem": "Musicians need song-aware practice, backing, and composition tools that share one consistent context \u2014 not disconnected metronomes, PDFs, and chatbots.",
-        "myRole": "Designed, built, and tested the full application independently, using AI-assisted tooling directed and verified personally.",
-        "keyDecisions": [
-          "One active-song state shared across nine pages and three song sources (catalog, custom, composed)",
-          "Concert, written, and guitar-shape key resolution kept consistent everywhere",
-          "Autosave and optional cross-device cloud restore",
-          "Optional AI coaching and AI analysis of practice sessions",
-          "Automated test suite and documented acceptance checks"
-        ],
-        "whyItMatters": "Demonstrates complex application logic, structured workflows, state management, testing and validation, and iterative independent development."
-      }
+      "logo": "assets/brand/logo-basketball.png",
+      "statusKey": "live",
+      "statusLabel": "Live · seasonal (offseason)",
+      "statusNote": "Built for the 2026 NBA playoffs, which have ended; recent changes are security and branding updates only.",
+      "liveLabel": "Open live app",
+      "featureStatus": [
+        {
+          "status": "live",
+          "heading": "Live app (seasonal)",
+          "items": [
+            "Playoff dashboard with series outlook; live game center with scoreboard fallbacks; bracket navigation",
+            "Matchup intelligence boards and a legacy tracker; offseason modes after the playoffs"
+          ]
+        },
+        {
+          "status": "dev",
+          "heading": "Since October 2026",
+          "items": [
+            "Security and branding updates only; no new features"
+          ]
+        }
+      ]
     },
     {
       "id": "future-lens-ai-transition-simulator",
@@ -1273,8 +2213,7 @@
       "secondaryCategories": [],
       "github": "https://github.com/Coakley11/future-lens-ai-transition-simulator/tree/dev",
       "readme": "https://github.com/Coakley11/future-lens-ai-transition-simulator/blob/dev/README.md",
-      "status": "Phase 1 prototype \u2014 demo narrative data",
-      "readiness": 7.0,
+      "status": "Phase 1 prototype — demo narrative data",
       "technologies": [
         "Python",
         "Streamlit",
@@ -1287,34 +2226,45 @@
       "frameworks": [
         "streamlit"
       ],
-      "purpose": "Explore how work, learning, creativity, sports, and investing evolved 1980\u2192today and how AI may reshape skills through 2050 via domain\u2192area\u2192skill taxonomy.",
-      "executiveSummary": "Prototyped Future Lens as a structured AI-transition simulator: domain wizard, evolution timelines, driver analysis, and 2050 scenario views that turn vague \u201cfuture of work\u201d talk into navigable skill-level exploration.",
+      "executiveSummary": "Prototyped Future Lens as a structured AI-transition simulator: domain wizard, evolution timelines, driver analysis, and 2050 scenario views that turn vague “future of work” talk into navigable skill-level exploration.",
       "skills": [
         "Scenario modeling",
         "Taxonomy design",
         "Narrative analytics",
         "Decision-support framing"
       ],
-      "businessValue": "Useful for strategy, workforce, and AI-impact conversations \u2014 frames uncertainty as explorable scenarios rather than hype.",
       "recruiterTakeaway": "AI-evaluation and scenario-modeling signal: taxonomy design, scenario framing, and clear information architecture.",
       "screenshots": [
-        "assets/screenshots/Future-Lens/01-domain-wizard.png",
-        "assets/screenshots/Future-Lens/02-evolution-timeline.png",
-        "assets/screenshots/Future-Lens/03-drivers.png",
-        "assets/screenshots/Future-Lens/04-simulation-2050.png"
+        {
+          "src": "assets/screenshots/Future-Lens/01-domain-wizard.png",
+          "title": "Domain wizard",
+          "status": "proto",
+          "caption": "Choose a domain to explore (prototype with demonstration data)."
+        },
+        {
+          "src": "assets/screenshots/Future-Lens/02-evolution-timeline.png",
+          "title": "Evolution timeline",
+          "status": "proto",
+          "caption": "How a skill area changes from 1980 to today."
+        },
+        {
+          "src": "assets/screenshots/Future-Lens/03-drivers.png",
+          "title": "Drivers of change",
+          "status": "proto",
+          "caption": "Factors behind each transition."
+        },
+        {
+          "src": "assets/screenshots/Future-Lens/04-simulation-2050.png",
+          "title": "Scenario to 2050",
+          "status": "proto",
+          "caption": "Forward scenario simulation."
+        }
       ],
-      "screenshotChecklist": [
-        "01-domain-wizard.png \u2014 Domain Wizard",
-        "02-evolution-timeline.png \u2014 Evolution Timeline",
-        "03-drivers.png \u2014 Drivers",
-        "04-simulation-2050.png \u2014 Simulation 2050"
-      ],
-      "readmeStatus": "Minimal README; portfolio site now carries accurate prototype framing and screenshots.",
       "displayName": "Future Lens",
       "oneLiner": "Taxonomy-driven simulator exploring how skills evolve from 1980 to today and forward through 2050.",
       "featured": true,
       "keyFeatures": [
-        "Domain \u2192 Area \u2192 Skill wizard across 11 domains",
+        "Domain → Area → Skill wizard across 11 domains",
         "Evolution timeline from 1980 through forecast decades",
         "Drivers view for forces shaping change",
         "Simulation views through 2050",
@@ -1328,7 +2278,7 @@
       "detailSections": [
         {
           "title": "Structured Exploration",
-          "body": "Users pick Domain \u2192 Area \u2192 Skill before reading evolution, drivers, advice, or simulation tabs."
+          "body": "Users pick Domain → Area → Skill before reading evolution, drivers, advice, or simulation tabs."
         },
         {
           "title": "Scenario Thinking",
@@ -1336,132 +2286,25 @@
         },
         {
           "title": "Honest Scope",
-          "body": "Phase 1 uses curated demo narrative data \u2014 valuable for product framing, not claimed as precise forecasting."
+          "body": "Phase 1 uses curated demo narrative data — valuable for product framing, not claimed as precise forecasting."
         }
       ],
-      "caseStudy": {
-        "problem": "AI impact discussions are usually vague slogans instead of skill-level exploration.",
-        "data": "Curated taxonomy and decade narrative content across domains.",
-        "analysis": "Drivers and evolution framing for each skill path.",
-        "modeling": "Forward simulation tabs through 2050 scenario years.",
-        "insights": "Users can compare human direction vs tools/methods by decade.",
-        "results": "A clickable prototype that supports AI strategy and evaluator-style conversations."
-      },
       "screenshotFolder": "Future-Lens",
-      "heroScreenshot": "01-domain-wizard.png"
-    },
-    {
-      "id": "daniel-ai-command-center",
-      "name": "Daniel AI Command Center",
-      "liveUrl": "https://daniel-ai-command-center-dexxnd7bf8jalxzqbyq55i.streamlit.app",
-      "tier": 1,
-      "category": "infrastructure",
-      "secondaryCategories": [
-        "ai"
-      ],
-      "github": "https://github.com/Coakley11/daniel-ai-command-center/tree/dev",
-      "readme": "https://github.com/Coakley11/daniel-ai-command-center/blob/dev/README.md",
-      "status": "Active \u2014 suite hub",
-      "readiness": 8.0,
-      "technologies": [
-        "Python",
-        "Streamlit",
-        "Supabase/PostgreSQL",
-        "JSON fallback"
-      ],
-      "languages": [
-        "Python ~90%",
-        "SQL ~2%",
-        "Markdown ~8%"
-      ],
-      "frameworks": [
-        "streamlit",
-        "requests",
-        "custom activity/coach modules"
-      ],
-      "purpose": "Central hub for the Daniel AI Suite \u2014 continue/resume cards, coach insights, activity analytics, app directory, and deep links into sibling applications.",
-      "executiveSummary": "Architected the AI Command Center as the suite\u2019s product shell: resume where you left off across Music, Investment, Baseball, and more; coach activity insights; workspace profiles; and an app directory that treats the portfolio as one ecosystem.",
-      "skills": [
-        "Platform architecture",
-        "Activity analytics",
-        "Cross-app integration",
-        "Product systems design"
-      ],
-      "businessValue": "Shows shared activity schema, continuity, and cross-app navigation instead of isolated demos.",
-      "recruiterTakeaway": "Cross-application continuity: resume/continue, activity, deep links, and coach insights that treat the suite as one system.",
-      "capabilityTags": [
-        "Orchestration",
-        "Resumable work",
-        "Context handoffs",
-        "Suite navigation"
-      ],
-      "screenshots": [
-        "assets/screenshots/Command-Center/homepage-continue.png",
-        "assets/screenshots/Command-Center/app-directory.png",
-        "assets/screenshots/Command-Center/coach-activity.png",
-        "assets/screenshots/Command-Center/resume-music.png",
-        "assets/screenshots/Command-Center/workspace-account.png"
-      ],
-      "screenshotChecklist": [
-        "homepage-continue.png \u2014 Homepage Continue",
-        "app-directory.png \u2014 App Directory",
-        "coach-activity.png \u2014 Coach Activity",
-        "resume-music.png \u2014 Resume Music",
-        "workspace-account.png \u2014 Workspace Account"
-      ],
-      "readmeStatus": "Functional README; screenshots now document Continue, directory, coach, and workspace views.",
-      "displayName": "AI Command Center",
-      "oneLiner": "Suite shell: resumable workflows, context handoffs, and routing to the right tool.",
-      "featured": true,
-      "keyFeatures": [
-        "Continue-where-you-left-off workflow cards",
-        "App Directory launchers for suite apps",
-        "Coach activity and weekly summary panels",
-        "Workspace/account profile context",
-        "Deep links into Music, Investment, Baseball, AMI, and more",
-        "Supabase + local fallback persistence model"
-      ],
-      "detailHighlights": [
-        "Separates resumable work from simple app launchers",
-        "Cross-app activity makes the suite feel like one product",
-        "Coach insights surface suite-level patterns"
-      ],
-      "detailSections": [
+      "heroScreenshot": "01-domain-wizard.png",
+      "statusKey": "proto",
+      "statusLabel": "Prototype · demo data",
+      "statusNote": "Phase 1 prototype with demonstration narrative data.",
+      "liveLabel": "Open prototype",
+      "featureStatus": [
         {
-          "title": "Continuity UX",
-          "body": "Homepage Continue cards reconstruct active practice, portfolio, and analytics work from suite activity."
-        },
-        {
-          "title": "Ecosystem Shell",
-          "body": "App Directory and deep links keep six applications one click from a shared home."
-        },
-        {
-          "title": "Activity Intelligence",
-          "body": "Coach activity views summarize recent work across the suite for reflection and next steps."
+          "status": "proto",
+          "heading": "Phase 1 prototype (demonstration data)",
+          "items": [
+            "Domain → area → skill wizard across 11 domains; evolution timeline from 1980; drivers of change",
+            "Scenario views through 2050; workspace restore and Command Center deep links"
+          ]
         }
-      ],
-      "caseStudy": {
-        "problem": "A multi-app portfolio becomes fragmented without a shared home for resume state and activity.",
-        "data": "Cross-app activity events, resume items, and workspace profiles.",
-        "analysis": "Inferred active projects and coach insight summaries.",
-        "modeling": "Typed deep-link contracts into sibling apps.",
-        "insights": "Continue cards make prior work recoverable in one place.",
-        "results": "A suite hub that elevates the portfolio from apps to platform."
-      },
-      "screenshotFolder": "Command-Center",
-      "heroScreenshot": "homepage-continue.png",
-      "analyticalFraming": {
-        "problem": "A multi-app suite fragments without a shared place for resume state, activity, and navigation.",
-        "myRole": "Designed and built the Command Center: what continues, what launches, and how context returns from AMI and sibling apps.",
-        "keyDecisions": [
-          "Continue-where-you-left-off cards vs. simple app launchers",
-          "Workspace/account context and activity schemas",
-          "Deep links and routing into Music, Baseball, Investment, AMI, and more",
-          "Supabase + local fallback persistence model",
-          "Coach activity summaries for suite-level next steps"
-        ],
-        "whyItMatters": "Shows shared schemas, handoffs, and modular system behavior across applications."
-      }
+      ]
     }
   ],
   "sqlExcelWorkbooks": [
@@ -1502,7 +2345,7 @@
         "Pivot-ready reporting",
         "Model benchmarking"
       ],
-      "recruiterTakeaway": "Practices the full AI evaluator workflow \u2014 rating, reasoning, and SQL-based performance analysis on the same dataset."
+      "recruiterTakeaway": "Practices the full AI evaluator workflow — rating, reasoning, and SQL-based performance analysis on the same dataset."
     },
     {
       "id": "investment-app-analysis",
@@ -1536,7 +2379,7 @@
       "sqlQueryCount": 11,
       "pivotExerciseCount": 10,
       "hasSolutions": true,
-      "executiveSummary": "Investment analyst workbook mirroring the Streamlit app workflow \u2014 allocations, Sharpe ratios, Monte Carlo scenarios (500 simulations), optimizer portfolios (251 candidates), 10 pivot exercises, 11 SQL queries, and dashboard storytelling tasks.",
+      "executiveSummary": "Investment analyst workbook mirroring the Streamlit app workflow — allocations, Sharpe ratios, Monte Carlo scenarios (500 simulations), optimizer portfolios (251 candidates), 10 pivot exercises, 11 SQL queries, and dashboard storytelling tasks.",
       "skills": [
         "Financial analysis",
         "Risk/return metrics",
@@ -1546,7 +2389,7 @@
         "Excel pivot tables",
         "Dashboard design"
       ],
-      "recruiterTakeaway": "Connects a live Python app to SQL and Excel analyst workflows \u2014 the same metrics, three different delivery formats."
+      "recruiterTakeaway": "Connects a live Python app to SQL and Excel analyst workflows — the same metrics, three different delivery formats."
     },
     {
       "id": "quant-analytics",
@@ -1581,7 +2424,7 @@
         "SQL aggregations",
         "Pivot tables"
       ],
-      "recruiterTakeaway": "Demonstrates quant thinking across insurance and sports \u2014 two domains, one analytical toolkit."
+      "recruiterTakeaway": "Demonstrates quant thinking across insurance and sports — two domains, one analytical toolkit."
     },
     {
       "id": "real-world-data",
@@ -1620,7 +2463,7 @@
         "Sharpe/drawdown reporting",
         "Sector risk ranking"
       ],
-      "recruiterTakeaway": "Works with realistic multi-domain datasets \u2014 credit, insurance, and market risk in one analytical portfolio."
+      "recruiterTakeaway": "Works with realistic multi-domain datasets — credit, insurance, and market risk in one analytical portfolio."
     },
     {
       "id": "actuarial-analytics",
@@ -1636,40 +2479,400 @@
       "sqlQueryCount": 0,
       "pivotExerciseCount": 0,
       "hasSolutions": false,
-      "executiveSummary": "Actuarial analytics practice workbook (PDF export available). Excel source file not present in portfolio folder \u2014 PDF serves as reference documentation.",
+      "executiveSummary": "Actuarial analytics practice workbook (PDF export available). Excel source file not present in portfolio folder — PDF serves as reference documentation.",
       "skills": [
         "Actuarial modeling",
         "Loss reserving",
         "Premium analysis"
       ],
-      "recruiterTakeaway": "Extends analytics practice into actuarial domain \u2014 pending Excel source restoration for full portfolio integration."
+      "recruiterTakeaway": "Extends analytics practice into actuarial domain — pending Excel source restoration for full portfolio integration."
     }
   ],
-  "roleTargets": [
-    {
-      "tier": "Quantitative",
-      "role": "Quantitative & Data Analysis",
-      "fit": "Statistical analysis, modeling, simulation, and optimization \u2014 implemented in Python and SQL and demonstrated in the Investment Explorer, Baseball Analytics, and AMI projects."
+  "positioning": {
+    "headlineParts": [
+      "AI Quality Evaluation",
+      "Data Quality & Analytics",
+      "Product Management",
+      "Founder of Daniel AI Suite"
+    ],
+    "availability": {
+      "headline": "Available for remote, part-time work: about 15–20 hours per week",
+      "detail": "AI quality evaluation, data quality assurance, spreadsheet QA, data and statistical analysis, and AI-assisted analytical services. Flexible schedule; part-time or contract."
     },
-    {
-      "tier": "Spreadsheet",
-      "role": "Excel & Spreadsheet Analytics",
-      "fit": "Formulas, sorting, charts, and PivotTables used in college statistics labs, grade records, and bookkeeping reconciliation, plus KPI dashboards and pivot practice in the SQL & Excel portfolio."
-    },
-    {
-      "tier": "Review",
-      "role": "Records, Review & Scoring",
-      "fit": "Grading and scoring against answer keys and criteria, partial-credit decisions, written feedback, and maintaining electronic records across more than a decade of teaching."
-    },
-    {
-      "tier": "AI Evaluation",
-      "role": "AI Evaluation (project & practice work)",
-      "fit": "Independent practice rating prompts, comparing responses, and checking model outputs in the AI Evaluator workbook and the Music Coach \u2014 project work, not prior paid AI-evaluation employment."
-    },
-    {
-      "tier": "Validation",
-      "role": "Data Validation, QA & Quantitative Review",
-      "fit": "Accuracy checking and mathematical review from teaching and bookkeeping-reconciliation work, plus import validation and regression testing in independent projects."
-    }
-  ]
+    "summary": [
+      "I'm an analytical and product professional with graduate training in <strong>statistics</strong> (M.A., GPA 3.93) and <strong>finance</strong> (MBA, Finance GPA 4.00), three passed actuarial exams, and more than a decade of teaching, grading and assessment work in mathematics and statistics.",
+      "I'm also the founder and product owner of <strong>Daniel AI Suite</strong>, a portfolio of AI-assisted software products in sports analytics, music education, data quality, investment analysis and robotics. I define what each product must do, set priorities and acceptance criteria, direct AI development agents, and verify the results. Much of that work is evaluating AI-generated output, finding defects, and documenting what is and isn't correct.",
+      "I'm looking for flexible, remote, part-time work in <strong>AI quality evaluation, data quality assurance, spreadsheet QA, data analysis</strong> and related analytical services."
+    ],
+    "credentials": [
+      {
+        "label": "M.A.",
+        "detail": "Statistics & Applied Mathematics · Hunter College · GPA 3.93"
+      },
+      {
+        "label": "MBA",
+        "detail": "Finance & Investments · Baruch College (Zicklin) · Finance GPA 4.00"
+      },
+      {
+        "label": "B.A.",
+        "detail": "Mathematics & Economics · Queens College · Magna Cum Laude"
+      },
+      {
+        "label": "SOA",
+        "detail": "Exams P, FM, MFE"
+      },
+      {
+        "label": "10+ yrs",
+        "detail": "college & K–12 math and statistics teaching"
+      }
+    ],
+    "teachingLine": "More than a decade of college and K–12 mathematics and statistics teaching: grading against answer keys, partial-credit decisions, written feedback and electronic records.",
+    "rolesIntro": "Remote and part-time, about 15–20 hours a week. Listed in order of priority, each with the evidence behind it.",
+    "roleClusters": [
+      {
+        "eyebrow": "Primary focus",
+        "title": "AI Evaluation & AI Quality Assurance",
+        "roles": [
+          "AI Quality Evaluator",
+          "AI Response Evaluator",
+          "AI Model Evaluator",
+          "AI Training & Data Quality Specialist",
+          "AI Quality Assurance Analyst"
+        ],
+        "fit": "Judging AI-generated responses for accuracy, completeness, relevance and instruction adherence; applying rubrics consistently; identifying factual and analytical errors; handling ambiguous cases with written reasoning.",
+        "evidence": "<a href=\"evaluation.html#case-b\">Case Study B</a> (rubric-based response evaluation with documented decisions), and day-to-day review of AI-generated code, recommendations and music exercises across Daniel AI Suite (<a href=\"qa.html\">QA examples</a>)."
+      },
+      {
+        "eyebrow": "Data quality",
+        "title": "Data Quality & Validation",
+        "roles": [
+          "Data Quality Analyst",
+          "Data Quality Assurance Specialist",
+          "Data Validation & Verification Specialist"
+        ],
+        "fit": "Finding missing, duplicate, invalid and inconsistent records; verifying accuracy against sources and business rules; ranking findings by severity and documenting them clearly.",
+        "evidence": "<a href=\"evaluation.html#case-a\">Case Study A</a>, the <a href=\"project.html?id=daniel-ai-data-quality-checker\">AI Data Quality Checker</a>, player-identity and roster-consistency fixes in Baseball Explorer, and earlier bank-reconciliation work."
+      },
+      {
+        "eyebrow": "Spreadsheets",
+        "title": "Excel & Spreadsheet QA",
+        "roles": [
+          "Excel & Spreadsheet QA Analyst",
+          "Spreadsheet Data Reviewer"
+        ],
+        "fit": "Checking spreadsheet values, formats, error codes and calculations; cross-checking records against source documents; PivotTables and structured reporting.",
+        "evidence": "Spreadsheet scanning for <code>#N/A</code> codes, impossible dates and mixed formats (Case Study A), the <a href=\"sql-excel.html\">SQL &amp; Excel workbooks</a>, Excel-based Business Statistics lab teaching, and bookkeeping reconciliation."
+      },
+      {
+        "eyebrow": "Analysis",
+        "title": "Data, Statistical & Research Analysis",
+        "roles": [
+          "Data Analyst",
+          "Statistical Analyst",
+          "Research Analyst",
+          "AI-Assisted Analytical Services"
+        ],
+        "fit": "Hypothesis testing, regression, simulation and forecasting; turning a question into a defensible, explained answer.",
+        "evidence": "Monte Carlo and efficient-frontier analysis (<a href=\"project.html?id=investment-portfolio-analyzer\">Investment Explorer</a>), Random Forest projections with holdout error and significance-tested player comparisons (<a href=\"project.html?id=baseball-stat-app\">Baseball Explorer</a>), and a sign test in Case Study B."
+      }
+    ]
+  },
+  "qa": {
+    "intro": "I run every Daniel AI Suite product through the same loop: state what correct behaviour is, test the implementation against it, document what fails, direct the fix, then re-verify that the fix works and nothing else broke. Much of the code under test is AI-generated, so this is AI-output evaluation applied to software.",
+    "process": [
+      {
+        "title": "Requirements",
+        "text": "Define the problem and what the feature must do."
+      },
+      {
+        "title": "Acceptance criteria",
+        "text": "Write the checks that decide \"done\" before work starts."
+      },
+      {
+        "title": "Test",
+        "text": "Compare actual against expected behaviour, including edge cases."
+      },
+      {
+        "title": "Document",
+        "text": "Record the defect, the evidence and the likely cause."
+      },
+      {
+        "title": "Coordinate the fix",
+        "text": "Brief the AI development agent, scoped to one branch."
+      },
+      {
+        "title": "Re-verify",
+        "text": "Confirm the fix, then regression-test what surrounds it."
+      },
+      {
+        "title": "Release decision",
+        "text": "Merge, hold or roll back based on the evidence."
+      }
+    ],
+    "capabilities": [
+      "Establishing feature requirements and acceptance criteria",
+      "Testing AI-generated functionality against expected results",
+      "Verifying statistical calculations and recommendation logic",
+      "Checking data accuracy, identity matching and consistency",
+      "Identifying edge cases and ambiguous behaviour",
+      "Regression testing with baseline-vs-candidate comparisons",
+      "Desktop and mobile browser verification",
+      "Testing persistence, saved data and restore behaviour",
+      "Reviewing security and account isolation",
+      "Documenting defects and coordinating corrective development",
+      "Verifying fixes and preserving existing functionality",
+      "Release-readiness evaluation and staged rollouts"
+    ],
+    "projects": [
+      {
+        "project": "Baseball Explorer",
+        "anchor": "baseball",
+        "focus": "Statistical, draft and multiplayer correctness",
+        "examples": [
+          {
+            "title": "Player-identity mismatch",
+            "text": "\"Bobby Witt\" vs \"Bobby Witt Jr.\" made already-drafted players draftable again, and a second Max Muncy was hidden. Fixed with consistent name normalisation.",
+            "ref": "9bb53a8 · Nov 29, 2026"
+          },
+          {
+            "title": "Rate statistics averaged incorrectly",
+            "text": "Category needs treated AVG/OBP and ERA as plain averages. They are now weighted by plate appearances, at-bats and innings pitched.",
+            "ref": "04025d7 · on a branch, awaiting merge"
+          },
+          {
+            "title": "Accented names broke trades",
+            "text": "Trades between \"Jose Ramirez\" and \"José Ramírez\" executed in the app while the server kept the old rosters. Server-side matching fixed.",
+            "ref": "Shared-league security fixes · Nov 6, 2026"
+          },
+          {
+            "title": "Older saves overwrote newer drafts",
+            "text": "A stale read wrote a 15-pick snapshot over a 16-pick one. Older snapshots can no longer overwrite newer progress.",
+            "ref": "8e68edb · Nov 29, 2026"
+          },
+          {
+            "title": "Oversized saves silently failed",
+            "text": "The player pool was saved three times (about 10.6 MB per save), and 0 of 9 cloud saves succeeded. The payload is now about 0.8 MB.",
+            "ref": "815ef0a · Nov 29, 2026"
+          },
+          {
+            "title": "Multiplayer timer froze",
+            "text": "Shared picks froze at 0:00 when an auto-pick was interrupted. After the fix, a host and guest stayed in sync across a 28-pick verification draft on desktop and phone.",
+            "ref": "472d56c · Oct 14; verified Nov 29, 2026"
+          },
+          {
+            "title": "AI assistant ignored the live draft",
+            "text": "Baseball AMI answered \"no draft\" during every live draft (an unhandled empty value) and suggested players who were already drafted.",
+            "ref": "7d00293 · Dec 1, 2026"
+          }
+        ]
+      },
+      {
+        "project": "Music Practice Coach",
+        "anchor": "music",
+        "focus": "Musical accuracy, transposition and timing",
+        "examples": [
+          {
+            "title": "Wrong chord quality",
+            "text": "The built-in Ebmaj7 guitar shape sounded a plain triad. It now includes its major seventh, and every built-in seventh-chord shape is checked automatically.",
+            "ref": "3dad061d · Oct 25, 2026"
+          },
+          {
+            "title": "Extended chords lost their colour",
+            "text": "m13 and maj13 dropped their defining intervals (Gm13 in \"Blue in Green\" sounded as Gm), and Cmadd11 came out major.",
+            "ref": "3a49d4d3, 1da9e9f4 · Nov 10–11, 2026"
+          },
+          {
+            "title": "Song stored in the wrong key",
+            "text": "\"Kiss Me\" was stored in its capo-1 D shapes instead of the recording's E♭ major.",
+            "ref": "95d594b7 · Nov 10, 2026"
+          },
+          {
+            "title": "Key Cycling showed concert chords to a transposing player",
+            "text": "After a switch to guitar Shape Mode or a written key, the lead sheet kept concert-pitch chords. It now follows the reading mode.",
+            "ref": "c65d0090 · Nov 25, 2026"
+          },
+          {
+            "title": "Notation in the wrong octave",
+            "text": "Wind and bass staves were drawn an octave away from the register the audio engine plays, and Practice Melody was drawn an octave high.",
+            "ref": "3409733e, 3fe4a60c · Nov 10 & 30, 2026"
+          },
+          {
+            "title": "Tempo didn't hold",
+            "text": "A tempo chosen for the active song now holds for the whole session instead of resetting.",
+            "ref": "105bd73f · Nov 30, 2026"
+          },
+          {
+            "title": "AMI exercise in the wrong key",
+            "text": "An \"interval exercise in the song's key\" came out in C instead of the Practice Key, and modes came back as C major.",
+            "ref": "6e3e655b · on a branch, awaiting merge"
+          }
+        ]
+      },
+      {
+        "project": "AI Data Quality Checker",
+        "anchor": "dqc",
+        "focus": "Spreadsheet validation and rubric adherence",
+        "examples": [
+          {
+            "title": "Benchmark against an answer key",
+            "text": "On a 100-record fictional order file with an answer key of 26 planted problems, the automatic scan detected all 26 (31 findings on 26 records).",
+            "ref": "benchmark/REPORT.md · Nov 2026"
+          },
+          {
+            "title": "Rubric false failures caught",
+            "text": "Default exact-match scoring failed correct answers (\"B) Mars\" against the key \"B\"). The rubric was corrected per question type before results were accepted.",
+            "ref": "Case Study B"
+          },
+          {
+            "title": "Coverage gaps documented",
+            "text": "A currency column profiled as text skipped numeric checks entirely. Each gap is listed and verified against the engine output.",
+            "ref": "Case Study A"
+          },
+          {
+            "title": "Safe exports",
+            "text": "Findings exports neutralise spreadsheet formula injection, and cleaning never guesses a replacement email or date.",
+            "ref": "src/checker.py, src/cleaning.py"
+          }
+        ]
+      },
+      {
+        "project": "Robotics Lab",
+        "anchor": "robotics",
+        "focus": "Simulation behaviour and safety boundaries",
+        "examples": [
+          {
+            "title": "Measurable mission criteria",
+            "text": "A mission passes only when the measured joint angle is within 0.08 rad of its target. It is never judged by eye.",
+            "ref": "robotics_lab/missions.py"
+          },
+          {
+            "title": "Hardware output locked off",
+            "text": "A hardware gate rejects every physical-output request. Documented prerequisites (validated limits, supervision, a tested physical E-stop) must be met before any hardware work.",
+            "ref": "interfaces.py · README"
+          },
+          {
+            "title": "Checkpointed verification",
+            "text": "Each development phase was checkpointed with its test results: 16 tests at Phase 1A, 133 passing at the current pause. Browser visual QA is recorded as still to do.",
+            "ref": "VALIDATION.md · SESSION_HANDOFF.md"
+          }
+        ]
+      },
+      {
+        "project": "Suite security & accounts",
+        "anchor": "security",
+        "focus": "Account isolation and data protection",
+        "examples": [
+          {
+            "title": "Cross-account data mixing",
+            "text": "Every signed-in account was being clamped onto the owner's workspace in Investment Explorer. A type check rejected Streamlit's session object, and a cache returned one user's ID to everyone. The unit tests had missed it because they used plain dictionaries.",
+            "ref": "0aada56 · Nov 19, 2026"
+          },
+          {
+            "title": "Silent save failure",
+            "text": "Saves outside the owner workspace were skipped while still reporting success.",
+            "ref": "0aada56 · Nov 19, 2026"
+          },
+          {
+            "title": "Identity by email substring",
+            "text": "Any email containing a particular name mapped to the owner profile, and admin rights followed from the email alone. Both now require a bound, verified profile.",
+            "ref": "28e727f, c364955 · Nov 2026"
+          },
+          {
+            "title": "Sign-in restorable from a copied URL",
+            "text": "A copied link could restore a sign-in. URL-based restore was disabled across the suite.",
+            "ref": "Nov 23, 2026 · all apps"
+          }
+        ]
+      }
+    ],
+    "testing": [
+      "Music Practice Coach: a matched baseline-vs-candidate regression comparison of 11,122 passing tests with 0 new failures (Nov 15, 2026). The suite also has known pre-existing failures, so \"no regressions\" is measured against the baseline, not as an all-green run.",
+      "Baseball Explorer: Live Draft fix candidate 2,155 passed / 109 failed vs. dev 2,097 / 112, so no new failures (Nov 29, 2026). Signed-in desktop and phone browser walkthroughs for Solo and Shared drafts.",
+      "AI Data Quality Checker: 79 tests passed in the last full run (Nov 22, 2026). Later tools have targeted tests only.",
+      "Robotics Lab: 133 tests passing at the current development pause (Nov 29, 2026)."
+    ],
+    "transferable": [
+      {
+        "skill": "AI output evaluation",
+        "text": "Most code, recommendations and exercises under test are AI-generated. Judging them against requirements is the core of the work."
+      },
+      {
+        "skill": "Rubric adherence",
+        "text": "Acceptance criteria are written first and applied consistently, even when a result looks plausible."
+      },
+      {
+        "skill": "Error detection",
+        "text": "Identity mismatches, wrong chord qualities, mis-weighted statistics, silent save failures."
+      },
+      {
+        "skill": "Structured documentation",
+        "text": "Each defect records evidence, cause, fix and the re-verification that closed it."
+      },
+      {
+        "skill": "Ambiguity handling",
+        "text": "Unverified behaviour is labelled as unverified rather than assumed. This portfolio uses the same rule."
+      },
+      {
+        "skill": "Independent judgment",
+        "text": "Decides what ships, what waits, and what gets rolled back."
+      }
+    ]
+  },
+  "founder": {
+    "intro": "Daniel AI Suite is my independent venture, from 2024 to the present. I'm its founder, product owner and lead reviewer. The software is built with AI assistance: I direct AI coding agents such as Claude Code and Codex, and I evaluate what they produce. I don't claim to have hand-written every line, and the work is far more than using AI tools: the problems, requirements, domain logic, priorities, quality bar and final decisions are mine.",
+    "areas": [
+      {
+        "title": "Product ownership & strategy",
+        "items": [
+          "Identify the problem worth solving and who it's for",
+          "Write requirements and acceptance criteria",
+          "Prioritise features and sequence releases. For example, the League Discussion Room stays off the live app until multiplayer verification passes.",
+          "Decide what counts as done, and what waits"
+        ]
+      },
+      {
+        "title": "Design, architecture & domain logic",
+        "items": [
+          "Workflow and UX design, desktop and mobile",
+          "System design: shared suite sign-in, a central Command Center, cross-app Continue links",
+          "Statistical and domain models: draft scoring, transposition rules, the Key Cycling practice method",
+          "Brand system across eight products"
+        ]
+      },
+      {
+        "title": "Directing AI-assisted development",
+        "items": [
+          "Detailed implementation briefs for AI development agents",
+          "Several agents working in parallel on isolated branches and worktrees",
+          "Shared-machine rules: browser-test locks and memory thresholds",
+          "Review of diffs, tests and browser evidence before anything merges"
+        ]
+      },
+      {
+        "title": "Quality, release & business",
+        "items": [
+          "Verification plans, regression comparisons, release candidates",
+          "Owner-approved merges and hosted checks",
+          "Subscription and entitlement architecture, rehearsed in staging and Stripe sandbox only",
+          "Product positioning and marketing copy"
+        ]
+      }
+    ],
+    "note": "<strong>Business status, stated plainly:</strong> no paid subscriptions are live, and I don't claim revenue, customers or adoption. Billing has been built and rehearsed only in staging and sandbox environments. Daniel AI Suite is listed on my résumé as independent project work, separate from my employment history."
+  },
+  "suiteOrder": {
+    "primary": [
+      "daniel-ai-data-quality-checker",
+      "baseball-stat-app",
+      "ai-music-practice-coach",
+      "daniel-ai-robotics",
+      "investment-portfolio-analyzer",
+      "daniel-ai-command-center"
+    ],
+    "supporting": [
+      "applied-mathematical-intelligence",
+      "nba-playoff-companion-ai",
+      "future-lens-ai-transition-simulator"
+    ]
+  }
 }

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quality Assurance &amp; Verification — Daniel Cohen</title>
+  <meta name="description" content="How Daniel Cohen verifies AI-assisted software across Daniel AI Suite: requirements, acceptance criteria, defect documentation, regression testing and release decisions, with real examples.">
+  <link rel="canonical" href="https://coakley11.github.io/master-portfolio-hub/qa.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Quality Assurance & Verification — Daniel Cohen">
+  <meta property="og:description" content="Real defects found and verified across five products: statistical, musical, data and security correctness.">
+  <meta property="og:image" content="https://coakley11.github.io/master-portfolio-hub/assets/social-card.png">
+  <meta name="theme-color" content="#0f1419">
+  <link rel="icon" href="assets/brand/suite-mark.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/refresh.css">
+</head>
+<body data-page="qa">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo logo-mark"><span>Daniel Cohen<small>Founder · Daniel AI Suite</small></span></a>
+      <nav><ul class="nav-links"></ul></nav>
+    </div>
+  </header>
+
+  <main id="main">
+  <section class="hero hero--compact">
+    <div class="container">
+      <a href="index.html#qa" class="back-link">← Home</a>
+      <h1>Quality Assurance &amp; Verification</h1>
+      <p class="tagline" id="qa-intro"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">The loop I run on every product</h2>
+      <ol class="process" id="qa-process"></ol>
+      <div class="grid-2">
+        <div class="card">
+          <h3>What this involves</h3>
+          <ul id="qa-capabilities"></ul>
+        </div>
+        <div class="card">
+          <h3>Documented test results</h3>
+          <ul id="qa-testing"></ul>
+          <p style="margin-top:0.6rem;font-size:0.85rem;">Counts are quoted with their date and context. None of these suites is claimed to be all-green, and comparisons are against a baseline.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <h2 class="section-title">Real examples, by product</h2>
+      <p class="section-desc">Defects identified and corrected during the verification passes I direct. Each one references the commit or document that records it, and none of them is invented or approximate.</p>
+      <div id="qa-projects" style="display:grid;gap:1.25rem;"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">How this transfers to evaluation and QA roles</h2>
+      <ul class="transfer-list" id="qa-transfer"></ul>
+      <div class="showcase-actions" style="margin-top:1.5rem;">
+        <a href="evaluation.html" class="btn btn-primary btn-sm">AI Evaluation &amp; Data Quality case studies</a>
+        <a href="contact.html" class="btn btn-ghost btn-sm">Contact</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>Daniel Cohen · AI Quality Evaluation · Data Analytics · Founder of Daniel AI Suite</p></div>
+  </footer>
+
+  <script src="js/site-nav.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    (async function () {
+      const esc = window.Portfolio.esc;
+      const data = await fetch('data/projects.json').then(r => r.json());
+      const qa = data.qa;
+      document.getElementById('qa-intro').textContent = qa.intro;
+      document.getElementById('qa-process').innerHTML = qa.process.map(s => `<li><b>${esc(s.title)}</b>${esc(s.text)}</li>`).join('');
+      document.getElementById('qa-capabilities').innerHTML = qa.capabilities.map(c => `<li>${esc(c)}</li>`).join('');
+      document.getElementById('qa-testing').innerHTML = qa.testing.map(t => `<li>${esc(t)}</li>`).join('');
+      document.getElementById('qa-projects').innerHTML = qa.projects.map(p => `
+        <article class="card" id="${esc(p.anchor)}">
+          <span class="eyebrow">${esc(p.project)}</span>
+          <h3>${esc(p.focus)}</h3>
+          <div class="grid-2" style="margin-top:0.6rem;">
+            ${p.examples.map(e => `<div class="qa-example"><b>${esc(e.title)}</b><span>${esc(e.text)}</span><br><span class="ref">${esc(e.ref)}</span></div>`).join('')}
+          </div>
+        </article>`).join('');
+      document.getElementById('qa-transfer').innerHTML = qa.transferable.map(t => `<li><b>${esc(t.skill)}</b>${esc(t.text)}</li>`).join('');
+      if (location.hash) { const el = document.querySelector(location.hash); if (el) el.scrollIntoView(); }
+    })();
+  </script>
+</body>
+</html>
