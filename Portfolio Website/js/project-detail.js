@@ -140,6 +140,10 @@ async function init() {
       return;
     }
     renderProject(project);
+    if (location.hash) {
+      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) target.scrollIntoView();
+    }
   } catch (err) {
     console.error(err);
     root.innerHTML = '<p>Failed to load project data.</p>';

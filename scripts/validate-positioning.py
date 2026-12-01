@@ -34,6 +34,9 @@ BANNED = [
     r"salary (expectation|requirement|range)|(expected|desired) salary",
     r"AI Evaluation & Response Review", r"years? as an AI evaluator", r"hand-?coded (every|all)",
     r"1,242 tests", r"151 automated test modules", r"circle of fifths option",
+    # Benchmark excluded until provenance is confirmed; never imply 100% detection
+    r"26\s*/\s*26", r"26 of 26", r"100\s?% (detection|accuracy|recall)", r"detects (all|every) (data[- ]quality )?(error|problem|issue)",
+    r"about 80 curated", r"7 of 7 records",
 ]
 SCAN = ["index.html", "evaluation.html", "qa.html", "project.html", "resume.html", "career-profile.html",
         "executive-summary.html", "contact.html", "data/projects.json", "data/case-studies.json",

@@ -351,7 +351,7 @@
       "items": [
         "Baseball Explorer: \"Bobby Witt\" vs \"Bobby Witt Jr.\" made already-drafted players draftable again, and a second Max Muncy was hidden. Fixed with consistent name normalisation.",
         "Music Practice Coach: The built-in Ebmaj7 guitar shape sounded a plain triad. It now includes its major seventh, and every built-in seventh-chord shape is checked automatically.",
-        "AI Data Quality Checker: On a 100-record fictional order file with an answer key of 26 planted problems, the automatic scan detected all 26 (31 findings on 26 records).",
+        "AI Data Quality Checker: Testing the checker the way a reviewer would turned up ten gaps, for example currency columns that skip numeric checks, and a spelling rule that suggests changing \"inactive\" to \"Active\". Each has a reproducible example, a severity and acceptance criteria.",
         "Robotics Lab: A mission passes only when the measured joint angle is within 0.08 rad of its target. It is never judged by eye.",
         "Suite security & accounts: Every signed-in account was being clamped onto the owner's workspace in Investment Explorer. A type check rejected Streamlit's session object, and a cache returned one user's ID to everyone. The unit tests had missed it because they used plain dictionaries."
       ]
@@ -626,8 +626,8 @@
             "label": "evaluation check types"
           },
           {
-            "value": "26/26",
-            "label": "planted errors found in a 100-record benchmark"
+            "value": "10",
+            "label": "limitations documented with acceptance criteria"
           }
         ],
         "table": {
@@ -760,6 +760,7 @@
         "doesNot": [
           "Use an AI model to judge responses: the AI-assist interface is disabled",
           "Score subjective rubric dimensions (helpfulness or tone scales) automatically: those go to a person",
+          "Claim general real-world accuracy: fixture results show behaviour on those files only, and ten known gaps are tracked",
           "Provide severity or error-category fields for evaluation results: those are recorded in reviewer notes",
           "Persist review decisions between sessions; workflows are session-based",
           "Run as a public hosted service yet"
@@ -767,16 +768,37 @@
       },
       "detailSections": [
         {
+          "title": "How it's built",
+          "body": "Each engine (scan, business rules, cleaning, reconciliation, analysis, modeling and AI evaluation) is a plain Python module paired with its own Streamlit page. The logic can therefore be tested and run without the interface, and the case studies on this site call the engines directly. Scoring is deterministic, so results are reproducible. Exports neutralise spreadsheet formula injection, structured responses are validated against JSON Schema, file size and memory are guarded, and Local-Only Processing Mode is the default. Sign-in uses the shared Daniel AI Suite account system, and a private hosted deployment is prepared but not launched."
+        },
+        {
+          "id": "backlog",
+          "title": "Improvement backlog: limitations I found and documented",
+          "body": "Preparing the case studies meant testing the checker as a reviewer would, and that turned up ten gaps. Each is tracked with expected and actual behaviour, a reproducible example, a severity rating and testable acceptance criteria. None has been fixed yet: the portfolio refresh deliberately left the application untouched.",
+          "items": [
+            "<strong>High</strong>: default exact-match scoring fails correct answers (\"B) Mars\" against the key \"B\"). Proposed: infer the answer-key check per question type, or route the item to review",
+            "<strong>High</strong>: currency-formatted columns ($1,234.50, (45.00)) are profiled as text, so no numeric checks run on them. Proposed: a currency profile reusing the cleaning parser",
+            "<strong>High</strong>: the spelling rule suggests an antonym (correctly spelled \"inactive\" → \"Active\"). Proposed: exclude negating-prefix pairs",
+            "<strong>Medium</strong>: likely email-domain typos (gmial.com) and copied \"mailto:\" prefixes pass the scan; 9-digit phone numbers pass a generic 7–15-digit rule; \"N/A\" counts as present in the scan but as missing in cleaning",
+            "<strong>Low</strong>: case-only label variants and a rare misspelling go unflagged in small files; a score exactly on the review-band edge is classified by floating-point rounding"
+          ]
+        },
+        {
           "title": "Worked case studies",
           "body": "Two step-by-step case studies with the engine's real output on synthetic data are on the <a href=\"evaluation.html\">AI Evaluation &amp; Data Quality</a> page: (A) a messy customer spreadsheet, from findings to cleaning proposals to a reviewer's follow-up, and (B) eight prompts answered by two models, evaluated with a rubric, corrected for false failures, reviewed by hand and exported."
         }
       ],
-      "qaSummary": "The checker is itself tested against files with known answers: a 100-record benchmark with 26 planted conditions, and regression fixtures with reviewed expected counts.",
+      "qaSummary": "The checker is tested against fixtures with reviewed expected results, and its limitations are tracked like any other defect. A fixture result shows the tool behaving as specified on that file; it is not a measure of real-world accuracy.",
       "qaExamples": [
         {
-          "title": "Benchmark",
-          "text": "All 26 planted conditions in a 100-record fictional order file were detected (31 findings on 26 records).",
-          "ref": "benchmark/REPORT.md"
+          "title": "Regression fixture",
+          "text": "The rule engine reproduces its reviewed expected output exactly: 18 findings on 5 of 7 fictional records, and 0 findings on a clean companion file. Re-verified Dec 1, 2026.",
+          "ref": "samples/expected_results.json"
+        },
+        {
+          "title": "Limitations found and tracked",
+          "text": "Ten gaps found while preparing the case studies, including currency columns that skip numeric checks and an antonym spelling suggestion. Each has a reproducible example, a severity rating and acceptance criteria.",
+          "ref": "dqc-defect-tracker.md"
         },
         {
           "title": "Regression fixture",
@@ -814,7 +836,8 @@
       ],
       "evidence": [
         "Engine output reproduced for the case studies from the dev branch (commit 7bcc444, Nov 29, 2026)",
-        "Benchmark: 26/26 planted conditions detected",
+        "Regression fixture reproduces its reviewed expected output (18 findings; 0 on the clean file), re-verified Dec 1, 2026",
+        "10 limitations documented with reproducible examples and acceptance criteria",
         "79 tests passed (Nov 22, 2026)"
       ],
       "screenshotNote": "The app requires an account sign-in, and interface screenshots haven't been captured yet. The images here are rendered from the checker's real engine output on bundled synthetic files. Full tables are on the <a href=\"evaluation.html\">case-study page</a>.",
@@ -866,6 +889,10 @@
       "liveUrl": "https://baseball-stat-app-d4jlymjc4iptaadc3kquwx.streamlit.app",
       "featured": true,
       "detailSections": [
+        {
+          "title": "How it's built",
+          "body": "A Python and Streamlit application of about sixteen pages. The data layer combines the Lahman historical database (1871–2025) with 2026 market rankings (ADP), scikit-learn Random Forest projections and SciPy significance tests. Accounts and per-user cloud saves run on Supabase, with row-level-security containment; with no cloud configured the app runs as a single local user, which is how the screenshots here were captured. Live drafts share room state with snapshot ordering, so an older write can never overwrite newer picks, and auto-pick uses the same scoring path as the recommendations it explains. The AMI coach is a deterministic module that reads the open draft without changing it. Billing is a separate service (test mode), and a Next.js/TypeScript front end over a Python API is being prototyped. The app deploys from its dev branch to Streamlit Community Cloud and is backed by roughly 6,900 test functions (static count) plus signed-in browser walkthroughs."
+        },
         {
           "title": "How the draft recommendations work",
           "body": "First, filter: take undrafted players and, while starter slots are open, keep only those who can legally fill an open position. Next, score: the <strong>Decision Score</strong> is a weighted blend of projected value (Player Grade and Expected Fantasy Value), Roster Fit, positional scarcity (the drop-off to replacement level) and category need, minus risk. Projections blend stabilised three-, four- and five-year statistics with market rankings, plus an optional machine-learning component. Market Rank (ADP) is compared against Model Rank, and the difference is shown as <em>Fantasy Edge</em>. A survival estimate says whether a player is likely to last until your next pick. Auto-pick uses the same scoring path, so the computer drafts by the same rules it explains to you."
@@ -1163,6 +1190,10 @@
       "liveUrl": "https://ai-music-practice-coach-6szqxqxqrqxdmryyewk8sq.streamlit.app",
       "featured": true,
       "detailSections": [
+        {
+          "title": "How it's built",
+          "body": "One owner holds the active song, key and tempo. Every page, the lead sheet, and the concert, written and guitar-shape views are derived from it rather than stored separately, which is what keeps Key Cycling consistent across audio, notation and server state. Backing tracks are rendered bar by bar in NumPy following each chart's harmonic rhythm; optional recorded-sample layers sit behind feature flags. Notation is drawn as ABC staff notation plus guitar and bass TAB. AMI is a deterministic intent router with specialised solvers (warmups, licks, guide tones, scales, technique) that reads the app's context without changing it; optional language-model enrichment is developer-only and off. Practice data is saved as local JSON with optional Supabase cross-device restore. Verification relies on about 16,500 test functions (static count), hundreds of Playwright walkthrough and acceptance scripts, and matched baseline-vs-candidate regression runs."
+        },
         {
           "title": "Key Cycling: the practice method",
           "body": "Jazz and classical teachers have long told students to practise everything in all twelve keys. Key Cycling builds that into the app: you choose a step (semitone, whole tone or the circle of fourths) and a direction, and the band, the lead sheet and your instrument's notation move to the next key together. A tenor saxophonist sees written chords a whole step up while the band plays concert pitch. A guitarist can keep one chord shape and let the capo move. Getting this right takes musical knowledge (which spelling each key uses and how each instrument transposes), educational design (when to change key, and what to show), and careful state handling, so that the audio, the page and the server never disagree about the current key."
@@ -1507,6 +1538,10 @@
         }
       ],
       "detailSections": [
+        {
+          "title": "How it's built",
+          "body": "The humanoid is defined as an MJCF model in MuJoCo 3. A single-owner simulation class limits how fast joint setpoints can change and resets itself if the physics ever produces non-finite values. All OpenGL rendering is serialised on one thread, which fixed corrupted frames on Windows. Missions measure joint angles after real physics steps, and a hardware-gate interface rejects every physical command. The engineering interface is built in Streamlit. The Virtual Human Lab uses Three.js and three-vrm, with a deny-by-default permission broker and a provider-neutral model pipeline that so far has only been tested with a mock. The budget is $0, with local models first."
+        },
         {
           "title": "Simulation-first strategy",
           "body": "Real hardware is expensive, and mistakes with it can be dangerous. The lab therefore validates behaviour in simulation first, against numeric criteria, before anything is built. The roadmap runs in eight stages: joint control (verified in simulation), balance, walking, manipulation, perception, intelligence, physical construction, and basketball. The safety prerequisites for any hardware work are written down now: operator authorisation, validated limits, supervision, collision detection and a tested physical emergency stop."
@@ -2527,7 +2562,7 @@
       }
     ],
     "teachingLine": "More than a decade of college and K–12 mathematics and statistics teaching: grading against answer keys, partial-credit decisions, written feedback and electronic records.",
-    "rolesIntro": "Remote and part-time, about 15–20 hours a week. Listed in order of priority, each with the evidence behind it.",
+    "rolesIntro": "Remote and part-time, about 15–20 hours a week. Listed in order of priority, each with the evidence behind it: a decade of grading, scoring and records work, and the evaluation and QA work behind my own software products (independent projects, described further down).",
     "roleClusters": [
       {
         "eyebrow": "Primary focus",
@@ -2714,9 +2749,9 @@
         "focus": "Spreadsheet validation and rubric adherence",
         "examples": [
           {
-            "title": "Benchmark against an answer key",
-            "text": "On a 100-record fictional order file with an answer key of 26 planted problems, the automatic scan detected all 26 (31 findings on 26 records).",
-            "ref": "benchmark/REPORT.md · Nov 2026"
+            "title": "Limitations found, reproduced and tracked",
+            "text": "Testing the checker the way a reviewer would turned up ten gaps, for example currency columns that skip numeric checks, and a spelling rule that suggests changing \"inactive\" to \"Active\". Each has a reproducible example, a severity and acceptance criteria.",
+            "ref": "QA tracker DQC-001–010 · Dec 1, 2026"
           },
           {
             "title": "Rubric false failures caught",
@@ -2819,7 +2854,7 @@
     ]
   },
   "founder": {
-    "intro": "Daniel AI Suite is my independent venture, from 2024 to the present. I'm its founder, product owner and lead reviewer. The software is built with AI assistance: I direct AI coding agents such as Claude Code and Codex, and I evaluate what they produce. I don't claim to have hand-written every line, and the work is far more than using AI tools: the problems, requirements, domain logic, priorities, quality bar and final decisions are mine.",
+    "intro": "<strong>How this supports the roles above:</strong> building these products is where I practise evaluation and QA every day, by specifying correct behaviour, judging AI-generated work against it, and documenting what fails. It is independent project work, not employment. Daniel AI Suite is my independent venture, from 2024 to the present. I'm its founder, product owner and lead reviewer. The software is built with AI assistance: I direct AI coding agents such as Claude Code and Codex, and I evaluate what they produce. I don't claim to have hand-written every line, and the work is far more than using AI tools: the problems, requirements, domain logic, priorities, quality bar and final decisions are mine.",
     "areas": [
       {
         "title": "Product ownership & strategy",

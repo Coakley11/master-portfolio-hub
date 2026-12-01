@@ -127,13 +127,20 @@ AMI's guide-tone exercise was checked musically. The B♭ chord's 3rd and 7th ar
 
 1. **Public résumé PDF unchanged, as instructed.** It still says "Open to remote part-time, contract, and project-based analytical work" and uses the October headline. The candidate is at `Resume/candidate/daniel-cohen-resume-candidate.pdf`. After approval, run `python scripts/generate-resume-pdf.py --publish`.
 2. **Command Center "Open app" goes to the May 2026 production build**, labelled as such. Merge CC `dev` → `main` (an application decision) or approve linking its dev deployment.
-3. **Defects found in the apps while preparing this refresh (not fixed; out of scope):**
+3. **Defects found in the apps while preparing this refresh (not fixed; out of scope).** They are now formally tracked in `QA Trackers/dqc-defect-tracker.md`: ten items (DQC-001–010), each with expected and actual behaviour, a reproducible example, root cause, severity, proposed improvement and acceptance criteria. All ten reproduce under `scripts/dqc-defect-repro.py`. The tracker adds DQC-010, an antonym spelling suggestion ("inactive" → "Active"). The site summarises the backlog on the Data Quality Checker page and the evaluation page. Original notes:
    - **Data Quality Checker** `src/evaluation.py` `score_response`: a score exactly at threshold + band (0.85 with threshold 0.80 and band 0.05) goes to review because `0.85 − 0.80` evaluates to `0.04999…` in floating point, although the comparison is a strict `<`.
    - **Data Quality Checker** default settings: when an answer-key column is mapped, the evaluation seed adds a global `exact_match`, which fails correct multiple-choice and free-text answers (this is the subject of Case Study B).
    - **Data Quality Checker** automatic scan misses with defaults: domain typos (`gmial.com`), a `mailto:` prefix, 9-digit phone numbers, misspelled categories, and every numeric check on a currency column that was profiled as text.
    - **Music:** `README` test counts and catalog figures are stale. The research summary's "about 80 songs" was wrong: the catalog has 122 curated songs.
-4. The Data Quality Checker's 100-record benchmark file was "copied from Downloads at the user's request". The site cites only its result (26/26) and doesn't claim authorship of the file; please confirm its origin is fine to mention.
+4. **Benchmark: removed from the site pending confirmation.** The methodology is documented and the result reproduces: 26 of 26 planted conditions detected, 31 findings, 83.9% of findings matching the key. But the provenance and permitted use of the 100-record file can't be verified from the repository. The site now cites the repo-authored regression fixture instead (18 expected findings reproduced; 0 on the clean file). Prepared wording for the benchmark is in `publication-checklist-2026-12.md`.
 5. AMI's real-browser QA round (Dec 1) is on a branch; the Music AMI images come from `dev`.
+
+## 8a. Final review pass (Dec 1, second checkpoint)
+
+- **"How it's built" sections** added for Baseball, Music, Data Quality Checker and Robotics: data layers, state ownership, deterministic AI design, persistence, safety interfaces and verification approach.
+- **Founder-to-roles bridge** added on the homepage. Founder work is presented as the evidence base for the evaluation and QA roles, and is explicitly not employment.
+- **Candidate résumé**: one factual addition (the 10 documented limitations). Re-audited, with no customer, revenue, adoption or employment claims. Public PDF untouched.
+- **New documents:** `QA Trackers/dqc-defect-tracker.md`, `Final Assembly/screenshot-capture-plan-2026-12.md`, `Final Assembly/publication-checklist-2026-12.md`.
 
 ## 9. Reviewing and deploying
 

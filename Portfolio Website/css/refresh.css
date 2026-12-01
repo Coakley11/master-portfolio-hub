@@ -279,3 +279,4 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .suite-card .screenshot-img { object-position: center 30%; }
 .shot-status { left: auto; right: 0.55rem; }
+.detail-block[id], section[id], .card[id] { scroll-margin-top: 96px; }

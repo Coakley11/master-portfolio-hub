@@ -31,6 +31,10 @@ PAGES = {
     "executive-summary.html": ["15–20"], "contact.html": ["Send email", "Roles I'm seeking"], "sql-excel.html": [],
 }
 PAGES.update({f"project.html?id={p}": ["Capabilities by verification status"] for p in PROJECTS})
+for p in PROJECTS[:4]:
+    PAGES[f"project.html?id={p}"].append("How it's built")
+PAGES["project.html?id=daniel-ai-data-quality-checker"].append("Improvement backlog")
+PAGES["evaluation.html"].append("Limitations I found")
 
 
 def check(page, url, needles):

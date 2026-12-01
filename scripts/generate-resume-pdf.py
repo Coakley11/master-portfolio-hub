@@ -91,7 +91,8 @@ PROJECTS = [
     ("AI Data Quality Checker", "Python, pandas, Streamlit",
      "Scans CSV/Excel files across nine categories (duplicates, missing, invalid, inconsistent, cross-column) with "
      "Definite / Likely / Needs-review severity and plain-English explanations; evaluates AI responses with 22 rubric "
-     "check types, a Model A vs B sign test, and a human review queue whose decisions and notes go into the export."),
+     "check types, a Model A vs B sign test, and a human review queue whose decisions and notes go into the export; "
+     "documented 10 of its own limitations with reproducible examples, severity ratings and acceptance criteria."),
     ("Baseball Explorer", "Python, Streamlit, scikit-learn, Supabase",
      "Fantasy baseball decision support: explainable Decision Score draft engine, Random Forest projections with holdout "
      "error, significance-tested comparisons, live multiplayer draft rooms verified on desktop and phone, and a League "
