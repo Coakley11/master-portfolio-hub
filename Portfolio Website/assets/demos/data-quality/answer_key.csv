@@ -1,0 +1,66 @@
+row,order_id,column,group,error,correct_value,planted_value
+24,HL-10023,customer_name,Missing information,Customer name blank,Hollis Ashdown,
+34,HL-10033,email,Incorrect formatting,Email without @,jordan.langford43@example.com,jordan.langford43 at example.com
+36,HL-10035,unit_price,Incorrect formatting,Currency symbol typed into a number,12.50,$12.50
+40,HL-10039,order_total,Potential discrepancies,Total entered 100 times too large,1273.30,127330.00
+41,HL-10040,email,Missing information,Email blank,elliot.osgood43@example.com,
+48,HL-10047,order_date,Invalid values,Impossible calendar date,2026-08-25,2026-09-31
+50,HL-10049,status,Inconsistent information,Misspelled label,Completed,Compleeted
+51,HL-10050,order_total,Potential discrepancies,Total does not equal quantity x unit price,96.81,113.49
+52,HL-10051,quantity,Invalid values,Negative quantity,20,-20
+54,HL-10053,ship_date,Inconsistent information,Shipped before it was ordered,2026-07-15,2026-07-03
+83,HL-10082,region,Incorrect formatting,Extra spaces,West, West 
+84,HL-10083,quantity,Invalid values,Quantity of zero,8,0
+86,HL-10085,region,Incorrect formatting,Extra spaces,West, West 
+105,HL-10104,quantity,Invalid values,Words in a number column,12,twelve
+118,HL-10117,phone,Incorrect formatting,Phone number missing a digit,(503) 555-0183,(503) 555-018
+121,HL-10120,email,Missing information,Email blank,wren.ashdown87@example.com,
+127,HL-10126,email,Incorrect formatting,Email without @,jordan.calloway25@example.com,jordan.calloway25 at example.com
+131,HL-10130,email,Incorrect formatting,"Copied ""mailto:"" prefix",harper.ingleby36@example.com,mailto:harper.ingleby36@example.com
+140,HL-10139,quantity,Invalid values,Negative quantity,38,-38
+149,HL-10148,status,Inconsistent information,Misspelled label,Shipped,Shiped
+152,HL-10151,ship_date,Inconsistent information,Shipped before it was ordered,2026-09-30,2026-09-20
+158,HL-10157,status,Inconsistent information,Different capitalisation of a label,Processing,PROCESSING
+159,HL-10158,email,Missing information,Email blank,elliot.birchall88@example.com,
+169,HL-10168,phone,Incorrect formatting,Phone number missing a digit,(212) 555-0159,(212) 555-015
+178,HL-10177,unit_price,Incorrect formatting,Currency symbol typed into a number,15.52,$15.52
+186,HL-10185,order_date,Invalid values,Impossible calendar date,2026-08-16,2026-09-31
+187,HL-10186,status,Inconsistent information,Different capitalisation of a label,Cancelled,CANCELLED
+196,HL-10195,order_date,Missing information,Order date blank,2026-10-02,
+199,HL-10198,order_total,Potential discrepancies,Total does not equal quantity x unit price,3074.40,3388.84
+200,HL-10199,customer_name,Missing information,Placeholder instead of a value,Dakota Fairbourne,N/A
+204,HL-10203,email,Incorrect formatting,Email without @,emerson.garrick93@example.com,emerson.garrick93 at example.com
+211,HL-10210,quantity,Invalid values,Words in a number column,4,twelve
+231,HL-10230,customer_name,Missing information,Customer name blank,Avery Selwyn,
+238,HL-10237,order_date,Invalid values,Impossible calendar date,2026-10-17,2026-09-31
+250,HL-10249,quantity,Invalid values,Quantity of zero,31,0
+252,HL-10251,order_total,Potential discrepancies,Total does not equal quantity x unit price,1407.35,1555.09
+253,HL-10252,customer_name,Missing information,Placeholder instead of a value,Quinn Eastwick,N/A
+262,HL-10261,status,Inconsistent information,Misspelled label,Processing,Procesing
+280,HL-10279,order_total,Potential discrepancies,Total does not equal quantity x unit price,2407.30,2655.03
+283,HL-10282,region,Incorrect formatting,Extra spaces,Midwest, Midwest 
+313,HL-10312,status,Inconsistent information,Different capitalisation of a label,Completed,COMPLETED
+319,HL-10318,customer_name,Missing information,Placeholder instead of a value,Jordan Hartwell,N/A
+334,HL-10333,status,Inconsistent information,Different capitalisation of a label,Shipped,SHIPPED
+355,HL-10354,unit_price,Incorrect formatting,Currency symbol typed into a number,48.87,$48.87
+357,HL-10356,customer_name,Missing information,Customer name blank,Tatum Quimby,
+367,HL-10366,phone,Incorrect formatting,Phone number missing a digit,(212) 555-0193,(212) 555-019
+378,HL-10377,quantity,Invalid values,Negative quantity,26,-26
+379,HL-10378,ship_date,Inconsistent information,Shipped before it was ordered,2026-07-27,2026-07-11
+380,HL-10379,ship_date,Inconsistent information,Shipped before it was ordered,2026-09-19,2026-09-03
+381,HL-10380,email,Incorrect formatting,"Copied ""mailto:"" prefix",skyler.ashdown20@example.com,mailto:skyler.ashdown20@example.com
+382,HL-10381,phone,Incorrect formatting,Phone number missing a digit,(503) 555-0152,(503) 555-015
+385,HL-10384,order_total,Potential discrepancies,Total entered 100 times too large,1017.24,101724.00
+390,HL-10389,email,Missing information,Email blank,riley.quimby41@example.com,
+402,HL-10401,order_total,Potential discrepancies,Total does not equal quantity x unit price,669.42,743.36
+406,HL-10405,order_date,Missing information,Order date blank,2026-07-12,
+416,HL-10415,customer_name,Missing information,Customer name blank,Hollis Osgood,
+418,HL-10417,email,Incorrect formatting,"Copied ""mailto:"" prefix",marlow.langford60@example.com,mailto:marlow.langford60@example.com
+421,HL-10420,order_total,Potential discrepancies,Total does not equal quantity x unit price,1151.02,1273.12
+422,HL-10032,(whole row),Duplicate records,Exact duplicate row,remove,copy of row 33
+423,HL-10119,(whole row),Duplicate records,Exact duplicate row,remove,copy of row 120
+424,HL-10241,(whole row),Duplicate records,Exact duplicate row,remove,copy of row 242
+425,HL-10306,(whole row),Duplicate records,Exact duplicate row,remove,copy of row 307
+426,HL-10078,order_id,Duplicate records,Order number used twice,investigate,same number as row 79
+427,HL-10164,order_id,Duplicate records,Order number used twice,investigate,same number as row 165
+428,HL-10291,order_id,Duplicate records,Order number used twice,investigate,same number as row 292

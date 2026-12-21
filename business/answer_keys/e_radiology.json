@@ -1,0 +1,526 @@
+{
+ "documents": [
+  {
+   "file": "case_doc_01.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Avery",
+     "patient_middle_name": "",
+     "patient_last_name": "Sampleman",
+     "date_of_birth": "01/01/1950",
+     "patient_id": "DM-60100",
+     "patient_address": "12 Example Street, Sampleton, NY 10010",
+     "exam_date": "11/02/2026",
+     "exam_type": "MRI",
+     "body_part": "Lumbar Spine",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_02.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Rowan",
+     "patient_middle_name": "",
+     "patient_last_name": "Testerly",
+     "date_of_birth": "06/14/1961",
+     "patient_id": "DM-60103",
+     "patient_address": "13 Example Street, Sampleton, NY 10011",
+     "exam_date": "11/03/2026",
+     "exam_type": "MRI",
+     "body_part": "Cervical Spine",
+     "facility": "Harbor Example Radiology",
+     "referring_physician": "Dr. Reuben Sampleton",
+     "referral_source": "Demo Law Group",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_03.pdf",
+   "quality": "tilted scan",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Sage",
+     "patient_middle_name": "",
+     "patient_last_name": "Demoway",
+     "date_of_birth": "11/27/1972",
+     "patient_id": "DM-60106",
+     "patient_address": "14 Example Street, Sampleton, NY 10012",
+     "exam_date": "11/04/2026",
+     "exam_type": "X-ray",
+     "body_part": "Left Knee",
+     "facility": "Midtown Demo Diagnostic",
+     "referring_physician": "Dr. Ingrid Mockley",
+     "referral_source": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_04.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Jordan",
+     "patient_middle_name": "",
+     "patient_last_name": "Fauxberg",
+     "date_of_birth": "04/12/1983",
+     "patient_id": "DM-60109",
+     "patient_address": "15 Example Street, Sampleton, NY 10013",
+     "exam_date": "11/05/2026",
+     "exam_type": "CT",
+     "body_part": "Chest",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_05.pdf",
+   "quality": "clean",
+   "planted": "Date of birth missing",
+   "records": [
+    {
+     "patient_first_name": "Emerson",
+     "patient_middle_name": "",
+     "patient_last_name": "Mockingham",
+     "date_of_birth": "",
+     "patient_id": "DM-60112",
+     "patient_address": "16 Example Street, Sampleton, NY 10014",
+     "exam_date": "11/06/2026",
+     "exam_type": "MRI",
+     "body_part": "Right Shoulder",
+     "facility": "Harbor Example Radiology",
+     "referring_physician": "Dr. Reuben Sampleton",
+     "referral_source": "Demo Law Group",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_06.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Elliot",
+     "patient_middle_name": "",
+     "patient_last_name": "Pretendson",
+     "date_of_birth": "02/10/1955",
+     "patient_id": "DM-60115",
+     "patient_address": "17 Example Street, Sampleton, NY 10015",
+     "exam_date": "11/07/2026",
+     "exam_type": "Ultrasound",
+     "body_part": "Abdomen",
+     "facility": "Midtown Demo Diagnostic",
+     "referring_physician": "Dr. Ingrid Mockley",
+     "referral_source": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_07.pdf",
+   "quality": "clean",
+   "planted": "Two examinations on one form",
+   "records": [
+    {
+     "patient_first_name": "Morgan",
+     "patient_middle_name": "",
+     "patient_last_name": "Placeholt",
+     "date_of_birth": "07/23/1966",
+     "patient_id": "DM-60118",
+     "patient_address": "18 Example Street, Sampleton, NY 10016",
+     "exam_date": "11/08/2026",
+     "exam_type": "X-ray",
+     "body_part": "Right Wrist",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    },
+    {
+     "patient_first_name": "Morgan",
+     "patient_middle_name": "",
+     "patient_last_name": "Placeholt",
+     "date_of_birth": "07/23/1966",
+     "patient_id": "DM-60118",
+     "patient_address": "18 Example Street, Sampleton, NY 10016",
+     "exam_date": "11/08/2026",
+     "exam_type": "MRI",
+     "body_part": "Right Wrist",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_08.pdf",
+   "quality": "tilted scan",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Finley",
+     "patient_middle_name": "",
+     "patient_last_name": "Exampler",
+     "date_of_birth": "12/08/1977",
+     "patient_id": "DM-60121",
+     "patient_address": "19 Example Street, Sampleton, NY 10017",
+     "exam_date": "11/09/2026",
+     "exam_type": "CT",
+     "body_part": "Brain",
+     "facility": "Harbor Example Radiology",
+     "referring_physician": "Dr. Reuben Sampleton",
+     "referral_source": "Demo Law Group",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_09.pdf",
+   "quality": "clean",
+   "planted": "Referring physician missing",
+   "records": [
+    {
+     "patient_first_name": "Marlow",
+     "patient_middle_name": "",
+     "patient_last_name": "Sampleman",
+     "date_of_birth": "05/21/1988",
+     "patient_id": "DM-60124",
+     "patient_address": "20 Example Street, Sampleton, NY 10018",
+     "exam_date": "11/10/2026",
+     "exam_type": "MRI",
+     "body_part": "Lumbar Spine",
+     "facility": "Midtown Demo Diagnostic",
+     "referring_physician": "",
+     "referral_source": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_10.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Riley",
+     "patient_middle_name": "",
+     "patient_last_name": "Testerly",
+     "date_of_birth": "10/06/1999",
+     "patient_id": "DM-60127",
+     "patient_address": "21 Example Street, Sampleton, NY 10019",
+     "exam_date": "11/11/2026",
+     "exam_type": "MRI",
+     "body_part": "Cervical Spine",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_11.pdf",
+   "quality": "clean",
+   "planted": "Left or right side not stated",
+   "records": [
+    {
+     "patient_first_name": "Skyler",
+     "patient_middle_name": "",
+     "patient_last_name": "Demoway",
+     "date_of_birth": "03/19/1960",
+     "patient_id": "DM-60130",
+     "patient_address": "22 Example Street, Sampleton, NY 10020",
+     "exam_date": "11/12/2026",
+     "exam_type": "X-ray",
+     "body_part": "Knee",
+     "facility": "Harbor Example Radiology",
+     "referring_physician": "Dr. Reuben Sampleton",
+     "referral_source": "Demo Law Group",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_12.pdf",
+   "quality": "tilted scan",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Tatum",
+     "patient_middle_name": "",
+     "patient_last_name": "Fauxberg",
+     "date_of_birth": "08/04/1971",
+     "patient_id": "DM-60133",
+     "patient_address": "23 Example Street, Sampleton, NY 10021",
+     "exam_date": "11/13/2026",
+     "exam_type": "CT",
+     "body_part": "Chest",
+     "facility": "Midtown Demo Diagnostic",
+     "referring_physician": "Dr. Ingrid Mockley",
+     "referral_source": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_13.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Casey",
+     "patient_middle_name": "",
+     "patient_last_name": "Mockingham",
+     "date_of_birth": "01/17/1982",
+     "patient_id": "DM-60136",
+     "patient_address": "24 Example Street, Sampleton, NY 10022",
+     "exam_date": "11/14/2026",
+     "exam_type": "MRI",
+     "body_part": "Right Shoulder",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_14.pdf",
+   "quality": "clean",
+   "planted": "Date of birth missing",
+   "records": [
+    {
+     "patient_first_name": "Dakota",
+     "patient_middle_name": "",
+     "patient_last_name": "Pretendson",
+     "date_of_birth": "",
+     "patient_id": "DM-60139",
+     "patient_address": "25 Example Street, Sampleton, NY 10023",
+     "exam_date": "11/15/2026",
+     "exam_type": "Ultrasound",
+     "body_part": "Abdomen",
+     "facility": "Harbor Example Radiology",
+     "referring_physician": "Dr. Reuben Sampleton",
+     "referral_source": "Demo Law Group",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_15.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Hollis",
+     "patient_middle_name": "",
+     "patient_last_name": "Placeholt",
+     "date_of_birth": "11/15/1954",
+     "patient_id": "DM-60142",
+     "patient_address": "26 Example Street, Sampleton, NY 10024",
+     "exam_date": "11/16/2026",
+     "exam_type": "X-ray",
+     "body_part": "Right Wrist",
+     "facility": "Midtown Demo Diagnostic",
+     "referring_physician": "Dr. Ingrid Mockley",
+     "referral_source": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_16.pdf",
+   "quality": "clean",
+   "planted": "Examination date missing",
+   "records": [
+    {
+     "patient_first_name": "Quinn",
+     "patient_middle_name": "",
+     "patient_last_name": "Exampler",
+     "date_of_birth": "04/28/1965",
+     "patient_id": "DM-60145",
+     "patient_address": "27 Example Street, Sampleton, NY 10025",
+     "exam_date": "",
+     "exam_type": "CT",
+     "body_part": "Brain",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_17.pdf",
+   "quality": "tilted scan",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Reese",
+     "patient_middle_name": "",
+     "patient_last_name": "Sampleman",
+     "date_of_birth": "09/13/1976",
+     "patient_id": "DM-60148",
+     "patient_address": "28 Example Street, Sampleton, NY 10026",
+     "exam_date": "11/18/2026",
+     "exam_type": "MRI",
+     "body_part": "Lumbar Spine",
+     "facility": "Harbor Example Radiology",
+     "referring_physician": "Dr. Reuben Sampleton",
+     "referral_source": "Demo Law Group",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_18.pdf",
+   "quality": "clean",
+   "planted": "Examination dated before birth",
+   "records": [
+    {
+     "patient_first_name": "Wren",
+     "patient_middle_name": "",
+     "patient_last_name": "Testerly",
+     "date_of_birth": "02/26/1987",
+     "patient_id": "DM-60151",
+     "patient_address": "29 Example Street, Sampleton, NY 10027",
+     "exam_date": "01/22/1986",
+     "exam_type": "MRI",
+     "body_part": "Cervical Spine",
+     "facility": "Midtown Demo Diagnostic",
+     "referring_physician": "Dr. Ingrid Mockley",
+     "referral_source": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_19.pdf",
+   "quality": "poor fax",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Harper",
+     "patient_middle_name": "",
+     "patient_last_name": "Demoway",
+     "date_of_birth": "07/11/1998",
+     "patient_id": "DM-60154",
+     "patient_address": "30 Example Street, Sampleton, NY 10028",
+     "exam_date": "11/20/2026",
+     "exam_type": "X-ray",
+     "body_part": "Left Knee",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_20.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Parker",
+     "patient_middle_name": "",
+     "patient_last_name": "Fauxberg",
+     "date_of_birth": "12/24/1959",
+     "patient_id": "DM-60157",
+     "patient_address": "31 Example Street, Sampleton, NY 10029",
+     "exam_date": "11/21/2026",
+     "exam_type": "CT",
+     "body_part": "Chest",
+     "facility": "Harbor Example Radiology",
+     "referring_physician": "Dr. Reuben Sampleton",
+     "referral_source": "Demo Law Group",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_21.pdf",
+   "quality": "tilted scan",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Avery",
+     "patient_middle_name": "",
+     "patient_last_name": "Mockingham",
+     "date_of_birth": "05/09/1970",
+     "patient_id": "DM-60160",
+     "patient_address": "32 Example Street, Sampleton, NY 10030",
+     "exam_date": "11/22/2026",
+     "exam_type": "MRI",
+     "body_part": "Right Shoulder",
+     "facility": "Midtown Demo Diagnostic",
+     "referring_physician": "Dr. Ingrid Mockley",
+     "referral_source": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_22.pdf",
+   "quality": "clean",
+   "planted": "",
+   "records": [
+    {
+     "patient_first_name": "Rowan",
+     "patient_middle_name": "",
+     "patient_last_name": "Pretendson",
+     "date_of_birth": "10/22/1981",
+     "patient_id": "DM-60163",
+     "patient_address": "33 Example Street, Sampleton, NY 10031",
+     "exam_date": "11/23/2026",
+     "exam_type": "Ultrasound",
+     "body_part": "Abdomen",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "file": "case_doc_23.pdf",
+   "quality": "tilted scan",
+   "planted": "Same case received twice",
+   "records": [
+    {
+     "patient_first_name": "Riley",
+     "patient_middle_name": "",
+     "patient_last_name": "Testerly",
+     "date_of_birth": "10/06/1999",
+     "patient_id": "DM-60127",
+     "patient_address": "21 Example Street, Sampleton, NY 10019",
+     "exam_date": "11/11/2026",
+     "exam_type": "MRI",
+     "body_part": "Cervical Spine",
+     "facility": "Lakeshore Sample Imaging",
+     "referring_physician": "Dr. Alma Fictional",
+     "referral_source": "Placeholder & Example LLP",
+     "notes": ""
+    }
+   ],
+   "copy_of": "case_doc_10.pdf"
+  }
+ ]
+}

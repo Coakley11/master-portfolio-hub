@@ -1,0 +1,21 @@
+{
+ "records": 900,
+ "patterns": [
+  {
+   "id": "returns",
+   "text": "Lakeview returns are set to about 17% against 5% elsewhere"
+  },
+  {
+   "id": "discount",
+   "text": "Units per sale rise with the discount"
+  },
+  {
+   "id": "season",
+   "text": "August units are about 1.7x and September 1.35x a normal month; December 1.45x"
+  },
+  {
+   "id": "online",
+   "text": "Online's share of sales grows through the year"
+  }
+ ]
+}

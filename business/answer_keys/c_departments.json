@@ -1,0 +1,2217 @@
+{
+ "records": 241,
+ "truth": [
+  {
+   "reference": "SA-3001",
+   "date": "2026-07-04",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "708.78",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3002",
+   "date": "2026-08-11",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2004.78",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3003",
+   "date": "2026-09-04",
+   "department": "Sales",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "987.46",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3004",
+   "date": "2026-08-30",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "143.51",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3005",
+   "date": "2026-09-12",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "834.99",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3006",
+   "date": "2026-07-04",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "646.62",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3007",
+   "date": "2026-07-19",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "2669.75",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3008",
+   "date": "2026-07-16",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1784.29",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3009",
+   "date": "2026-07-31",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "3781.21",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3010",
+   "date": "2026-07-08",
+   "department": "Sales",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "2354.06",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3011",
+   "date": "2026-07-01",
+   "department": "Sales",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "1782.01",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3012",
+   "date": "2026-09-05",
+   "department": "Sales",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "900.02",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3013",
+   "date": "2026-08-15",
+   "department": "Sales",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3541.69",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3014",
+   "date": "2026-08-11",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2134.19",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3015",
+   "date": "2026-07-22",
+   "department": "Sales",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "4141.57",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3016",
+   "date": "2026-09-10",
+   "department": "Sales",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3170.67",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3017",
+   "date": "2026-08-26",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1422.86",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3018",
+   "date": "2026-08-31",
+   "department": "Sales",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "3811.57",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3019",
+   "date": "2026-09-17",
+   "department": "Sales",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "893.80",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3020",
+   "date": "2026-08-31",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1494.62",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3021",
+   "date": "2026-07-13",
+   "department": "Sales",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "460.68",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3022",
+   "date": "2026-09-24",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2274.82",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3023",
+   "date": "2026-07-30",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "2492.81",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3024",
+   "date": "2026-07-14",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1192.77",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3025",
+   "date": "2026-09-08",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "2193.19",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3026",
+   "date": "2026-08-01",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "1179.23",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3027",
+   "date": "2026-07-28",
+   "department": "Sales",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3761.99",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3028",
+   "date": "2026-08-09",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "460.26",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3029",
+   "date": "2026-07-28",
+   "department": "Sales",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2820.07",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3030",
+   "date": "2026-07-02",
+   "department": "Sales",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "2238.22",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3031",
+   "date": "2026-09-10",
+   "department": "Sales",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "3883.89",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3032",
+   "date": "2026-09-24",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "3147.96",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3033",
+   "date": "2026-08-02",
+   "department": "Sales",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "4176.93",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3034",
+   "date": "2026-07-28",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2568.31",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3035",
+   "date": "2026-08-01",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "1863.07",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3036",
+   "date": "2026-09-03",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "2232.16",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3037",
+   "date": "2026-08-18",
+   "department": "Sales",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2665.42",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3038",
+   "date": "2026-09-17",
+   "department": "Sales",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "2558.07",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3039",
+   "date": "2026-08-17",
+   "department": "Sales",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "2461.11",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3040",
+   "date": "2026-09-07",
+   "department": "Sales",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "594.02",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3041",
+   "date": "2026-07-04",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "147.19",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3042",
+   "date": "2026-09-04",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "277.72",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3043",
+   "date": "2026-07-27",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "694.03",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3044",
+   "date": "2026-08-17",
+   "department": "Sales",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1709.32",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3045",
+   "date": "2026-07-14",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1667.18",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3046",
+   "date": "2026-08-28",
+   "department": "Sales",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "2431.15",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3047",
+   "date": "2026-08-04",
+   "department": "Sales",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1522.55",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3048",
+   "date": "2026-08-15",
+   "department": "Sales",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "3658.22",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3049",
+   "date": "2026-07-24",
+   "department": "Sales",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "3521.70",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3050",
+   "date": "2026-09-26",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "741.65",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3051",
+   "date": "2026-07-10",
+   "department": "Sales",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "824.40",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3052",
+   "date": "2026-07-04",
+   "department": "Sales",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "550.04",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3053",
+   "date": "2026-08-04",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "992.27",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3054",
+   "date": "2026-09-27",
+   "department": "Sales",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "1066.48",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3055",
+   "date": "2026-09-07",
+   "department": "Sales",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1020.34",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3056",
+   "date": "2026-07-18",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "2131.46",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3057",
+   "date": "2026-07-15",
+   "department": "Sales",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "546.23",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "SA-3058",
+   "date": "2026-09-03",
+   "department": "Sales",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1398.90",
+   "approved_by": "H. Northcott"
+  },
+  {
+   "reference": "OP-3001",
+   "date": "2026-07-08",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "3708.81",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3002",
+   "date": "2026-09-17",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2059.93",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3003",
+   "date": "2026-08-02",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "983.09",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3004",
+   "date": "2026-09-22",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "111.80",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3005",
+   "date": "2026-08-12",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "234.93",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3006",
+   "date": "2026-08-21",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "2944.54",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3007",
+   "date": "2026-07-19",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "708.66",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3008",
+   "date": "2026-09-26",
+   "department": "Operations",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2271.55",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3009",
+   "date": "2026-07-29",
+   "department": "Operations",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "3480.14",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3010",
+   "date": "2026-07-14",
+   "department": "Operations",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2606.26",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3011",
+   "date": "2026-09-25",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2733.77",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3012",
+   "date": "2026-07-28",
+   "department": "Operations",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "4063.82",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3013",
+   "date": "2026-08-08",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3605.00",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3014",
+   "date": "2026-07-23",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "3880.16",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3015",
+   "date": "2026-08-28",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "453.61",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3016",
+   "date": "2026-07-18",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "3786.74",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3017",
+   "date": "2026-07-12",
+   "department": "Operations",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "406.37",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3018",
+   "date": "2026-07-14",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "3442.67",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3019",
+   "date": "2026-07-18",
+   "department": "Operations",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1204.20",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3020",
+   "date": "2026-09-11",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1723.13",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3021",
+   "date": "2026-08-22",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "131.92",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3022",
+   "date": "2026-09-24",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "778.59",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3023",
+   "date": "2026-07-08",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2791.51",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3024",
+   "date": "2026-09-04",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "3563.16",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3025",
+   "date": "2026-07-06",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "479.72",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3026",
+   "date": "2026-07-26",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "2427.36",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3027",
+   "date": "2026-08-04",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "1380.53",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3028",
+   "date": "2026-08-25",
+   "department": "Operations",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "3579.88",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3029",
+   "date": "2026-09-03",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "1645.68",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3030",
+   "date": "2026-08-04",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1270.55",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3031",
+   "date": "2026-07-16",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "3442.12",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3032",
+   "date": "2026-08-27",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "3550.52",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3033",
+   "date": "2026-07-02",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1799.06",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3034",
+   "date": "2026-07-31",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "1431.44",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3035",
+   "date": "2026-08-27",
+   "department": "Operations",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2317.76",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3036",
+   "date": "2026-09-01",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1673.14",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3037",
+   "date": "2026-08-13",
+   "department": "Operations",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2628.43",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3038",
+   "date": "2026-09-24",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "941.48",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3039",
+   "date": "2026-09-25",
+   "department": "Operations",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "3337.10",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3040",
+   "date": "2026-08-08",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2984.05",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3041",
+   "date": "2026-07-03",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "141.65",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3042",
+   "date": "2026-07-10",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3109.18",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3043",
+   "date": "2026-07-23",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "638.76",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3044",
+   "date": "2026-07-17",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2766.73",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3045",
+   "date": "2026-07-16",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "494.56",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3046",
+   "date": "2026-09-06",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1442.71",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3047",
+   "date": "2026-07-01",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3373.92",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3048",
+   "date": "2026-08-31",
+   "department": "Operations",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "2779.37",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3049",
+   "date": "2026-09-30",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "565.62",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3050",
+   "date": "2026-07-29",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1253.86",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3051",
+   "date": "2026-09-10",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1187.82",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3052",
+   "date": "2026-08-20",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1490.86",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3053",
+   "date": "2026-07-09",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3401.55",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3054",
+   "date": "2026-07-14",
+   "department": "Operations",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "2854.96",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3055",
+   "date": "2026-07-25",
+   "department": "Operations",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "2422.13",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3056",
+   "date": "2026-08-15",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "3765.00",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3057",
+   "date": "2026-08-13",
+   "department": "Operations",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1933.16",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3058",
+   "date": "2026-08-03",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "3091.96",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3059",
+   "date": "2026-08-26",
+   "department": "Operations",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "981.25",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3060",
+   "date": "2026-07-23",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "3881.97",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3061",
+   "date": "2026-08-10",
+   "department": "Operations",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3062.21",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3062",
+   "date": "2026-09-08",
+   "department": "Operations",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "1204.49",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3063",
+   "date": "2026-07-11",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2373.01",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3064",
+   "date": "2026-07-02",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "645.71",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3065",
+   "date": "2026-08-14",
+   "department": "Operations",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2237.58",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3066",
+   "date": "2026-07-29",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2432.96",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3067",
+   "date": "2026-08-03",
+   "department": "Operations",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "1843.12",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3068",
+   "date": "2026-07-30",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "4154.73",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3069",
+   "date": "2026-09-17",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "605.83",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3070",
+   "date": "2026-08-29",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1596.43",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3071",
+   "date": "2026-08-10",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "2583.33",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3072",
+   "date": "2026-07-10",
+   "department": "Operations",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2399.93",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3073",
+   "date": "2026-07-11",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3623.31",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "OP-3074",
+   "date": "2026-09-26",
+   "department": "Operations",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "3567.86",
+   "approved_by": "R. Calloway"
+  },
+  {
+   "reference": "MA-3001",
+   "date": "2026-09-22",
+   "department": "Marketing",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "2161.24",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3002",
+   "date": "2026-07-08",
+   "department": "Marketing",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3099.48",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3003",
+   "date": "2026-07-14",
+   "department": "Marketing",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3144.42",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3004",
+   "date": "2026-09-02",
+   "department": "Marketing",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1938.41",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3005",
+   "date": "2026-09-15",
+   "department": "Marketing",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "4058.94",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3006",
+   "date": "2026-08-23",
+   "department": "Marketing",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1463.39",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3007",
+   "date": "2026-09-15",
+   "department": "Marketing",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "633.88",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3008",
+   "date": "2026-09-28",
+   "department": "Marketing",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "3482.68",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3009",
+   "date": "2026-08-09",
+   "department": "Marketing",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "176.16",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3010",
+   "date": "2026-08-04",
+   "department": "Marketing",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2222.67",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3011",
+   "date": "2026-09-05",
+   "department": "Marketing",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "1931.31",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3012",
+   "date": "2026-07-16",
+   "department": "Marketing",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1784.29",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3013",
+   "date": "2026-09-26",
+   "department": "Marketing",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "4141.44",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3014",
+   "date": "2026-07-07",
+   "department": "Marketing",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "4059.38",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3015",
+   "date": "2026-07-01",
+   "department": "Marketing",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "3518.56",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3016",
+   "date": "2026-09-16",
+   "department": "Marketing",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "3770.56",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3017",
+   "date": "2026-09-29",
+   "department": "Marketing",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2637.05",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3018",
+   "date": "2026-07-30",
+   "department": "Marketing",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1845.73",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3019",
+   "date": "2026-07-09",
+   "department": "Marketing",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "2236.95",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3020",
+   "date": "2026-07-21",
+   "department": "Marketing",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "205.98",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3021",
+   "date": "2026-08-03",
+   "department": "Marketing",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2171.29",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3022",
+   "date": "2026-09-03",
+   "department": "Marketing",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3644.04",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3023",
+   "date": "2026-08-31",
+   "department": "Marketing",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "1483.80",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3024",
+   "date": "2026-08-23",
+   "department": "Marketing",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "2651.28",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3025",
+   "date": "2026-07-14",
+   "department": "Marketing",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "3690.53",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3026",
+   "date": "2026-08-14",
+   "department": "Marketing",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "3215.84",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3027",
+   "date": "2026-08-04",
+   "department": "Marketing",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "1433.82",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3028",
+   "date": "2026-08-16",
+   "department": "Marketing",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "210.78",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3029",
+   "date": "2026-08-15",
+   "department": "Marketing",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "2750.30",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3030",
+   "date": "2026-08-13",
+   "department": "Marketing",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "862.82",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3031",
+   "date": "2026-08-22",
+   "department": "Marketing",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "544.14",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3032",
+   "date": "2026-07-27",
+   "department": "Marketing",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "3888.03",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3033",
+   "date": "2026-07-11",
+   "department": "Marketing",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1357.05",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3034",
+   "date": "2026-07-08",
+   "department": "Marketing",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "3707.10",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3035",
+   "date": "2026-07-10",
+   "department": "Marketing",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "3261.47",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3036",
+   "date": "2026-09-26",
+   "department": "Marketing",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "921.89",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3037",
+   "date": "2026-08-22",
+   "department": "Marketing",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "3029.91",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3038",
+   "date": "2026-09-14",
+   "department": "Marketing",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2923.13",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3039",
+   "date": "2026-09-21",
+   "department": "Marketing",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "658.02",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3040",
+   "date": "2026-09-08",
+   "department": "Marketing",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2368.16",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3041",
+   "date": "2026-07-16",
+   "department": "Marketing",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "1413.70",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3042",
+   "date": "2026-07-21",
+   "department": "Marketing",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3098.70",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3043",
+   "date": "2026-08-12",
+   "department": "Marketing",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2172.00",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3044",
+   "date": "2026-08-20",
+   "department": "Marketing",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "3852.13",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3045",
+   "date": "2026-08-28",
+   "department": "Marketing",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "3420.35",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "MA-3046",
+   "date": "2026-09-03",
+   "department": "Marketing",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3264.87",
+   "approved_by": "T. Merriden"
+  },
+  {
+   "reference": "FI-3001",
+   "date": "2026-07-13",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "3081.51",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3002",
+   "date": "2026-07-02",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "20.25",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3003",
+   "date": "2026-07-15",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1438.39",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3004",
+   "date": "2026-07-15",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "1168.07",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3005",
+   "date": "2026-07-23",
+   "department": "Finance",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2426.64",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3006",
+   "date": "2026-07-14",
+   "department": "Finance",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "-250.06",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3007",
+   "date": "2026-08-19",
+   "department": "Finance",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "3632.26",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3008",
+   "date": "2026-07-01",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2233.25",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3009",
+   "date": "2026-07-03",
+   "department": "Finance",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1972.64",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3010",
+   "date": "2026-07-18",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "1194.61",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3011",
+   "date": "2026-08-31",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3483.17",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3012",
+   "date": "2026-07-29",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2822.08",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3013",
+   "date": "2026-08-07",
+   "department": "Finance",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "241.34",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3014",
+   "date": "2026-07-03",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "563.35",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3015",
+   "date": "2026-08-02",
+   "department": "Finance",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1411.85",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3016",
+   "date": "2026-08-26",
+   "department": "Finance",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "2316.42",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3017",
+   "date": "2026-07-07",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3937.71",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3018",
+   "date": "2026-07-07",
+   "department": "Finance",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "2598.77",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3019",
+   "date": "2026-09-20",
+   "department": "Finance",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "1620.08",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3020",
+   "date": "2026-09-30",
+   "department": "Finance",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1347.13",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3021",
+   "date": "2026-07-24",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "1958.71",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3022",
+   "date": "2026-09-14",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3529.30",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3023",
+   "date": "2026-07-03",
+   "department": "Finance",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "3453.37",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3024",
+   "date": "2026-08-08",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2424.67",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3025",
+   "date": "2026-07-03",
+   "department": "Finance",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2515.68",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3026",
+   "date": "2026-08-30",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "570.58",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3027",
+   "date": "2026-07-21",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "-21.76",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3028",
+   "date": "2026-09-11",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "1880.68",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3029",
+   "date": "2026-07-14",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "255.08",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3030",
+   "date": "2026-07-09",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "872.53",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3031",
+   "date": "2026-08-22",
+   "department": "Finance",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "131.92",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3032",
+   "date": "2026-08-13",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "1166.56",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3033",
+   "date": "2026-08-15",
+   "department": "Finance",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1688.83",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3034",
+   "date": "2026-08-27",
+   "department": "Finance",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "4120.43",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3035",
+   "date": "2026-07-06",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "1533.13",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3036",
+   "date": "2026-08-07",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1660.67",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3037",
+   "date": "2026-09-12",
+   "department": "Finance",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "2813.25",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3038",
+   "date": "2026-07-08",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "1626.68",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3039",
+   "date": "2026-09-27",
+   "department": "Finance",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "2119.12",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3040",
+   "date": "2026-07-29",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3646.49",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3041",
+   "date": "2026-09-18",
+   "department": "Finance",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1804.12",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3042",
+   "date": "2026-09-12",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2964.35",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3043",
+   "date": "2026-07-09",
+   "department": "Finance",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "2824.22",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3044",
+   "date": "2026-08-15",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3137.73",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3045",
+   "date": "2026-08-14",
+   "department": "Finance",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "3215.84",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3046",
+   "date": "2026-09-23",
+   "department": "Finance",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "2066.82",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3047",
+   "date": "2026-09-17",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "3640.04",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3048",
+   "date": "2026-07-09",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "-290.01",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3049",
+   "date": "2026-07-16",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "3259.16",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3050",
+   "date": "2026-09-21",
+   "department": "Finance",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "3331.49",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3051",
+   "date": "2026-07-13",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "2068.30",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3052",
+   "date": "2026-09-20",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2703.51",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3053",
+   "date": "2026-07-01",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2523.52",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3054",
+   "date": "2026-07-19",
+   "department": "Finance",
+   "vendor": "Copperleaf Catering",
+   "category": "Events",
+   "amount": "146.38",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3055",
+   "date": "2026-08-09",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1123.82",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3056",
+   "date": "2026-07-02",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2561.17",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3057",
+   "date": "2026-07-03",
+   "department": "Finance",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "1010.24",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3058",
+   "date": "2026-08-25",
+   "department": "Finance",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "1627.79",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3059",
+   "date": "2026-08-06",
+   "department": "Finance",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1362.67",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3060",
+   "date": "2026-09-15",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2590.83",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3061",
+   "date": "2026-08-01",
+   "department": "Finance",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "20.07",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3062",
+   "date": "2026-08-22",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "235.02",
+   "approved_by": "S. Osgood"
+  },
+  {
+   "reference": "FI-3063",
+   "date": "2026-09-18",
+   "department": "Finance",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "1283.37",
+   "approved_by": "S. Osgood"
+  }
+ ],
+ "issues": [
+  {
+   "issue": "Same bill in two departments",
+   "reference": "MA-3012",
+   "detail": "same vendor, date and amount as SA-3008"
+  },
+  {
+   "issue": "Same bill in two departments",
+   "reference": "FI-3031",
+   "detail": "same vendor, date and amount as OP-3021"
+  },
+  {
+   "issue": "Same bill in two departments",
+   "reference": "FI-3045",
+   "detail": "same vendor, date and amount as MA-3026"
+  },
+  {
+   "issue": "Amount missing",
+   "reference": "SA-3016",
+   "detail": "amount blank in the Sales workbook"
+  },
+  {
+   "issue": "Amount missing",
+   "reference": "MA-3031",
+   "detail": "amount blank in the Marketing workbook"
+  },
+  {
+   "issue": "Category missing",
+   "reference": "OP-3042",
+   "detail": "category blank in the Operations workbook"
+  },
+  {
+   "issue": "Category missing",
+   "reference": "FI-3013",
+   "detail": "category blank in the Finance workbook"
+  },
+  {
+   "issue": "Approver missing",
+   "reference": "OP-3061",
+   "detail": "approved_by blank in the Operations workbook"
+  }
+ ],
+ "control_total": "500728.46"
+}

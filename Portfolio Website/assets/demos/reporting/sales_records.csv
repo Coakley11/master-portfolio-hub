@@ -1,0 +1,901 @@
+sale_id,sale_date,store,category,units,discount_pct,revenue,returned
+PP-70365,2025-12-01,Lakeview,Notebooks,32,25,196.83,No
+PP-70533,2025-12-01,Lakeview,Pens & Markers,29,5,160.31,No
+PP-70681,2025-12-01,Riverside,Pens & Markers,20,10,108.21,No
+PP-70717,2025-12-01,Online,Notebooks,41,20,276.51,No
+PP-70238,2025-12-02,Riverside,Desk Accessories,27,15,508.20,No
+PP-70352,2025-12-02,Old Town,Art Supplies,10,0,171.41,No
+PP-70357,2025-12-03,Lakeview,Pens & Markers,25,15,137.14,Yes
+PP-70429,2025-12-03,Riverside,Notebooks,12,0,101.31,No
+PP-70019,2025-12-04,Riverside,Desk Accessories,13,0,328.59,No
+PP-70583,2025-12-04,Online,Desk Accessories,12,0,312.30,No
+PP-70070,2025-12-05,Old Town,Notebooks,22,0,210.90,No
+PP-70126,2025-12-06,Lakeview,Pens & Markers,20,15,98.41,No
+PP-70342,2025-12-06,Lakeview,Notebooks,19,0,165.42,No
+PP-70786,2025-12-06,Riverside,Desk Accessories,27,0,614.81,No
+PP-70678,2025-12-07,Online,Art Supplies,22,5,370.90,No
+PP-70210,2025-12-09,Online,Notebooks,16,0,156.62,No
+PP-70247,2025-12-09,Lakeview,Desk Accessories,8,0,210.78,No
+PP-70512,2025-12-09,Old Town,Gift Wrap,24,0,152.33,No
+PP-70769,2025-12-09,Riverside,Art Supplies,37,25,432.89,No
+PP-70050,2025-12-10,Online,Pens & Markers,22,10,115.48,No
+PP-70606,2025-12-10,Lakeview,Art Supplies,28,15,374.51,No
+PP-70713,2025-12-10,Online,Gift Wrap,30,0,220.69,No
+PP-70757,2025-12-10,Old Town,Notebooks,22,0,183.40,No
+PP-70400,2025-12-11,Riverside,Notebooks,24,5,188.52,Yes
+PP-70850,2025-12-11,Riverside,Desk Accessories,30,5,701.34,No
+PP-70325,2025-12-12,Online,Notebooks,46,15,356.06,No
+PP-70381,2025-12-12,Riverside,Art Supplies,18,0,275.48,No
+PP-70652,2025-12-12,Lakeview,Gift Wrap,29,10,192.60,No
+PP-70714,2025-12-12,Riverside,Pens & Markers,29,0,173.01,No
+PP-70821,2025-12-12,Old Town,Notebooks,17,0,138.96,No
+PP-70852,2025-12-12,Old Town,Notebooks,22,5,187.36,No
+PP-70870,2025-12-12,Riverside,Desk Accessories,26,5,649.14,No
+PP-70648,2025-12-13,Riverside,Notebooks,25,5,229.58,No
+PP-70811,2025-12-13,Lakeview,Art Supplies,35,25,459.00,No
+PP-70121,2025-12-14,Riverside,Pens & Markers,21,20,107.99,No
+PP-70058,2025-12-15,Online,Desk Accessories,33,15,668.07,No
+PP-70105,2025-12-15,Old Town,Gift Wrap,25,20,128.05,No
+PP-70547,2025-12-15,Online,Notebooks,21,15,146.92,No
+PP-70707,2025-12-15,Riverside,Desk Accessories,33,15,637.75,No
+PP-70428,2025-12-16,Lakeview,Art Supplies,21,0,342.58,No
+PP-70632,2025-12-16,Riverside,Pens & Markers,23,0,150.90,No
+PP-70012,2025-12-17,Old Town,Pens & Markers,33,0,180.76,No
+PP-70453,2025-12-17,Online,Pens & Markers,53,25,226.45,No
+PP-70401,2025-12-18,Online,Art Supplies,18,10,247.93,No
+PP-70863,2025-12-18,Lakeview,Art Supplies,25,20,359.53,No
+PP-70334,2025-12-19,Old Town,Notebooks,35,25,257.01,No
+PP-70724,2025-12-19,Lakeview,Notebooks,29,20,219.77,No
+PP-70744,2025-12-19,Old Town,Art Supplies,50,25,688.65,No
+PP-70103,2025-12-20,Lakeview,Desk Accessories,43,20,764.52,No
+PP-70175,2025-12-21,Lakeview,Notebooks,19,0,177.18,No
+PP-70213,2025-12-21,Old Town,Notebooks,9,0,76.68,No
+PP-70748,2025-12-21,Online,Art Supplies,39,25,532.17,No
+PP-70112,2025-12-22,Online,Gift Wrap,32,25,177.97,No
+PP-70398,2025-12-22,Old Town,Gift Wrap,19,0,133.60,No
+PP-70633,2025-12-22,Riverside,Desk Accessories,25,20,449.91,No
+PP-70655,2025-12-23,Old Town,Notebooks,26,0,221.04,No
+PP-70360,2025-12-24,Lakeview,Desk Accessories,28,25,470.03,No
+PP-70438,2025-12-24,Old Town,Gift Wrap,28,5,170.22,No
+PP-70501,2025-12-24,Riverside,Notebooks,36,15,260.57,No
+PP-70679,2025-12-24,Old Town,Art Supplies,11,0,173.00,No
+PP-70785,2025-12-24,Old Town,Art Supplies,16,0,279.18,No
+PP-70626,2025-12-25,Online,Pens & Markers,25,25,111.19,No
+PP-70035,2025-12-26,Riverside,Notebooks,22,0,180.74,No
+PP-70128,2025-12-26,Old Town,Pens & Markers,41,15,209.64,No
+PP-70224,2025-12-26,Online,Notebooks,23,0,216.72,No
+PP-70315,2025-12-26,Riverside,Gift Wrap,29,10,196.23,No
+PP-70382,2025-12-26,Lakeview,Pens & Markers,37,25,169.02,No
+PP-70671,2025-12-26,Online,Desk Accessories,28,25,497.64,No
+PP-70518,2025-12-27,Riverside,Pens & Markers,22,10,115.52,No
+PP-70588,2025-12-27,Old Town,Desk Accessories,21,0,467.20,No
+PP-70884,2025-12-27,Online,Pens & Markers,22,10,129.72,No
+PP-70460,2025-12-28,Lakeview,Gift Wrap,40,25,219.36,No
+PP-70880,2025-12-28,Lakeview,Art Supplies,23,0,382.17,No
+PP-70107,2025-12-29,Old Town,Art Supplies,22,0,365.80,No
+PP-70245,2025-12-29,Riverside,Desk Accessories,24,0,519.06,No
+PP-70396,2025-12-29,Online,Notebooks,28,5,260.12,No
+PP-70617,2025-12-29,Online,Pens & Markers,11,0,65.72,No
+PP-70888,2025-12-29,Old Town,Notebooks,16,0,143.53,No
+PP-70211,2025-12-30,Lakeview,Notebooks,25,0,234.80,No
+PP-70383,2025-12-30,Old Town,Desk Accessories,11,0,273.45,No
+PP-70446,2025-12-30,Lakeview,Pens & Markers,17,0,93.74,No
+PP-70688,2025-12-30,Old Town,Pens & Markers,14,10,82.04,No
+PP-70892,2025-12-30,Riverside,Art Supplies,32,15,484.78,No
+PP-70586,2025-12-31,Online,Notebooks,33,10,272.12,No
+PP-70592,2025-12-31,Old Town,Notebooks,24,25,164.55,No
+PP-70767,2025-12-31,Online,Desk Accessories,36,20,681.71,No
+PP-70866,2025-12-31,Riverside,Pens & Markers,25,10,140.41,No
+PP-70284,2026-01-03,Online,Pens & Markers,16,25,75.39,Yes
+PP-70691,2026-01-03,Riverside,Gift Wrap,15,10,92.72,No
+PP-70004,2026-01-04,Online,Art Supplies,17,15,223.54,No
+PP-70489,2026-01-04,Riverside,Notebooks,14,0,132.20,No
+PP-70540,2026-01-04,Online,Art Supplies,20,10,318.21,No
+PP-70144,2026-01-05,Lakeview,Gift Wrap,14,0,106.16,Yes
+PP-70433,2026-01-05,Lakeview,Gift Wrap,24,0,151.50,No
+PP-70699,2026-01-05,Lakeview,Desk Accessories,14,5,344.33,No
+PP-70831,2026-01-05,Riverside,Notebooks,16,5,138.06,No
+PP-70485,2026-01-06,Online,Gift Wrap,10,5,73.09,No
+PP-70886,2026-01-06,Old Town,Gift Wrap,16,20,85.49,No
+PP-70439,2026-01-07,Online,Desk Accessories,16,5,340.90,No
+PP-70420,2026-01-08,Lakeview,Pens & Markers,17,0,109.12,No
+PP-70515,2026-01-08,Lakeview,Pens & Markers,10,10,53.18,No
+PP-70571,2026-01-08,Online,Art Supplies,19,0,355.14,No
+PP-70596,2026-01-08,Online,Desk Accessories,17,0,445.91,No
+PP-70661,2026-01-08,Online,Gift Wrap,10,0,70.21,No
+PP-70784,2026-01-08,Online,Art Supplies,18,0,320.74,No
+PP-70139,2026-01-10,Lakeview,Gift Wrap,25,20,138.73,No
+PP-70778,2026-01-10,Online,Gift Wrap,15,5,108.67,No
+PP-70028,2026-01-11,Old Town,Art Supplies,24,15,363.77,No
+PP-70437,2026-01-11,Riverside,Gift Wrap,12,0,76.85,No
+PP-70516,2026-01-11,Lakeview,Art Supplies,15,5,257.05,No
+PP-70600,2026-01-11,Riverside,Art Supplies,20,0,339.19,Yes
+PP-70738,2026-01-11,Riverside,Gift Wrap,11,0,78.63,No
+PP-70339,2026-01-12,Riverside,Art Supplies,15,5,255.75,No
+PP-70780,2026-01-13,Old Town,Desk Accessories,17,0,382.98,No
+PP-70254,2026-01-14,Lakeview,Art Supplies,16,0,280.45,No
+PP-70561,2026-01-14,Old Town,Gift Wrap,20,20,117.91,No
+PP-70663,2026-01-14,Old Town,Pens & Markers,12,0,71.58,No
+PP-70674,2026-01-14,Riverside,Desk Accessories,25,15,484.93,No
+PP-70772,2026-01-14,Online,Notebooks,13,0,110.96,No
+PP-70775,2026-01-14,Lakeview,Desk Accessories,12,20,248.45,No
+PP-70468,2026-01-15,Old Town,Notebooks,19,15,140.71,Yes
+PP-70375,2026-01-16,Online,Gift Wrap,30,10,172.07,No
+PP-70520,2026-01-17,Lakeview,Gift Wrap,10,0,66.58,Yes
+PP-70608,2026-01-17,Old Town,Art Supplies,11,5,179.96,No
+PP-70278,2026-01-18,Old Town,Gift Wrap,13,10,84.58,No
+PP-70190,2026-01-19,Online,Notebooks,13,10,104.97,No
+PP-70349,2026-01-19,Lakeview,Art Supplies,10,0,186.90,No
+PP-70402,2026-01-19,Lakeview,Art Supplies,17,0,277.08,No
+PP-70014,2026-01-20,Riverside,Notebooks,11,0,94.94,No
+PP-70075,2026-01-20,Lakeview,Gift Wrap,24,10,162.94,No
+PP-70147,2026-01-20,Old Town,Notebooks,22,5,204.40,No
+PP-70604,2026-01-20,Lakeview,Pens & Markers,17,20,82.56,No
+PP-70781,2026-01-20,Old Town,Art Supplies,21,5,369.52,No
+PP-70027,2026-01-21,Riverside,Pens & Markers,24,20,121.61,No
+PP-70374,2026-01-21,Riverside,Desk Accessories,30,25,545.34,No
+PP-70448,2026-01-21,Old Town,Pens & Markers,19,5,101.39,No
+PP-70504,2026-01-21,Old Town,Art Supplies,21,0,327.89,No
+PP-70668,2026-01-21,Lakeview,Gift Wrap,16,10,105.59,No
+PP-70676,2026-01-22,Old Town,Desk Accessories,15,0,362.35,No
+PP-70719,2026-01-22,Riverside,Art Supplies,32,25,398.03,No
+PP-70062,2026-01-23,Lakeview,Notebooks,12,0,104.06,No
+PP-70539,2026-01-23,Old Town,Notebooks,16,0,151.02,No
+PP-70709,2026-01-23,Lakeview,Art Supplies,14,0,219.77,No
+PP-70086,2026-01-24,Lakeview,Pens & Markers,11,0,63.66,Yes
+PP-70261,2026-01-24,Online,Art Supplies,30,15,418.81,No
+PP-70043,2026-01-25,Lakeview,Gift Wrap,12,0,91.63,Yes
+PP-70099,2026-01-25,Old Town,Desk Accessories,16,0,358.95,No
+PP-70472,2026-01-25,Riverside,Pens & Markers,22,25,89.31,No
+PP-70895,2026-01-25,Riverside,Notebooks,18,5,148.85,No
+PP-70042,2026-01-26,Old Town,Art Supplies,29,25,387.66,No
+PP-70787,2026-01-26,Lakeview,Pens & Markers,8,5,44.29,No
+PP-70200,2026-01-27,Riverside,Pens & Markers,15,15,77.42,No
+PP-70108,2026-01-28,Riverside,Pens & Markers,18,0,102.76,No
+PP-70289,2026-01-28,Lakeview,Desk Accessories,9,0,236.82,No
+PP-70416,2026-01-28,Lakeview,Desk Accessories,22,20,418.95,No
+PP-70570,2026-01-28,Old Town,Pens & Markers,15,0,98.31,No
+PP-70023,2026-01-29,Riverside,Desk Accessories,18,10,420.96,No
+PP-70232,2026-01-30,Riverside,Art Supplies,23,5,401.30,No
+PP-70455,2026-01-30,Old Town,Art Supplies,24,10,390.00,No
+PP-70653,2026-01-30,Riverside,Art Supplies,14,25,165.74,No
+PP-70706,2026-01-30,Lakeview,Desk Accessories,24,20,481.35,Yes
+PP-70725,2026-01-30,Lakeview,Desk Accessories,20,20,422.17,No
+PP-70206,2026-01-31,Riverside,Art Supplies,15,0,278.45,No
+PP-70567,2026-01-31,Online,Art Supplies,20,5,303.41,No
+PP-70773,2026-01-31,Lakeview,Art Supplies,17,25,217.59,No
+PP-70366,2026-02-01,Riverside,Gift Wrap,6,0,42.06,No
+PP-70113,2026-02-02,Online,Desk Accessories,19,20,371.05,No
+PP-70614,2026-02-02,Riverside,Desk Accessories,12,0,288.94,No
+PP-70083,2026-02-03,Old Town,Pens & Markers,17,10,88.18,No
+PP-70184,2026-02-03,Riverside,Gift Wrap,12,0,84.17,No
+PP-70634,2026-02-03,Old Town,Art Supplies,18,5,277.40,Yes
+PP-70071,2026-02-04,Old Town,Pens & Markers,24,10,126.35,Yes
+PP-70217,2026-02-04,Riverside,Notebooks,12,5,98.68,No
+PP-70447,2026-02-04,Riverside,Pens & Markers,21,0,127.72,No
+PP-70593,2026-02-04,Lakeview,Gift Wrap,25,0,188.45,No
+PP-70609,2026-02-04,Old Town,Desk Accessories,24,20,427.27,No
+PP-70660,2026-02-04,Riverside,Art Supplies,23,10,326.18,No
+PP-70007,2026-02-05,Riverside,Notebooks,26,15,194.65,No
+PP-70032,2026-02-05,Lakeview,Desk Accessories,18,0,429.04,No
+PP-70039,2026-02-05,Lakeview,Desk Accessories,21,20,391.20,No
+PP-70857,2026-02-05,Old Town,Pens & Markers,10,0,62.66,No
+PP-70064,2026-02-06,Online,Art Supplies,21,0,333.24,No
+PP-70122,2026-02-06,Old Town,Pens & Markers,24,25,107.60,No
+PP-70157,2026-02-06,Riverside,Gift Wrap,11,0,78.66,No
+PP-70218,2026-02-06,Old Town,Pens & Markers,20,15,107.58,No
+PP-70496,2026-02-06,Online,Desk Accessories,16,10,333.82,No
+PP-70726,2026-02-06,Online,Gift Wrap,33,25,161.47,Yes
+PP-70879,2026-02-06,Old Town,Notebooks,16,25,105.54,No
+PP-70036,2026-02-08,Online,Desk Accessories,21,0,476.00,No
+PP-70262,2026-02-08,Old Town,Desk Accessories,23,10,524.52,No
+PP-70761,2026-02-08,Online,Pens & Markers,32,25,130.81,No
+PP-70768,2026-02-08,Online,Notebooks,16,25,108.01,No
+PP-70047,2026-02-09,Lakeview,Desk Accessories,14,0,307.43,No
+PP-70188,2026-02-10,Old Town,Desk Accessories,21,10,494.43,No
+PP-70475,2026-02-10,Riverside,Desk Accessories,15,15,287.79,No
+PP-70546,2026-02-10,Online,Art Supplies,15,10,218.31,No
+PP-70651,2026-02-10,Lakeview,Pens & Markers,10,5,51.54,No
+PP-70716,2026-02-10,Old Town,Desk Accessories,24,10,526.11,No
+PP-70106,2026-02-11,Old Town,Art Supplies,14,20,176.60,No
+PP-70731,2026-02-11,Lakeview,Pens & Markers,18,15,89.44,No
+PP-70030,2026-02-13,Online,Art Supplies,15,0,275.92,No
+PP-70408,2026-02-15,Riverside,Notebooks,15,0,140.98,No
+PP-70804,2026-02-15,Old Town,Gift Wrap,19,20,98.85,No
+PP-70193,2026-02-16,Old Town,Desk Accessories,21,15,459.11,No
+PP-70509,2026-02-16,Riverside,Art Supplies,15,0,264.37,No
+PP-70295,2026-02-17,Online,Pens & Markers,19,20,97.96,No
+PP-70328,2026-02-18,Old Town,Gift Wrap,13,15,73.22,No
+PP-70635,2026-02-18,Old Town,Gift Wrap,26,25,126.61,No
+PP-70696,2026-02-18,Riverside,Gift Wrap,27,25,146.81,Yes
+PP-70127,2026-02-19,Lakeview,Pens & Markers,15,10,78.57,No
+PP-70301,2026-02-19,Online,Desk Accessories,23,25,444.27,No
+PP-70712,2026-02-19,Lakeview,Gift Wrap,12,0,83.49,Yes
+PP-70745,2026-02-19,Old Town,Pens & Markers,19,0,103.70,No
+PP-70873,2026-02-19,Online,Notebooks,21,15,156.60,No
+PP-70123,2026-02-20,Riverside,Notebooks,19,15,158.06,No
+PP-70421,2026-02-20,Old Town,Gift Wrap,16,10,100.42,No
+PP-70020,2026-02-21,Old Town,Desk Accessories,23,15,445.11,No
+PP-70639,2026-02-21,Lakeview,Desk Accessories,12,0,265.04,No
+PP-70837,2026-02-21,Lakeview,Desk Accessories,16,15,324.78,No
+PP-70249,2026-02-22,Riverside,Pens & Markers,17,0,102.74,No
+PP-70534,2026-02-22,Online,Gift Wrap,19,5,136.39,No
+PP-70098,2026-02-23,Riverside,Pens & Markers,10,0,59.48,No
+PP-70111,2026-02-23,Online,Desk Accessories,14,0,306.53,No
+PP-70431,2026-02-23,Lakeview,Pens & Markers,11,0,62.54,No
+PP-70410,2026-02-24,Riverside,Art Supplies,16,0,275.56,No
+PP-70612,2026-02-24,Online,Gift Wrap,18,0,132.44,Yes
+PP-70797,2026-02-24,Riverside,Gift Wrap,19,0,132.17,No
+PP-70800,2026-02-24,Online,Art Supplies,8,5,132.70,No
+PP-70166,2026-02-25,Lakeview,Art Supplies,12,15,182.09,No
+PP-70195,2026-02-25,Online,Notebooks,21,20,158.11,No
+PP-70590,2026-02-25,Online,Desk Accessories,16,5,357.73,No
+PP-70859,2026-02-25,Riverside,Notebooks,12,0,106.53,No
+PP-70159,2026-02-26,Riverside,Pens & Markers,19,0,105.81,No
+PP-70338,2026-02-26,Riverside,Notebooks,23,5,201.69,No
+PP-70388,2026-02-26,Lakeview,Gift Wrap,19,25,102.22,No
+PP-70051,2026-02-27,Online,Gift Wrap,18,10,104.08,No
+PP-70559,2026-02-27,Old Town,Gift Wrap,20,0,149.43,No
+PP-70723,2026-02-27,Lakeview,Pens & Markers,17,15,83.36,No
+PP-70176,2026-02-28,Riverside,Pens & Markers,20,20,102.22,No
+PP-70192,2026-02-28,Old Town,Desk Accessories,8,25,156.42,No
+PP-70818,2026-03-01,Old Town,Desk Accessories,9,5,189.54,No
+PP-70364,2026-03-02,Riverside,Pens & Markers,8,0,44.22,No
+PP-70085,2026-03-03,Online,Notebooks,36,25,221.31,No
+PP-70611,2026-03-03,Lakeview,Notebooks,22,10,192.28,No
+PP-70737,2026-03-03,Riverside,Gift Wrap,23,0,167.21,No
+PP-70452,2026-03-04,Old Town,Gift Wrap,19,25,99.85,No
+PP-70046,2026-03-06,Online,Art Supplies,14,0,253.39,No
+PP-70203,2026-03-06,Lakeview,Notebooks,18,0,170.76,No
+PP-70418,2026-03-06,Online,Pens & Markers,14,5,78.36,No
+PP-70616,2026-03-06,Online,Art Supplies,7,5,102.10,No
+PP-70644,2026-03-06,Riverside,Art Supplies,14,0,217.41,Yes
+PP-70120,2026-03-07,Online,Desk Accessories,21,5,478.47,No
+PP-70177,2026-03-07,Riverside,Pens & Markers,20,15,95.58,No
+PP-70183,2026-03-08,Riverside,Pens & Markers,14,0,79.81,No
+PP-70167,2026-03-09,Riverside,Art Supplies,12,0,184.27,No
+PP-70393,2026-03-09,Lakeview,Pens & Markers,1,0,6.28,Yes
+PP-70406,2026-03-09,Lakeview,Pens & Markers,17,10,89.01,No
+PP-70899,2026-03-10,Online,Desk Accessories,21,5,508.08,No
+PP-70185,2026-03-11,Online,Pens & Markers,6,0,35.85,No
+PP-70242,2026-03-11,Online,Notebooks,10,0,97.11,No
+PP-70670,2026-03-11,Online,Desk Accessories,20,20,407.97,No
+PP-70700,2026-03-11,Online,Notebooks,18,25,119.22,No
+PP-70742,2026-03-11,Online,Art Supplies,21,20,289.29,Yes
+PP-70395,2026-03-12,Riverside,Pens & Markers,28,20,146.26,No
+PP-70575,2026-03-12,Riverside,Desk Accessories,23,5,485.14,No
+PP-70181,2026-03-13,Online,Art Supplies,13,5,191.45,No
+PP-70805,2026-03-13,Riverside,Art Supplies,10,0,155.79,No
+PP-70412,2026-03-14,Riverside,Desk Accessories,3,0,78.98,No
+PP-70729,2026-03-14,Old Town,Pens & Markers,15,0,89.22,No
+PP-70308,2026-03-15,Riverside,Art Supplies,15,0,233.84,No
+PP-70471,2026-03-15,Riverside,Pens & Markers,23,10,122.39,No
+PP-70813,2026-03-15,Online,Art Supplies,20,15,280.79,No
+PP-70001,2026-03-16,Lakeview,Pens & Markers,22,5,129.75,No
+PP-70186,2026-03-16,Riverside,Gift Wrap,15,25,73.89,No
+PP-70346,2026-03-16,Old Town,Gift Wrap,12,5,87.06,No
+PP-70549,2026-03-18,Riverside,Pens & Markers,19,0,119.41,No
+PP-70694,2026-03-18,Lakeview,Pens & Markers,12,5,65.55,No
+PP-70299,2026-03-19,Riverside,Notebooks,19,25,125.18,No
+PP-70631,2026-03-20,Riverside,Art Supplies,13,15,180.91,No
+PP-70270,2026-03-21,Old Town,Art Supplies,18,20,253.64,No
+PP-70529,2026-03-21,Old Town,Gift Wrap,17,0,116.65,No
+PP-70820,2026-03-21,Online,Notebooks,16,0,130.87,No
+PP-70836,2026-03-21,Old Town,Desk Accessories,21,20,428.13,No
+PP-70077,2026-03-22,Online,Art Supplies,17,0,264.99,No
+PP-70636,2026-03-22,Old Town,Pens & Markers,17,5,91.67,No
+PP-70067,2026-03-23,Old Town,Art Supplies,15,0,271.38,No
+PP-70180,2026-03-23,Lakeview,Notebooks,12,5,112.43,No
+PP-70564,2026-03-23,Old Town,Desk Accessories,22,25,422.42,No
+PP-70392,2026-03-24,Lakeview,Desk Accessories,24,20,505.58,Yes
+PP-70526,2026-03-24,Lakeview,Art Supplies,12,0,197.92,No
+PP-70591,2026-03-24,Online,Pens & Markers,18,0,105.51,No
+PP-70722,2026-03-24,Riverside,Gift Wrap,17,20,100.94,No
+PP-70853,2026-03-24,Lakeview,Notebooks,12,5,107.48,No
+PP-70136,2026-03-25,Old Town,Desk Accessories,12,0,285.93,No
+PP-70432,2026-03-25,Online,Notebooks,19,5,172.07,No
+PP-70513,2026-03-25,Lakeview,Art Supplies,13,10,202.15,No
+PP-70597,2026-03-25,Lakeview,Desk Accessories,22,0,505.72,No
+PP-70733,2026-03-25,Old Town,Pens & Markers,13,0,74.75,No
+PP-70281,2026-03-26,Old Town,Desk Accessories,23,25,454.12,No
+PP-70779,2026-03-26,Riverside,Desk Accessories,15,20,304.77,No
+PP-70033,2026-03-27,Online,Gift Wrap,13,5,85.00,No
+PP-70347,2026-03-27,Lakeview,Art Supplies,18,20,252.23,No
+PP-70692,2026-03-27,Online,Art Supplies,19,0,316.49,Yes
+PP-70288,2026-03-29,Online,Desk Accessories,12,10,266.94,No
+PP-70442,2026-03-29,Online,Gift Wrap,33,20,170.69,No
+PP-70689,2026-03-29,Online,Art Supplies,14,0,245.98,No
+PP-70137,2026-03-30,Online,Gift Wrap,21,15,123.82,No
+PP-70601,2026-03-30,Lakeview,Pens & Markers,33,25,148.65,Yes
+PP-70776,2026-03-30,Riverside,Desk Accessories,15,5,341.17,Yes
+PP-70827,2026-03-30,Riverside,Desk Accessories,22,15,445.26,No
+PP-70196,2026-03-31,Riverside,Desk Accessories,23,10,515.12,No
+PP-70125,2026-04-01,Lakeview,Desk Accessories,28,20,489.98,No
+PP-70173,2026-04-01,Online,Notebooks,16,15,126.60,No
+PP-70317,2026-04-01,Old Town,Notebooks,27,20,201.82,No
+PP-70739,2026-04-01,Riverside,Art Supplies,26,25,353.24,No
+PP-70199,2026-04-02,Riverside,Gift Wrap,31,25,156.58,No
+PP-70236,2026-04-02,Riverside,Pens & Markers,24,25,103.42,No
+PP-70754,2026-04-02,Online,Notebooks,13,0,111.00,No
+PP-70191,2026-04-03,Online,Art Supplies,19,0,351.41,No
+PP-70391,2026-04-03,Riverside,Desk Accessories,1,15,22.02,No
+PP-70642,2026-04-03,Lakeview,Desk Accessories,19,0,413.88,No
+PP-70659,2026-04-03,Riverside,Desk Accessories,27,15,536.12,No
+PP-70048,2026-04-04,Riverside,Gift Wrap,25,20,152.87,No
+PP-70231,2026-04-05,Old Town,Pens & Markers,20,0,127.83,No
+PP-70322,2026-04-05,Lakeview,Gift Wrap,10,15,64.35,No
+PP-70462,2026-04-05,Lakeview,Art Supplies,15,0,273.25,No
+PP-70730,2026-04-05,Riverside,Desk Accessories,19,0,414.11,No
+PP-70026,2026-04-06,Lakeview,Pens & Markers,27,15,140.56,No
+PP-70216,2026-04-07,Old Town,Gift Wrap,24,25,114.17,No
+PP-70703,2026-04-07,Old Town,Notebooks,25,25,168.94,No
+PP-70763,2026-04-07,Old Town,Notebooks,18,10,141.04,No
+PP-70403,2026-04-08,Old Town,Desk Accessories,30,10,621.19,No
+PP-70497,2026-04-08,Riverside,Pens & Markers,19,0,117.60,No
+PP-70753,2026-04-08,Online,Notebooks,11,0,97.09,No
+PP-70069,2026-04-09,Online,Gift Wrap,30,25,149.11,No
+PP-70160,2026-04-09,Riverside,Pens & Markers,14,0,81.60,No
+PP-70565,2026-04-09,Online,Desk Accessories,16,0,380.60,No
+PP-70718,2026-04-09,Online,Notebooks,37,25,234.96,No
+PP-70771,2026-04-10,Riverside,Gift Wrap,22,15,142.19,No
+PP-70796,2026-04-10,Riverside,Pens & Markers,45,25,188.01,No
+PP-70808,2026-04-10,Riverside,Pens & Markers,17,0,97.27,No
+PP-70845,2026-04-10,Riverside,Gift Wrap,19,15,124.04,No
+PP-70164,2026-04-11,Online,Art Supplies,18,0,335.62,No
+PP-70263,2026-04-11,Lakeview,Notebooks,24,15,191.28,Yes
+PP-70562,2026-04-11,Lakeview,Art Supplies,12,0,217.41,No
+PP-70806,2026-04-12,Old Town,Notebooks,18,10,160.22,No
+PP-70840,2026-04-12,Online,Pens & Markers,20,20,97.67,No
+PP-70893,2026-04-13,Online,Art Supplies,33,20,459.12,No
+PP-70006,2026-04-14,Old Town,Pens & Markers,14,5,81.66,No
+PP-70430,2026-04-14,Old Town,Notebooks,8,0,72.80,No
+PP-70704,2026-04-14,Lakeview,Desk Accessories,31,25,597.44,No
+PP-70803,2026-04-14,Old Town,Desk Accessories,25,25,469.14,No
+PP-70162,2026-04-15,Riverside,Notebooks,19,20,125.01,No
+PP-70507,2026-04-15,Lakeview,Art Supplies,20,0,365.97,No
+PP-70878,2026-04-15,Lakeview,Notebooks,26,10,198.98,No
+PP-70008,2026-04-16,Lakeview,Desk Accessories,11,0,251.92,No
+PP-70239,2026-04-16,Lakeview,Pens & Markers,12,20,62.79,No
+PP-70305,2026-04-16,Online,Gift Wrap,17,5,107.55,No
+PP-70078,2026-04-18,Online,Gift Wrap,30,20,155.97,No
+PP-70194,2026-04-18,Old Town,Gift Wrap,15,0,102.79,No
+PP-70469,2026-04-18,Lakeview,Notebooks,15,15,111.78,No
+PP-70735,2026-04-18,Online,Desk Accessories,19,10,402.66,No
+PP-70142,2026-04-19,Online,Desk Accessories,15,25,270.25,No
+PP-70326,2026-04-19,Lakeview,Desk Accessories,14,0,342.64,No
+PP-70359,2026-04-19,Lakeview,Pens & Markers,14,10,70.74,No
+PP-70708,2026-04-19,Lakeview,Desk Accessories,5,0,124.50,No
+PP-70770,2026-04-20,Riverside,Notebooks,10,5,80.18,No
+PP-70833,2026-04-20,Riverside,Pens & Markers,21,20,95.62,No
+PP-70201,2026-04-21,Riverside,Notebooks,10,0,91.55,No
+PP-70017,2026-04-22,Online,Pens & Markers,20,10,103.19,No
+PP-70407,2026-04-22,Old Town,Desk Accessories,12,0,266.83,No
+PP-70896,2026-04-22,Old Town,Desk Accessories,19,20,389.03,No
+PP-70435,2026-04-23,Online,Notebooks,15,0,145.07,No
+PP-70627,2026-04-23,Online,Notebooks,6,0,50.20,No
+PP-70215,2026-04-24,Online,Desk Accessories,13,0,331.73,No
+PP-70189,2026-04-26,Lakeview,Art Supplies,12,0,187.14,No
+PP-70466,2026-04-26,Online,Notebooks,20,10,152.36,No
+PP-70582,2026-04-26,Riverside,Art Supplies,18,0,305.26,No
+PP-70793,2026-04-26,Online,Pens & Markers,15,10,75.59,No
+PP-70807,2026-04-26,Online,Pens & Markers,15,5,90.17,No
+PP-70256,2026-04-27,Riverside,Art Supplies,11,5,167.77,No
+PP-70204,2026-04-28,Old Town,Pens & Markers,18,5,110.45,No
+PP-70309,2026-04-28,Old Town,Art Supplies,35,20,489.48,No
+PP-70580,2026-04-28,Riverside,Art Supplies,16,5,271.43,No
+PP-70740,2026-04-28,Riverside,Gift Wrap,17,0,129.62,No
+PP-70755,2026-04-28,Online,Desk Accessories,16,0,366.06,No
+PP-70037,2026-04-29,Online,Gift Wrap,18,0,128.33,No
+PP-70151,2026-04-29,Lakeview,Desk Accessories,14,0,355.70,No
+PP-70335,2026-04-29,Lakeview,Desk Accessories,17,20,352.73,No
+PP-70897,2026-04-29,Lakeview,Art Supplies,11,0,201.28,No
+PP-70369,2026-04-30,Old Town,Pens & Markers,7,0,39.35,No
+PP-70499,2026-04-30,Old Town,Notebooks,20,25,122.47,No
+PP-70089,2026-05-01,Old Town,Art Supplies,24,20,324.78,No
+PP-70705,2026-05-01,Online,Gift Wrap,14,0,88.42,No
+PP-70557,2026-05-02,Online,Art Supplies,21,20,288.18,No
+PP-70269,2026-05-03,Old Town,Art Supplies,14,10,195.47,Yes
+PP-70246,2026-05-04,Online,Notebooks,11,10,89.59,No
+PP-70680,2026-05-04,Old Town,Pens & Markers,26,20,130.83,No
+PP-70354,2026-05-05,Old Town,Art Supplies,21,0,369.38,No
+PP-70314,2026-05-06,Riverside,Notebooks,17,5,137.27,No
+PP-70566,2026-05-06,Old Town,Desk Accessories,24,15,464.13,No
+PP-70701,2026-05-06,Online,Notebooks,21,5,185.20,No
+PP-70234,2026-05-07,Online,Notebooks,20,15,147.06,No
+PP-70746,2026-05-07,Online,Gift Wrap,13,5,80.12,No
+PP-70869,2026-05-07,Old Town,Notebooks,18,0,174.93,No
+PP-70310,2026-05-08,Lakeview,Gift Wrap,22,10,141.78,No
+PP-70053,2026-05-09,Online,Notebooks,19,0,184.04,No
+PP-70336,2026-05-09,Online,Gift Wrap,32,25,161.88,No
+PP-70521,2026-05-09,Lakeview,Gift Wrap,17,5,123.54,No
+PP-70625,2026-05-09,Riverside,Gift Wrap,23,10,137.15,Yes
+PP-70074,2026-05-10,Online,Art Supplies,11,0,205.13,No
+PP-70350,2026-05-10,Lakeview,Desk Accessories,27,25,463.83,Yes
+PP-70569,2026-05-10,Online,Art Supplies,14,0,257.10,No
+PP-70758,2026-05-10,Lakeview,Pens & Markers,20,10,111.37,No
+PP-70088,2026-05-11,Riverside,Gift Wrap,18,20,110.49,No
+PP-70257,2026-05-11,Riverside,Pens & Markers,15,0,90.87,No
+PP-70854,2026-05-11,Lakeview,Gift Wrap,14,5,97.88,No
+PP-70877,2026-05-11,Riverside,Gift Wrap,16,15,87.96,No
+PP-70208,2026-05-12,Online,Art Supplies,23,15,328.93,No
+PP-70637,2026-05-12,Riverside,Desk Accessories,15,0,392.47,Yes
+PP-70885,2026-05-12,Online,Art Supplies,22,15,348.29,No
+PP-70202,2026-05-13,Riverside,Pens & Markers,14,20,61.74,No
+PP-70212,2026-05-13,Riverside,Desk Accessories,16,10,376.77,No
+PP-70747,2026-05-13,Lakeview,Desk Accessories,6,0,155.85,No
+PP-70498,2026-05-14,Lakeview,Notebooks,18,0,155.68,No
+PP-70130,2026-05-15,Riverside,Art Supplies,14,5,218.30,No
+PP-70272,2026-05-15,Lakeview,Pens & Markers,16,0,102.14,No
+PP-70464,2026-05-15,Online,Art Supplies,15,5,261.99,No
+PP-70491,2026-05-15,Riverside,Pens & Markers,17,10,82.79,No
+PP-70541,2026-05-15,Old Town,Notebooks,18,0,171.39,No
+PP-70792,2026-05-15,Old Town,Art Supplies,8,0,125.26,No
+PP-70795,2026-05-16,Old Town,Pens & Markers,14,0,80.77,No
+PP-70847,2026-05-17,Old Town,Pens & Markers,28,15,138.73,No
+PP-70115,2026-05-18,Old Town,Pens & Markers,13,10,68.13,No
+PP-70345,2026-05-18,Lakeview,Pens & Markers,14,15,71.57,No
+PP-70426,2026-05-18,Online,Notebooks,14,0,127.37,No
+PP-70647,2026-05-18,Riverside,Gift Wrap,16,0,119.62,Yes
+PP-70313,2026-05-19,Lakeview,Notebooks,24,20,180.43,No
+PP-70268,2026-05-20,Riverside,Art Supplies,10,0,160.75,No
+PP-70068,2026-05-22,Lakeview,Desk Accessories,14,0,305.89,Yes
+PP-70490,2026-05-22,Lakeview,Art Supplies,24,20,350.90,No
+PP-70131,2026-05-25,Online,Pens & Markers,12,0,67.38,No
+PP-70411,2026-05-25,Online,Desk Accessories,31,25,585.08,No
+PP-70500,2026-05-25,Online,Notebooks,11,0,98.50,No
+PP-70045,2026-05-26,Lakeview,Pens & Markers,17,0,93.53,No
+PP-70059,2026-05-26,Old Town,Gift Wrap,22,5,146.74,No
+PP-70117,2026-05-26,Lakeview,Desk Accessories,21,20,400.93,No
+PP-70441,2026-05-26,Riverside,Art Supplies,6,5,87.64,No
+PP-70454,2026-05-27,Online,Notebooks,23,20,154.05,No
+PP-70743,2026-05-27,Riverside,Notebooks,12,0,97.44,No
+PP-70783,2026-05-27,Old Town,Art Supplies,9,0,149.20,Yes
+PP-70298,2026-05-28,Old Town,Gift Wrap,15,5,97.66,No
+PP-70568,2026-05-28,Lakeview,Art Supplies,13,5,202.33,No
+PP-70574,2026-05-28,Online,Gift Wrap,17,0,122.73,No
+PP-70871,2026-05-28,Old Town,Desk Accessories,13,5,286.88,No
+PP-70891,2026-05-29,Lakeview,Art Supplies,23,5,335.40,Yes
+PP-70182,2026-05-30,Online,Pens & Markers,26,5,142.61,No
+PP-70258,2026-05-30,Online,Gift Wrap,18,5,124.35,No
+PP-70766,2026-05-30,Online,Art Supplies,17,0,294.45,No
+PP-70101,2026-05-31,Lakeview,Gift Wrap,9,0,59.91,No
+PP-70134,2026-05-31,Online,Pens & Markers,17,0,106.33,No
+PP-70148,2026-05-31,Online,Desk Accessories,18,25,304.95,No
+PP-70323,2026-05-31,Lakeview,Gift Wrap,18,15,110.76,No
+PP-70291,2026-06-01,Online,Art Supplies,9,10,134.04,No
+PP-70363,2026-06-01,Online,Art Supplies,33,15,517.91,No
+PP-70686,2026-06-01,Online,Desk Accessories,1,0,23.38,No
+PP-70024,2026-06-02,Old Town,Gift Wrap,18,10,103.01,No
+PP-70340,2026-06-02,Old Town,Gift Wrap,11,20,62.36,No
+PP-70450,2026-06-02,Online,Desk Accessories,8,5,167.48,No
+PP-70483,2026-06-02,Riverside,Gift Wrap,10,0,70.57,No
+PP-70527,2026-06-02,Online,Art Supplies,13,0,206.15,No
+PP-70578,2026-06-02,Online,Notebooks,13,20,86.64,No
+PP-70371,2026-06-03,Riverside,Gift Wrap,17,5,101.94,Yes
+PP-70503,2026-06-03,Online,Pens & Markers,10,0,56.62,No
+PP-70279,2026-06-04,Old Town,Pens & Markers,16,0,99.45,No
+PP-70673,2026-06-04,Online,Desk Accessories,21,20,394.32,No
+PP-70752,2026-06-04,Riverside,Pens & Markers,22,25,103.57,No
+PP-70304,2026-06-05,Old Town,Pens & Markers,9,0,56.21,Yes
+PP-70629,2026-06-05,Online,Notebooks,14,15,105.75,No
+PP-70777,2026-06-06,Old Town,Notebooks,15,0,137.26,No
+PP-70409,2026-06-07,Old Town,Desk Accessories,15,0,390.46,No
+PP-70361,2026-06-08,Lakeview,Desk Accessories,23,5,565.05,No
+PP-70603,2026-06-08,Online,Art Supplies,9,5,143.65,No
+PP-70280,2026-06-09,Riverside,Notebooks,11,0,105.11,No
+PP-70311,2026-06-09,Riverside,Gift Wrap,28,25,153.77,No
+PP-70548,2026-06-09,Old Town,Notebooks,28,20,186.30,No
+PP-70244,2026-06-10,Riverside,Art Supplies,14,10,224.97,No
+PP-70484,2026-06-10,Online,Notebooks,19,10,143.03,No
+PP-70514,2026-06-10,Online,Gift Wrap,16,15,96.60,No
+PP-70519,2026-06-10,Lakeview,Desk Accessories,21,0,549.21,No
+PP-70551,2026-06-10,Lakeview,Notebooks,18,10,156.75,No
+PP-70124,2026-06-11,Riverside,Notebooks,17,15,138.91,No
+PP-70149,2026-06-12,Lakeview,Notebooks,17,25,116.87,No
+PP-70535,2026-06-12,Old Town,Notebooks,12,20,82.97,No
+PP-70794,2026-06-12,Online,Desk Accessories,13,0,300.61,No
+PP-70405,2026-06-13,Online,Notebooks,19,15,151.15,No
+PP-70170,2026-06-14,Riverside,Desk Accessories,13,10,288.31,No
+PP-70207,2026-06-14,Lakeview,Pens & Markers,24,25,106.59,No
+PP-70749,2026-06-15,Old Town,Art Supplies,11,0,195.15,No
+PP-70838,2026-06-15,Old Town,Gift Wrap,20,15,129.75,No
+PP-70900,2026-06-15,Online,Desk Accessories,14,10,282.90,No
+PP-70084,2026-06-16,Old Town,Pens & Markers,26,10,129.19,No
+PP-70277,2026-06-16,Online,Gift Wrap,19,0,121.43,No
+PP-70163,2026-06-17,Online,Pens & Markers,21,0,119.52,No
+PP-70172,2026-06-17,Lakeview,Art Supplies,17,10,258.13,No
+PP-70451,2026-06-17,Lakeview,Notebooks,20,15,139.70,No
+PP-70872,2026-06-17,Online,Pens & Markers,16,0,104.74,No
+PP-70152,2026-06-18,Old Town,Art Supplies,16,5,241.25,No
+PP-70482,2026-06-18,Online,Gift Wrap,15,5,102.78,No
+PP-70168,2026-06-19,Old Town,Desk Accessories,17,0,403.85,No
+PP-70801,2026-06-19,Riverside,Gift Wrap,21,20,126.26,No
+PP-70440,2026-06-20,Lakeview,Pens & Markers,12,0,74.96,No
+PP-70802,2026-06-20,Online,Gift Wrap,14,10,80.66,No
+PP-70619,2026-06-21,Old Town,Gift Wrap,11,0,71.92,No
+PP-70810,2026-06-21,Online,Art Supplies,15,0,278.04,No
+PP-70292,2026-06-22,Online,Art Supplies,22,0,375.87,No
+PP-70385,2026-06-22,Online,Desk Accessories,14,10,314.46,No
+PP-70844,2026-06-22,Old Town,Gift Wrap,17,0,111.43,No
+PP-70255,2026-06-23,Online,Notebooks,17,5,133.46,No
+PP-70378,2026-06-23,Online,Gift Wrap,27,10,168.85,No
+PP-70517,2026-06-23,Riverside,Desk Accessories,21,0,537.22,No
+PP-70209,2026-06-24,Lakeview,Pens & Markers,22,25,100.84,No
+PP-70459,2026-06-24,Riverside,Desk Accessories,20,15,439.53,No
+PP-70110,2026-06-25,Riverside,Art Supplies,20,15,312.58,No
+PP-70273,2026-06-25,Riverside,Gift Wrap,17,20,104.35,No
+PP-70465,2026-06-25,Riverside,Art Supplies,16,10,262.66,No
+PP-70598,2026-06-25,Online,Notebooks,9,0,75.36,No
+PP-70306,2026-06-26,Old Town,Desk Accessories,14,15,266.86,No
+PP-70508,2026-06-26,Online,Notebooks,19,25,121.95,No
+PP-70538,2026-06-26,Online,Desk Accessories,14,20,287.83,Yes
+PP-70645,2026-06-26,Online,Desk Accessories,17,0,426.40,Yes
+PP-70002,2026-06-27,Lakeview,Pens & Markers,23,25,109.73,No
+PP-70376,2026-06-27,Lakeview,Pens & Markers,17,10,84.56,No
+PP-70449,2026-06-27,Riverside,Pens & Markers,20,20,92.94,No
+PP-70477,2026-06-27,Old Town,Gift Wrap,13,25,72.22,No
+PP-70525,2026-06-27,Online,Notebooks,22,0,191.60,No
+PP-70667,2026-06-27,Riverside,Pens & Markers,6,0,39.01,No
+PP-70851,2026-06-27,Online,Art Supplies,17,10,280.30,No
+PP-70109,2026-06-28,Old Town,Notebooks,21,20,166.12,No
+PP-70377,2026-06-29,Old Town,Desk Accessories,18,25,348.02,No
+PP-70715,2026-06-29,Riverside,Desk Accessories,22,15,426.12,No
+PP-70774,2026-06-29,Online,Notebooks,15,0,134.10,No
+PP-70856,2026-06-29,Online,Desk Accessories,22,10,451.82,No
+PP-70104,2026-06-30,Online,Pens & Markers,18,0,108.27,No
+PP-70318,2026-07-01,Online,Notebooks,20,10,147.21,No
+PP-70474,2026-07-01,Old Town,Desk Accessories,19,5,470.32,No
+PP-70650,2026-07-01,Riverside,Desk Accessories,19,0,449.87,No
+PP-70073,2026-07-02,Lakeview,Gift Wrap,18,0,133.13,Yes
+PP-70599,2026-07-02,Lakeview,Notebooks,16,0,148.59,No
+PP-70839,2026-07-02,Online,Desk Accessories,20,20,378.65,No
+PP-70576,2026-07-03,Lakeview,Gift Wrap,13,0,88.55,No
+PP-70621,2026-07-03,Online,Notebooks,19,5,161.72,No
+PP-70826,2026-07-03,Old Town,Art Supplies,17,10,262.67,No
+PP-70367,2026-07-04,Lakeview,Art Supplies,19,0,298.69,No
+PP-70727,2026-07-05,Online,Notebooks,15,10,111.46,No
+PP-70285,2026-07-06,Online,Desk Accessories,17,0,390.54,No
+PP-70415,2026-07-06,Old Town,Art Supplies,15,0,255.59,No
+PP-70658,2026-07-06,Riverside,Art Supplies,10,0,159.46,No
+PP-70230,2026-07-07,Riverside,Notebooks,10,0,93.85,No
+PP-70096,2026-07-08,Riverside,Pens & Markers,27,15,132.55,No
+PP-70300,2026-07-08,Lakeview,Notebooks,20,10,168.26,No
+PP-70488,2026-07-08,Riverside,Desk Accessories,16,5,378.35,No
+PP-70595,2026-07-10,Lakeview,Pens & Markers,15,10,88.07,No
+PP-70473,2026-07-11,Riverside,Art Supplies,14,5,239.21,No
+PP-70697,2026-07-11,Riverside,Desk Accessories,12,0,273.61,No
+PP-70389,2026-07-12,Riverside,Pens & Markers,18,0,109.70,No
+PP-70419,2026-07-12,Lakeview,Art Supplies,18,15,278.88,No
+PP-70550,2026-07-12,Riverside,Gift Wrap,13,25,63.15,No
+PP-70094,2026-07-13,Riverside,Gift Wrap,20,25,101.56,No
+PP-70341,2026-07-13,Riverside,Gift Wrap,10,0,76.19,No
+PP-70118,2026-07-14,Riverside,Art Supplies,14,0,239.92,No
+PP-70198,2026-07-14,Old Town,Gift Wrap,14,0,92.91,No
+PP-70265,2026-07-14,Online,Gift Wrap,15,0,107.14,No
+PP-70259,2026-07-15,Old Town,Art Supplies,9,0,167.88,No
+PP-70789,2026-07-15,Riverside,Gift Wrap,19,0,122.61,No
+PP-70222,2026-07-16,Online,Gift Wrap,22,20,131.89,Yes
+PP-70237,2026-07-16,Old Town,Desk Accessories,9,0,200.86,No
+PP-70057,2026-07-17,Lakeview,Desk Accessories,18,25,304.15,No
+PP-70090,2026-07-17,Lakeview,Desk Accessories,10,0,258.63,No
+PP-70481,2026-07-17,Riverside,Gift Wrap,19,10,129.84,No
+PP-70862,2026-07-17,Lakeview,Gift Wrap,13,0,86.06,No
+PP-70138,2026-07-18,Riverside,Gift Wrap,19,25,93.69,No
+PP-70750,2026-07-18,Online,Desk Accessories,16,15,308.88,No
+PP-70788,2026-07-18,Old Town,Art Supplies,30,25,399.65,No
+PP-70080,2026-07-19,Online,Art Supplies,18,0,309.17,No
+PP-70624,2026-07-19,Old Town,Notebooks,21,10,183.82,No
+PP-70683,2026-07-19,Old Town,Desk Accessories,18,10,375.25,No
+PP-70855,2026-07-19,Lakeview,Desk Accessories,32,25,524.58,No
+PP-70875,2026-07-19,Online,Pens & Markers,26,15,144.75,No
+PP-70066,2026-07-20,Online,Desk Accessories,18,15,393.35,No
+PP-70573,2026-07-20,Online,Gift Wrap,15,0,106.29,No
+PP-70602,2026-07-20,Old Town,Art Supplies,16,5,256.22,No
+PP-70095,2026-07-21,Old Town,Desk Accessories,28,25,525.54,No
+PP-70133,2026-07-21,Lakeview,Gift Wrap,15,0,95.41,No
+PP-70158,2026-07-21,Old Town,Art Supplies,21,15,294.13,No
+PP-70467,2026-07-21,Online,Art Supplies,20,10,319.70,No
+PP-70140,2026-07-22,Old Town,Desk Accessories,11,0,285.08,Yes
+PP-70543,2026-07-22,Online,Desk Accessories,23,10,540.88,No
+PP-70556,2026-07-22,Riverside,Gift Wrap,15,5,97.87,No
+PP-70782,2026-07-22,Online,Notebooks,18,5,152.95,No
+PP-70102,2026-07-23,Online,Art Supplies,16,20,216.46,No
+PP-70355,2026-07-23,Riverside,Art Supplies,18,25,216.59,No
+PP-70223,2026-07-24,Online,Pens & Markers,9,0,50.68,No
+PP-70286,2026-07-24,Lakeview,Gift Wrap,25,15,154.28,No
+PP-70463,2026-07-24,Riverside,Gift Wrap,16,0,108.62,No
+PP-70734,2026-07-24,Riverside,Desk Accessories,34,20,709.99,No
+PP-70829,2026-07-24,Riverside,Notebooks,14,0,128.88,Yes
+PP-70065,2026-07-25,Old Town,Art Supplies,19,10,315.72,No
+PP-70610,2026-07-25,Old Town,Art Supplies,23,10,327.99,No
+PP-70641,2026-07-25,Online,Notebooks,18,5,145.89,No
+PP-70765,2026-07-25,Riverside,Desk Accessories,28,25,474.39,No
+PP-70241,2026-07-26,Lakeview,Desk Accessories,14,5,291.39,No
+PP-70643,2026-07-26,Online,Notebooks,15,20,117.55,No
+PP-70034,2026-07-27,Lakeview,Notebooks,12,0,108.52,Yes
+PP-70486,2026-07-27,Riverside,Art Supplies,13,0,234.72,No
+PP-70332,2026-07-28,Lakeview,Gift Wrap,13,20,70.16,No
+PP-70267,2026-07-29,Lakeview,Desk Accessories,16,20,305.48,No
+PP-70320,2026-07-29,Riverside,Notebooks,11,0,101.06,No
+PP-70762,2026-07-29,Lakeview,Pens & Markers,22,20,100.32,No
+PP-70828,2026-07-29,Riverside,Gift Wrap,19,0,141.28,No
+PP-70669,2026-07-31,Riverside,Notebooks,17,0,144.77,No
+PP-70841,2026-07-31,Riverside,Gift Wrap,12,0,87.01,No
+PP-70664,2026-08-01,Online,Desk Accessories,28,0,614.84,No
+PP-70423,2026-08-02,Old Town,Desk Accessories,23,20,405.96,No
+PP-70214,2026-08-03,Riverside,Pens & Markers,35,20,152.81,No
+PP-70368,2026-08-03,Riverside,Notebooks,36,0,296.54,No
+PP-70018,2026-08-04,Old Town,Gift Wrap,31,25,155.90,No
+PP-70252,2026-08-04,Online,Desk Accessories,28,0,660.85,No
+PP-70316,2026-08-04,Lakeview,Notebooks,19,0,176.71,No
+PP-70358,2026-08-04,Old Town,Desk Accessories,35,25,630.60,No
+PP-70695,2026-08-04,Riverside,Desk Accessories,29,0,760.97,No
+PP-70015,2026-08-05,Lakeview,Pens & Markers,27,10,153.79,No
+PP-70542,2026-08-05,Riverside,Notebooks,31,0,258.78,No
+PP-70809,2026-08-05,Online,Gift Wrap,23,0,160.93,No
+PP-70153,2026-08-06,Old Town,Art Supplies,20,0,331.50,No
+PP-70271,2026-08-06,Online,Gift Wrap,31,0,210.21,No
+PP-70814,2026-08-06,Online,Art Supplies,14,0,215.46,No
+PP-70404,2026-08-07,Online,Gift Wrap,30,10,203.94,No
+PP-70264,2026-08-08,Old Town,Pens & Markers,24,20,107.62,No
+PP-70560,2026-08-08,Online,Desk Accessories,19,0,478.96,No
+PP-70630,2026-08-08,Old Town,Notebooks,35,20,249.03,No
+PP-70587,2026-08-10,Old Town,Art Supplies,44,10,625.84,No
+PP-70615,2026-08-10,Online,Art Supplies,52,25,709.43,No
+PP-70677,2026-08-10,Old Town,Gift Wrap,19,0,132.97,No
+PP-70710,2026-08-10,Old Town,Art Supplies,31,25,376.82,No
+PP-70791,2026-08-10,Lakeview,Art Supplies,20,10,329.93,Yes
+PP-70303,2026-08-11,Online,Art Supplies,33,20,404.21,No
+PP-70370,2026-08-11,Riverside,Art Supplies,29,10,419.48,No
+PP-70495,2026-08-11,Riverside,Art Supplies,26,0,451.23,No
+PP-70554,2026-08-11,Online,Notebooks,26,20,173.65,No
+PP-70685,2026-08-11,Online,Gift Wrap,23,0,149.95,Yes
+PP-70728,2026-08-11,Riverside,Desk Accessories,38,10,820.43,No
+PP-70456,2026-08-12,Riverside,Desk Accessories,27,5,598.76,No
+PP-70640,2026-08-12,Old Town,Desk Accessories,45,25,801.29,No
+PP-70693,2026-08-12,Online,Desk Accessories,32,0,756.74,No
+PP-70290,2026-08-13,Old Town,Art Supplies,16,10,248.83,No
+PP-70154,2026-08-14,Online,Pens & Markers,22,0,123.87,No
+PP-70427,2026-08-14,Old Town,Desk Accessories,47,15,903.98,No
+PP-70297,2026-08-15,Lakeview,Pens & Markers,34,25,156.12,Yes
+PP-70312,2026-08-15,Riverside,Art Supplies,24,0,375.36,No
+PP-70132,2026-08-16,Old Town,Pens & Markers,38,10,221.55,No
+PP-70225,2026-08-17,Online,Desk Accessories,43,15,942.07,No
+PP-70243,2026-08-17,Online,Notebooks,34,10,287.35,No
+PP-70337,2026-08-17,Riverside,Desk Accessories,23,0,505.59,Yes
+PP-70397,2026-08-17,Old Town,Pens & Markers,45,15,217.41,No
+PP-70434,2026-08-17,Online,Art Supplies,39,20,529.11,No
+PP-70022,2026-08-18,Lakeview,Pens & Markers,41,25,185.91,Yes
+PP-70585,2026-08-18,Lakeview,Desk Accessories,30,0,675.05,Yes
+PP-70682,2026-08-18,Online,Notebooks,25,15,200.32,No
+PP-70835,2026-08-18,Riverside,Desk Accessories,34,20,640.43,No
+PP-70091,2026-08-19,Old Town,Notebooks,39,20,306.71,No
+PP-70552,2026-08-19,Online,Notebooks,32,15,258.46,No
+PP-70555,2026-08-19,Riverside,Pens & Markers,24,0,148.23,Yes
+PP-70581,2026-08-19,Lakeview,Notebooks,20,5,169.45,No
+PP-70751,2026-08-19,Lakeview,Pens & Markers,57,25,249.62,No
+PP-70756,2026-08-19,Old Town,Desk Accessories,41,25,702.88,No
+PP-70156,2026-08-20,Online,Gift Wrap,18,0,119.86,No
+PP-70422,2026-08-20,Lakeview,Gift Wrap,24,0,164.06,Yes
+PP-70759,2026-08-20,Online,Desk Accessories,24,0,557.75,No
+PP-70248,2026-08-21,Lakeview,Desk Accessories,31,0,776.66,Yes
+PP-70333,2026-08-21,Old Town,Desk Accessories,23,25,421.71,No
+PP-70362,2026-08-21,Online,Pens & Markers,53,25,235.82,No
+PP-70613,2026-08-21,Lakeview,Gift Wrap,26,0,164.09,No
+PP-70657,2026-08-21,Online,Desk Accessories,41,5,879.11,No
+PP-70858,2026-08-21,Lakeview,Desk Accessories,37,10,855.20,No
+PP-70205,2026-08-22,Online,Desk Accessories,36,25,705.28,No
+PP-70251,2026-08-22,Riverside,Desk Accessories,39,5,881.19,Yes
+PP-70275,2026-08-22,Online,Notebooks,13,10,107.16,No
+PP-70846,2026-08-23,Online,Art Supplies,29,0,520.56,No
+PP-70228,2026-08-24,Lakeview,Art Supplies,33,10,468.22,No
+PP-70436,2026-08-24,Online,Desk Accessories,43,10,1011.76,No
+PP-70741,2026-08-24,Lakeview,Pens & Markers,45,25,218.83,Yes
+PP-70790,2026-08-24,Lakeview,Art Supplies,32,25,424.31,No
+PP-70011,2026-08-25,Old Town,Gift Wrap,19,5,121.54,No
+PP-70227,2026-08-25,Online,Pens & Markers,32,5,183.34,No
+PP-70584,2026-08-25,Old Town,Gift Wrap,27,0,195.51,No
+PP-70607,2026-08-25,Riverside,Notebooks,35,20,261.19,No
+PP-70638,2026-08-26,Online,Art Supplies,25,20,344.36,No
+PP-70390,2026-08-27,Online,Art Supplies,51,20,710.43,No
+PP-70887,2026-08-28,Old Town,Desk Accessories,43,20,882.87,No
+PP-70097,2026-08-30,Lakeview,Notebooks,22,0,205.41,No
+PP-70282,2026-08-30,Old Town,Art Supplies,42,15,656.28,No
+PP-70649,2026-08-30,Old Town,Pens & Markers,23,5,119.73,No
+PP-70502,2026-08-31,Online,Notebooks,18,0,171.14,No
+PP-70179,2026-09-01,Old Town,Notebooks,25,0,241.28,No
+PP-70628,2026-09-02,Old Town,Gift Wrap,41,25,227.42,No
+PP-70458,2026-09-03,Old Town,Desk Accessories,14,20,260.86,No
+PP-70235,2026-09-04,Online,Art Supplies,18,0,290.44,No
+PP-70055,2026-09-05,Old Town,Notebooks,26,10,222.14,No
+PP-70413,2026-09-05,Online,Gift Wrap,20,15,111.63,No
+PP-70824,2026-09-05,Online,Pens & Markers,35,25,163.97,No
+PP-70865,2026-09-05,Online,Pens & Markers,22,5,123.36,No
+PP-70197,2026-09-06,Old Town,Pens & Markers,18,15,96.80,No
+PP-70302,2026-09-06,Lakeview,Notebooks,25,15,180.68,No
+PP-70654,2026-09-06,Old Town,Pens & Markers,17,0,109.83,No
+PP-70387,2026-09-07,Old Town,Pens & Markers,24,15,114.03,No
+PP-70874,2026-09-07,Online,Pens & Markers,21,0,132.02,No
+PP-70898,2026-09-07,Online,Art Supplies,24,10,349.95,No
+PP-70021,2026-09-08,Lakeview,Gift Wrap,9,0,66.66,No
+PP-70253,2026-09-08,Online,Gift Wrap,20,0,150.32,No
+PP-70544,2026-09-08,Online,Desk Accessories,19,0,440.30,No
+PP-70843,2026-09-08,Old Town,Desk Accessories,35,20,607.59,No
+PP-70687,2026-09-10,Online,Pens & Markers,15,0,93.28,Yes
+PP-70003,2026-09-11,Riverside,Art Supplies,31,20,434.61,No
+PP-70031,2026-09-11,Old Town,Notebooks,21,5,186.58,No
+PP-70061,2026-09-12,Online,Gift Wrap,19,0,137.59,No
+PP-70424,2026-09-12,Lakeview,Notebooks,20,5,175.42,Yes
+PP-70025,2026-09-13,Old Town,Gift Wrap,29,5,198.21,No
+PP-70330,2026-09-13,Online,Desk Accessories,17,0,384.22,No
+PP-70348,2026-09-14,Old Town,Pens & Markers,20,5,123.09,No
+PP-70522,2026-09-14,Old Town,Notebooks,17,15,138.19,No
+PP-70577,2026-09-15,Lakeview,Pens & Markers,16,0,91.98,No
+PP-70798,2026-09-15,Lakeview,Notebooks,37,25,260.59,No
+PP-70060,2026-09-16,Riverside,Gift Wrap,19,0,129.06,No
+PP-70161,2026-09-16,Riverside,Art Supplies,13,0,233.07,No
+PP-70372,2026-09-16,Online,Notebooks,23,25,169.79,No
+PP-70684,2026-09-16,Riverside,Notebooks,6,0,51.74,No
+PP-70812,2026-09-16,Online,Art Supplies,32,25,447.36,No
+PP-70589,2026-09-17,Lakeview,Notebooks,26,5,214.74,No
+PP-70623,2026-09-17,Riverside,Pens & Markers,23,0,139.49,No
+PP-70665,2026-09-17,Online,Gift Wrap,25,20,127.51,No
+PP-70041,2026-09-18,Online,Desk Accessories,19,5,420.93,No
+PP-70054,2026-09-18,Lakeview,Art Supplies,15,5,218.14,Yes
+PP-70087,2026-09-18,Lakeview,Desk Accessories,23,0,567.27,No
+PP-70169,2026-09-18,Online,Gift Wrap,29,10,184.59,No
+PP-70890,2026-09-18,Old Town,Gift Wrap,26,15,141.99,No
+PP-70072,2026-09-19,Old Town,Notebooks,26,10,207.71,Yes
+PP-70528,2026-09-19,Online,Desk Accessories,19,5,417.47,No
+PP-70868,2026-09-19,Old Town,Notebooks,19,15,139.57,No
+PP-70444,2026-09-20,Online,Desk Accessories,24,10,500.90,No
+PP-70702,2026-09-21,Lakeview,Notebooks,16,20,108.75,No
+PP-70040,2026-09-22,Online,Notebooks,21,5,191.84,No
+PP-70563,2026-09-22,Lakeview,Pens & Markers,21,15,111.15,No
+PP-70399,2026-09-23,Online,Desk Accessories,17,0,377.10,No
+PP-70013,2026-09-24,Old Town,Notebooks,33,25,233.59,No
+PP-70343,2026-09-24,Online,Art Supplies,25,5,372.22,No
+PP-70494,2026-09-24,Old Town,Art Supplies,39,25,473.92,No
+PP-70250,2026-09-25,Online,Desk Accessories,23,10,537.27,No
+PP-70594,2026-09-25,Online,Notebooks,17,5,155.12,No
+PP-70457,2026-09-27,Old Town,Art Supplies,22,10,337.31,No
+PP-70492,2026-09-27,Riverside,Pens & Markers,15,5,86.04,No
+PP-70666,2026-09-27,Online,Art Supplies,37,25,498.13,No
+PP-70293,2026-09-28,Lakeview,Notebooks,10,0,96.16,No
+PP-70830,2026-09-28,Old Town,Art Supplies,28,25,352.96,No
+PP-70882,2026-09-30,Old Town,Pens & Markers,10,0,60.00,No
+PP-70114,2026-10-01,Online,Gift Wrap,17,10,114.68,No
+PP-70307,2026-10-01,Online,Pens & Markers,35,15,178.41,No
+PP-70815,2026-10-01,Online,Gift Wrap,20,10,114.19,No
+PP-70394,2026-10-03,Lakeview,Gift Wrap,19,0,138.65,Yes
+PP-70493,2026-10-03,Online,Pens & Markers,20,20,87.66,No
+PP-70736,2026-10-03,Riverside,Desk Accessories,10,0,237.34,Yes
+PP-70165,2026-10-04,Old Town,Art Supplies,34,15,464.79,No
+PP-70531,2026-10-04,Riverside,Pens & Markers,23,20,103.84,No
+PP-70817,2026-10-04,Old Town,Notebooks,11,20,80.71,No
+PP-70076,2026-10-05,Riverside,Gift Wrap,11,5,67.33,No
+PP-70379,2026-10-05,Online,Gift Wrap,15,5,94.25,No
+PP-70842,2026-10-05,Riverside,Notebooks,22,25,162.50,No
+PP-70082,2026-10-06,Riverside,Notebooks,11,5,92.94,No
+PP-70155,2026-10-06,Riverside,Art Supplies,19,15,252.75,No
+PP-70510,2026-10-06,Old Town,Pens & Markers,27,25,128.05,Yes
+PP-70143,2026-10-07,Old Town,Gift Wrap,13,5,78.42,No
+PP-70470,2026-10-07,Lakeview,Notebooks,16,5,128.99,No
+PP-70620,2026-10-07,Online,Notebooks,15,10,123.55,No
+PP-70622,2026-10-07,Online,Gift Wrap,14,20,72.65,No
+PP-70081,2026-10-08,Lakeview,Notebooks,15,5,130.97,No
+PP-70141,2026-10-08,Riverside,Gift Wrap,14,5,93.82,No
+PP-70524,2026-10-08,Riverside,Notebooks,11,0,92.55,No
+PP-70889,2026-10-09,Old Town,Pens & Markers,22,15,111.18,No
+PP-70324,2026-10-10,Old Town,Pens & Markers,20,15,103.48,No
+PP-70816,2026-10-10,Riverside,Notebooks,8,0,74.10,No
+PP-70100,2026-10-11,Online,Desk Accessories,14,15,284.71,No
+PP-70116,2026-10-11,Lakeview,Desk Accessories,5,0,118.06,No
+PP-70145,2026-10-11,Lakeview,Pens & Markers,20,25,86.04,No
+PP-70029,2026-10-13,Riverside,Art Supplies,2,0,36.82,No
+PP-70867,2026-10-13,Online,Pens & Markers,18,10,94.50,No
+PP-70344,2026-10-14,Online,Notebooks,24,10,185.64,No
+PP-70832,2026-10-14,Online,Gift Wrap,25,20,126.29,No
+PP-70052,2026-10-15,Riverside,Gift Wrap,18,20,95.16,No
+PP-70849,2026-10-15,Lakeview,Gift Wrap,17,15,98.04,No
+PP-70353,2026-10-16,Riverside,Art Supplies,18,10,281.18,No
+PP-70135,2026-10-17,Lakeview,Pens & Markers,18,0,118.64,No
+PP-70294,2026-10-17,Old Town,Gift Wrap,17,5,110.56,No
+PP-70329,2026-10-17,Online,Notebooks,22,15,154.01,No
+PP-70480,2026-10-17,Riverside,Gift Wrap,16,0,121.83,No
+PP-70690,2026-10-17,Old Town,Pens & Markers,18,20,87.94,No
+PP-70553,2026-10-18,Riverside,Gift Wrap,18,0,122.82,No
+PP-70129,2026-10-19,Old Town,Pens & Markers,16,0,92.91,No
+PP-70010,2026-10-20,Riverside,Art Supplies,11,0,172.56,No
+PP-70283,2026-10-20,Riverside,Art Supplies,19,10,281.18,No
+PP-70445,2026-10-20,Online,Art Supplies,15,25,191.09,No
+PP-70478,2026-10-21,Online,Art Supplies,27,20,375.54,No
+PP-70721,2026-10-21,Lakeview,Art Supplies,10,0,183.04,No
+PP-70618,2026-10-22,Riverside,Notebooks,9,0,74.40,No
+PP-70384,2026-10-23,Lakeview,Gift Wrap,16,25,83.59,No
+PP-70386,2026-10-23,Online,Gift Wrap,12,0,86.19,No
+PP-70414,2026-10-23,Online,Desk Accessories,17,0,417.31,No
+PP-70056,2026-10-24,Online,Notebooks,31,25,209.61,No
+PP-70016,2026-10-25,Online,Notebooks,22,25,141.51,No
+PP-70572,2026-10-25,Online,Gift Wrap,16,5,101.07,No
+PP-70799,2026-10-25,Lakeview,Pens & Markers,19,0,118.03,No
+PP-70861,2026-10-25,Lakeview,Pens & Markers,10,0,58.85,No
+PP-70894,2026-10-25,Online,Notebooks,13,0,126.12,No
+PP-70698,2026-10-26,Lakeview,Pens & Markers,14,0,91.95,No
+PP-70373,2026-10-27,Online,Notebooks,12,0,116.13,Yes
+PP-70461,2026-10-27,Riverside,Notebooks,19,20,142.00,No
+PP-70266,2026-10-28,Online,Art Supplies,19,10,281.41,No
+PP-70523,2026-10-28,Online,Art Supplies,15,0,241.63,No
+PP-70530,2026-10-28,Lakeview,Desk Accessories,6,0,154.78,No
+PP-70009,2026-10-29,Old Town,Desk Accessories,19,0,411.45,No
+PP-70479,2026-10-29,Lakeview,Art Supplies,16,25,208.18,No
+PP-70662,2026-10-29,Old Town,Desk Accessories,21,25,385.70,No
+PP-70764,2026-10-29,Old Town,Art Supplies,16,5,236.43,No
+PP-70321,2026-10-30,Riverside,Pens & Markers,14,0,84.30,No
+PP-70221,2026-10-31,Online,Notebooks,20,15,164.40,No
+PP-70545,2026-10-31,Riverside,Art Supplies,11,0,202.56,No
+PP-70178,2026-11-01,Lakeview,Gift Wrap,17,0,110.12,No
+PP-70380,2026-11-01,Online,Notebooks,12,0,99.35,No
+PP-70672,2026-11-01,Online,Desk Accessories,24,15,458.82,No
+PP-70171,2026-11-02,Old Town,Notebooks,27,15,216.99,No
+PP-70558,2026-11-02,Online,Gift Wrap,15,0,108.43,No
+PP-70351,2026-11-03,Old Town,Notebooks,22,5,187.95,No
+PP-70532,2026-11-03,Online,Pens & Markers,12,0,76.78,No
+PP-70579,2026-11-03,Lakeview,Gift Wrap,16,15,99.95,No
+PP-70296,2026-11-04,Lakeview,Gift Wrap,19,10,108.40,No
+PP-70505,2026-11-04,Online,Pens & Markers,11,0,67.45,No
+PP-70417,2026-11-05,Riverside,Art Supplies,5,0,79.52,No
+PP-70229,2026-11-06,Lakeview,Desk Accessories,12,5,269.09,No
+PP-70260,2026-11-06,Old Town,Art Supplies,10,0,171.16,No
+PP-70146,2026-11-08,Old Town,Pens & Markers,22,10,129.38,No
+PP-70675,2026-11-08,Lakeview,Notebooks,11,25,74.07,No
+PP-70038,2026-11-09,Riverside,Gift Wrap,5,0,37.68,No
+PP-70331,2026-11-09,Lakeview,Notebooks,14,0,117.37,No
+PP-70425,2026-11-09,Online,Desk Accessories,16,15,310.84,No
+PP-70506,2026-11-09,Old Town,Art Supplies,9,0,143.29,No
+PP-70819,2026-11-09,Riverside,Pens & Markers,11,15,53.50,No
+PP-70476,2026-11-11,Online,Art Supplies,22,20,292.86,No
+PP-70049,2026-11-12,Online,Gift Wrap,32,20,183.56,No
+PP-70079,2026-11-12,Online,Art Supplies,13,10,212.29,No
+PP-70226,2026-11-12,Online,Pens & Markers,19,10,100.64,No
+PP-70356,2026-11-12,Online,Pens & Markers,9,20,43.38,No
+PP-70825,2026-11-12,Old Town,Gift Wrap,28,20,172.48,No
+PP-70864,2026-11-12,Online,Desk Accessories,17,20,298.28,No
+PP-70876,2026-11-13,Online,Pens & Markers,19,0,109.57,No
+PP-70274,2026-11-14,Online,Art Supplies,17,5,301.41,Yes
+PP-70536,2026-11-14,Lakeview,Gift Wrap,7,0,48.34,No
+PP-70883,2026-11-14,Lakeview,Art Supplies,18,5,263.85,No
+PP-70063,2026-11-15,Lakeview,Desk Accessories,23,25,405.36,No
+PP-70537,2026-11-15,Online,Desk Accessories,17,25,326.31,No
+PP-70093,2026-11-16,Online,Gift Wrap,24,5,156.11,No
+PP-70187,2026-11-16,Riverside,Notebooks,13,20,97.37,No
+PP-70319,2026-11-16,Lakeview,Gift Wrap,38,20,223.17,No
+PP-70044,2026-11-17,Old Town,Desk Accessories,12,15,250.32,No
+PP-70220,2026-11-17,Lakeview,Pens & Markers,10,0,56.97,Yes
+PP-70327,2026-11-17,Online,Pens & Markers,17,25,68.85,No
+PP-70487,2026-11-17,Online,Desk Accessories,21,0,530.98,No
+PP-70822,2026-11-18,Lakeview,Pens & Markers,18,10,97.53,No
+PP-70823,2026-11-19,Lakeview,Gift Wrap,15,5,99.76,No
+PP-70119,2026-11-20,Lakeview,Desk Accessories,12,0,299.42,No
+PP-70150,2026-11-20,Old Town,Notebooks,17,15,118.22,No
+PP-70219,2026-11-20,Online,Desk Accessories,19,25,315.23,No
+PP-70711,2026-11-20,Online,Art Supplies,13,0,213.31,No
+PP-70881,2026-11-20,Riverside,Notebooks,18,0,175.88,No
+PP-70276,2026-11-22,Old Town,Art Supplies,12,15,186.61,No
+PP-70511,2026-11-22,Online,Art Supplies,14,15,213.50,No
+PP-70860,2026-11-22,Old Town,Desk Accessories,18,15,383.41,No
+PP-70443,2026-11-23,Online,Art Supplies,13,0,224.48,No
+PP-70605,2026-11-24,Old Town,Pens & Markers,28,20,139.55,No
+PP-70646,2026-11-24,Online,Desk Accessories,21,15,417.88,No
+PP-70092,2026-11-25,Old Town,Notebooks,10,10,75.04,No
+PP-70287,2026-11-25,Old Town,Desk Accessories,30,15,555.14,No
+PP-70005,2026-11-26,Old Town,Pens & Markers,13,0,82.51,No
+PP-70240,2026-11-26,Riverside,Gift Wrap,19,10,128.35,No
+PP-70760,2026-11-27,Riverside,Desk Accessories,18,20,360.38,No
+PP-70174,2026-11-28,Online,Gift Wrap,16,10,105.91,No
+PP-70848,2026-11-28,Old Town,Desk Accessories,18,0,445.56,No
+PP-70233,2026-11-29,Lakeview,Gift Wrap,19,0,141.65,No
+PP-70656,2026-11-29,Online,Notebooks,23,25,145.83,No
+PP-70720,2026-11-29,Online,Gift Wrap,13,0,91.53,No
+PP-70834,2026-11-29,Old Town,Art Supplies,12,0,193.19,No
+PP-70732,2026-11-30,Online,Gift Wrap,14,10,91.63,No

@@ -1,0 +1,228 @@
+{
+ "as_of": "2026-11-30",
+ "findings": [
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5004",
+   "amount": "5569.75"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8015",
+   "amount": "204.44"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5024",
+   "amount": "4133.73"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8028",
+   "amount": "6271.04"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5031",
+   "amount": "7271.34"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5034",
+   "amount": "922.12"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5062",
+   "amount": "402.02"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5064",
+   "amount": "2195.06"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5067",
+   "amount": "4070.42"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8075",
+   "amount": "6429.68"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5078",
+   "amount": "2271.35"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5080",
+   "amount": "1569.72"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5086",
+   "amount": "4882.55"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5092",
+   "amount": "6382.05"
+  },
+  {
+   "finding": "Overpaid invoice",
+   "ref": "INV-5096",
+   "amount": "60.58"
+  },
+  {
+   "finding": "Overpaid invoice",
+   "ref": "INV-5099",
+   "amount": "285.32"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5107",
+   "amount": "1790.70"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5114",
+   "amount": "7726.08"
+  },
+  {
+   "finding": "Overpaid invoice",
+   "ref": "INV-5117",
+   "amount": "101.09"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5123",
+   "amount": "2336.11"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8124",
+   "amount": "7512.93"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5133",
+   "amount": "3729.00"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8132",
+   "amount": "1808.44"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5137",
+   "amount": "744.80"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5138",
+   "amount": "7456.02"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5142",
+   "amount": "5270.06"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8140",
+   "amount": "6637.04"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5145",
+   "amount": "9174.63"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5148",
+   "amount": "919.10"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5154",
+   "amount": "5437.93"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5159",
+   "amount": "5057.93"
+  },
+  {
+   "finding": "Payment with no matching invoice",
+   "ref": "P-8155",
+   "amount": "492.01"
+  },
+  {
+   "finding": "Payment with no matching invoice",
+   "ref": "P-8156",
+   "amount": "557.64"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "ref": "P-8012",
+   "amount": "5821.63"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "ref": "P-8121",
+   "amount": "3408.55"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "ref": "P-8122",
+   "amount": "8958.13"
+  },
+  {
+   "finding": "Bank amount differs",
+   "ref": "P-8040",
+   "amount": "-9.00"
+  },
+  {
+   "finding": "Bank amount differs",
+   "ref": "P-8143",
+   "amount": "-9.00"
+  },
+  {
+   "finding": "Bank amount differs",
+   "ref": "P-8146",
+   "amount": "27.00"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "ref": "P-8004",
+   "amount": "3713.17"
+  },
+  {
+   "finding": "Bank amount differs",
+   "ref": "P-8063",
+   "amount": "-9.00"
+  },
+  {
+   "finding": "Bank item not in the payment ledger",
+   "ref": "FEE-1031",
+   "amount": "25.00"
+  },
+  {
+   "finding": "Bank item not in the payment ledger",
+   "ref": "FEE-1130",
+   "amount": "41.50"
+  },
+  {
+   "finding": "Bank item not in the payment ledger",
+   "ref": "CHK-2207",
+   "amount": "612.40"
+  }
+ ],
+ "invoices": 160,
+ "payments": 156,
+ "bank": 155
+}

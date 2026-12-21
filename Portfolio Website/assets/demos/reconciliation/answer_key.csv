@@ -1,0 +1,45 @@
+finding,ref,amount
+Partly paid invoice,INV-5004,5569.75
+Duplicate payment,P-8015,204.44
+Unpaid invoice,INV-5024,4133.73
+Duplicate payment,P-8028,6271.04
+Unpaid invoice,INV-5031,7271.34
+Partly paid invoice,INV-5034,922.12
+Partly paid invoice,INV-5062,402.02
+Unpaid invoice,INV-5064,2195.06
+Partly paid invoice,INV-5067,4070.42
+Duplicate payment,P-8075,6429.68
+Unpaid invoice,INV-5078,2271.35
+Unpaid invoice,INV-5080,1569.72
+Unpaid invoice,INV-5086,4882.55
+Unpaid invoice,INV-5092,6382.05
+Overpaid invoice,INV-5096,60.58
+Overpaid invoice,INV-5099,285.32
+Partly paid invoice,INV-5107,1790.70
+Unpaid invoice,INV-5114,7726.08
+Overpaid invoice,INV-5117,101.09
+Partly paid invoice,INV-5123,2336.11
+Duplicate payment,P-8124,7512.93
+Unpaid invoice,INV-5133,3729.00
+Duplicate payment,P-8132,1808.44
+Partly paid invoice,INV-5137,744.80
+Unpaid invoice,INV-5138,7456.02
+Unpaid invoice,INV-5142,5270.06
+Duplicate payment,P-8140,6637.04
+Unpaid invoice,INV-5145,9174.63
+Partly paid invoice,INV-5148,919.10
+Unpaid invoice,INV-5154,5437.93
+Unpaid invoice,INV-5159,5057.93
+Payment with no matching invoice,P-8155,492.01
+Payment with no matching invoice,P-8156,557.64
+Payment not on the bank statement,P-8012,5821.63
+Payment not on the bank statement,P-8121,3408.55
+Payment not on the bank statement,P-8122,8958.13
+Bank amount differs,P-8040,-9.00
+Bank amount differs,P-8143,-9.00
+Bank amount differs,P-8146,27.00
+Payment not on the bank statement,P-8004,3713.17
+Bank amount differs,P-8063,-9.00
+Bank item not in the payment ledger,FEE-1031,25.00
+Bank item not in the payment ledger,FEE-1130,41.50
+Bank item not in the payment ledger,CHK-2207,612.40

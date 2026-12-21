@@ -1,0 +1,559 @@
+{
+ "documents": [
+  {
+   "file": "invoice_01.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Fairlight Paper Supply",
+    "invoice_number": "FPS-4100",
+    "invoice_date": "10/28/2026",
+    "due_date": "11/27/2026",
+    "po_number": "PO-7001",
+    "subtotal": "718.20",
+    "tax": "63.74",
+    "total": "781.94"
+   }
+  },
+  {
+   "file": "invoice_02.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Quarry Road Logistics",
+    "invoice_number": "QR4107",
+    "invoice_date": "10/20/2026",
+    "due_date": "11/19/2026",
+    "po_number": "PO-7002",
+    "subtotal": "2,255.00",
+    "tax": "200.13",
+    "total": "2,455.13"
+   }
+  },
+  {
+   "file": "invoice_03.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Mapleton Print Works",
+    "invoice_number": "4114",
+    "invoice_date": "10/10/2026",
+    "due_date": "11/09/2026",
+    "po_number": "PO-7003",
+    "subtotal": "965.75",
+    "tax": "85.71",
+    "total": "1,051.46"
+   }
+  },
+  {
+   "file": "invoice_04.pdf",
+   "type": "invoice",
+   "quality": "tilted scan",
+   "planted": "",
+   "fields": {
+    "vendor": "Bellweather Cleaning Services",
+    "invoice_number": "BW-2026-4121",
+    "invoice_date": "10/13/2026",
+    "due_date": "11/12/2026",
+    "po_number": "PO-7004",
+    "subtotal": "2,261.60",
+    "tax": "200.72",
+    "total": "2,462.32"
+   }
+  },
+  {
+   "file": "invoice_05.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Fairlight Paper Supply",
+    "invoice_number": "FPS-4128",
+    "invoice_date": "10/25/2026",
+    "due_date": "11/24/2026",
+    "po_number": "PO-7005",
+    "subtotal": "842.10",
+    "tax": "74.74",
+    "total": "916.84"
+   }
+  },
+  {
+   "file": "invoice_06.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "PO number missing",
+   "fields": {
+    "vendor": "Quarry Road Logistics",
+    "invoice_number": "QR4135",
+    "invoice_date": "11/22/2026",
+    "due_date": "12/22/2026",
+    "po_number": "",
+    "subtotal": "2,315.00",
+    "tax": "205.46",
+    "total": "2,520.46"
+   }
+  },
+  {
+   "file": "invoice_07.pdf",
+   "type": "invoice",
+   "quality": "tilted scan",
+   "planted": "",
+   "fields": {
+    "vendor": "Mapleton Print Works",
+    "invoice_number": "4142",
+    "invoice_date": "11/19/2026",
+    "due_date": "12/19/2026",
+    "po_number": "PO-7007",
+    "subtotal": "3,155.00",
+    "tax": "280.01",
+    "total": "3,435.01"
+   }
+  },
+  {
+   "file": "invoice_08.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Bellweather Cleaning Services",
+    "invoice_number": "BW-2026-4149",
+    "invoice_date": "11/07/2026",
+    "due_date": "12/07/2026",
+    "po_number": "PO-7008",
+    "subtotal": "2,860.00",
+    "tax": "253.82",
+    "total": "3,113.82"
+   }
+  },
+  {
+   "file": "invoice_09.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "Total does not equal subtotal + tax",
+   "fields": {
+    "vendor": "Fairlight Paper Supply",
+    "invoice_number": "FPS-4156",
+    "invoice_date": "10/27/2026",
+    "due_date": "11/26/2026",
+    "po_number": "PO-7009",
+    "subtotal": "681.50",
+    "tax": "60.48",
+    "total": "759.98"
+   }
+  },
+  {
+   "file": "invoice_10.pdf",
+   "type": "invoice",
+   "quality": "tilted scan",
+   "planted": "",
+   "fields": {
+    "vendor": "Quarry Road Logistics",
+    "invoice_number": "QR4163",
+    "invoice_date": "10/11/2026",
+    "due_date": "11/10/2026",
+    "po_number": "PO-7010",
+    "subtotal": "1,021.50",
+    "tax": "90.66",
+    "total": "1,112.16"
+   }
+  },
+  {
+   "file": "invoice_11.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Mapleton Print Works",
+    "invoice_number": "4170",
+    "invoice_date": "11/20/2026",
+    "due_date": "12/20/2026",
+    "po_number": "PO-7011",
+    "subtotal": "3,083.00",
+    "tax": "273.62",
+    "total": "3,356.62"
+   }
+  },
+  {
+   "file": "invoice_12.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "Due date missing",
+   "fields": {
+    "vendor": "Bellweather Cleaning Services",
+    "invoice_number": "BW-2026-4177",
+    "invoice_date": "11/08/2026",
+    "due_date": "",
+    "po_number": "PO-7012",
+    "subtotal": "1,763.00",
+    "tax": "156.47",
+    "total": "1,919.47"
+   }
+  },
+  {
+   "file": "invoice_13.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Fairlight Paper Supply",
+    "invoice_number": "FPS-4184",
+    "invoice_date": "11/21/2026",
+    "due_date": "12/21/2026",
+    "po_number": "PO-7013",
+    "subtotal": "320.70",
+    "tax": "28.46",
+    "total": "349.16"
+   }
+  },
+  {
+   "file": "invoice_14.pdf",
+   "type": "invoice",
+   "quality": "tilted scan",
+   "planted": "",
+   "fields": {
+    "vendor": "Quarry Road Logistics",
+    "invoice_number": "QR4191",
+    "invoice_date": "11/05/2026",
+    "due_date": "12/05/2026",
+    "po_number": "PO-7014",
+    "subtotal": "1,929.50",
+    "tax": "171.24",
+    "total": "2,100.74"
+   }
+  },
+  {
+   "file": "invoice_15.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "PO number missing",
+   "fields": {
+    "vendor": "Mapleton Print Works",
+    "invoice_number": "4198",
+    "invoice_date": "10/09/2026",
+    "due_date": "11/08/2026",
+    "po_number": "",
+    "subtotal": "3,690.50",
+    "tax": "327.53",
+    "total": "4,018.03"
+   }
+  },
+  {
+   "file": "invoice_16.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Bellweather Cleaning Services",
+    "invoice_number": "BW-2026-4205",
+    "invoice_date": "11/02/2026",
+    "due_date": "12/02/2026",
+    "po_number": "PO-7016",
+    "subtotal": "1,920.00",
+    "tax": "170.40",
+    "total": "2,090.40"
+   }
+  },
+  {
+   "file": "invoice_17.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Fairlight Paper Supply",
+    "invoice_number": "FPS-4212",
+    "invoice_date": "11/24/2026",
+    "due_date": "12/24/2026",
+    "po_number": "PO-7017",
+    "subtotal": "286.90",
+    "tax": "25.46",
+    "total": "312.36"
+   }
+  },
+  {
+   "file": "invoice_18.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "Total does not equal subtotal + tax",
+   "fields": {
+    "vendor": "Quarry Road Logistics",
+    "invoice_number": "QR4219",
+    "invoice_date": "11/18/2026",
+    "due_date": "12/18/2026",
+    "po_number": "PO-7018",
+    "subtotal": "1,401.00",
+    "tax": "124.34",
+    "total": "1,534.34"
+   }
+  },
+  {
+   "file": "invoice_19.pdf",
+   "type": "invoice",
+   "quality": "tilted scan",
+   "planted": "",
+   "fields": {
+    "vendor": "Mapleton Print Works",
+    "invoice_number": "4226",
+    "invoice_date": "11/10/2026",
+    "due_date": "12/10/2026",
+    "po_number": "PO-7019",
+    "subtotal": "1,266.50",
+    "tax": "112.40",
+    "total": "1,378.90"
+   }
+  },
+  {
+   "file": "invoice_20.pdf",
+   "type": "invoice",
+   "quality": "poor fax",
+   "planted": "",
+   "fields": {
+    "vendor": "Bellweather Cleaning Services",
+    "invoice_number": "BW-2026-4233",
+    "invoice_date": "10/27/2026",
+    "due_date": "11/26/2026",
+    "po_number": "PO-7020",
+    "subtotal": "2,738.20",
+    "tax": "243.02",
+    "total": "2,981.22"
+   }
+  },
+  {
+   "file": "invoice_21.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Fairlight Paper Supply",
+    "invoice_number": "FPS-4240",
+    "invoice_date": "11/03/2026",
+    "due_date": "12/03/2026",
+    "po_number": "PO-7021",
+    "subtotal": "496.65",
+    "tax": "44.08",
+    "total": "540.73"
+   }
+  },
+  {
+   "file": "invoice_22.pdf",
+   "type": "invoice",
+   "quality": "tilted scan",
+   "planted": "",
+   "fields": {
+    "vendor": "Quarry Road Logistics",
+    "invoice_number": "QR4247",
+    "invoice_date": "10/26/2026",
+    "due_date": "11/25/2026",
+    "po_number": "PO-7022",
+    "subtotal": "1,829.50",
+    "tax": "162.37",
+    "total": "1,991.87"
+   }
+  },
+  {
+   "file": "invoice_23.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Mapleton Print Works",
+    "invoice_number": "4254",
+    "invoice_date": "11/09/2026",
+    "due_date": "12/09/2026",
+    "po_number": "PO-7023",
+    "subtotal": "3,427.00",
+    "tax": "304.15",
+    "total": "3,731.15"
+   }
+  },
+  {
+   "file": "invoice_24.pdf",
+   "type": "invoice",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "vendor": "Bellweather Cleaning Services",
+    "invoice_number": "BW-2026-4261",
+    "invoice_date": "11/25/2026",
+    "due_date": "12/25/2026",
+    "po_number": "PO-7024",
+    "subtotal": "2,405.00",
+    "tax": "213.44",
+    "total": "2,618.44"
+   }
+  },
+  {
+   "file": "invoice_25.pdf",
+   "type": "invoice",
+   "quality": "tilted scan",
+   "planted": "Invoice received twice",
+   "fields": {
+    "vendor": "Fairlight Paper Supply",
+    "invoice_number": "FPS-4128",
+    "invoice_date": "10/25/2026",
+    "due_date": "11/24/2026",
+    "po_number": "PO-7005",
+    "subtotal": "842.10",
+    "tax": "74.74",
+    "total": "916.84"
+   },
+   "copy_of": "invoice_05.pdf"
+  },
+  {
+   "file": "vendor_form_1.pdf",
+   "type": "vendor form",
+   "quality": "clean",
+   "planted": "",
+   "fields": {
+    "business_name": "Larkfield Signs",
+    "contact_name": "Avery Birchall",
+    "contact_email": "accounts1@example.com",
+    "contact_phone": "(212) 555-0120",
+    "tax_id": "00-0000011",
+    "payment_terms": "Net 30",
+    "date_signed": "11/03/2026"
+   }
+  },
+  {
+   "file": "vendor_form_2.pdf",
+   "type": "vendor form",
+   "quality": "clean",
+   "planted": "tax_id blank",
+   "fields": {
+    "business_name": "Westbrook Pest Control",
+    "contact_name": "Riley Eastwick",
+    "contact_email": "accounts2@example.com",
+    "contact_phone": "(212) 555-0121",
+    "tax_id": "",
+    "payment_terms": "Net 15",
+    "date_signed": "11/05/2026"
+   }
+  },
+  {
+   "file": "vendor_form_3.pdf",
+   "type": "vendor form",
+   "quality": "tilted scan",
+   "planted": "",
+   "fields": {
+    "business_name": "Ivory Key Piano Movers",
+    "contact_name": "Harper Hartwell",
+    "contact_email": "accounts3@example.com",
+    "contact_phone": "(212) 555-0122",
+    "tax_id": "00-0000013",
+    "payment_terms": "Net 30",
+    "date_signed": "11/07/2026"
+   }
+  },
+  {
+   "file": "vendor_form_4.pdf",
+   "type": "vendor form",
+   "quality": "clean",
+   "planted": "date_signed blank",
+   "fields": {
+    "business_name": "Copper Kettle Coffee Service",
+    "contact_name": "Finley Kirkwood",
+    "contact_email": "accounts4@example.com",
+    "contact_phone": "(212) 555-0123",
+    "tax_id": "00-0000014",
+    "payment_terms": "Net 45",
+    "date_signed": ""
+   }
+  },
+  {
+   "file": "vendor_form_5.pdf",
+   "type": "vendor form",
+   "quality": "clean",
+   "planted": "contact_email blank",
+   "fields": {
+    "business_name": "Stonebridge Locksmiths",
+    "contact_name": "Reese Northcott",
+    "contact_email": "",
+    "contact_phone": "(212) 555-0124",
+    "tax_id": "00-0000015",
+    "payment_terms": "Net 30",
+    "date_signed": "11/11/2026"
+   }
+  },
+  {
+   "file": "vendor_form_6.pdf",
+   "type": "vendor form",
+   "quality": "tilted scan",
+   "planted": "",
+   "fields": {
+    "business_name": "Hazel Lane Florist",
+    "contact_name": "Elliot Quimby",
+    "contact_email": "accounts6@example.com",
+    "contact_phone": "(212) 555-0125",
+    "tax_id": "00-0000016",
+    "payment_terms": "Net 15",
+    "date_signed": "11/13/2026"
+   }
+  }
+ ],
+ "register_errors": [
+  {
+   "invoice_number": "QR4107",
+   "column": "total",
+   "issue": "Amount typed wrong",
+   "document": "2,455.13",
+   "spreadsheet": "2,455.31"
+  },
+  {
+   "invoice_number": "FPS-4184",
+   "column": "total",
+   "issue": "Amount typed wrong",
+   "document": "349.16",
+   "spreadsheet": "619.16"
+  },
+  {
+   "invoice_number": "BW-2026-4149",
+   "column": "invoice_date",
+   "issue": "Date typed wrong",
+   "document": "11/07/2026",
+   "spreadsheet": "01/09/2026"
+  },
+  {
+   "invoice_number": "FPS-4212",
+   "column": "po_number",
+   "issue": "PO typed wrong",
+   "document": "PO-7017",
+   "spreadsheet": "PO-7071"
+  },
+  {
+   "invoice_number": "FPS-4240",
+   "column": "vendor",
+   "issue": "Wrong vendor",
+   "document": "Fairlight Paper Supply",
+   "spreadsheet": "Quarry Road Logistics"
+  },
+  {
+   "invoice_number": "4254",
+   "column": "",
+   "issue": "Invoice missing from spreadsheet",
+   "document": "4254",
+   "spreadsheet": ""
+  },
+  {
+   "invoice_number": "4170",
+   "column": "",
+   "issue": "Invoice missing from spreadsheet",
+   "document": "4170",
+   "spreadsheet": ""
+  },
+  {
+   "invoice_number": "FPS-9999",
+   "column": "",
+   "issue": "Spreadsheet entry with no document",
+   "document": "",
+   "spreadsheet": "FPS-9999"
+  }
+ ],
+ "over_po": [
+  "PO-7003",
+  "PO-7016"
+ ],
+ "purchase_orders": 24,
+ "register_rows": 23
+}

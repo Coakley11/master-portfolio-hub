@@ -1,0 +1,590 @@
+{
+ "errors": [
+  {
+   "row": 24,
+   "order_id": "HL-10023",
+   "column": "customer_name",
+   "group": "Missing information",
+   "error": "Customer name blank",
+   "correct_value": "Hollis Ashdown",
+   "planted_value": ""
+  },
+  {
+   "row": 34,
+   "order_id": "HL-10033",
+   "column": "email",
+   "group": "Incorrect formatting",
+   "error": "Email without @",
+   "correct_value": "jordan.langford43@example.com",
+   "planted_value": "jordan.langford43 at example.com"
+  },
+  {
+   "row": 36,
+   "order_id": "HL-10035",
+   "column": "unit_price",
+   "group": "Incorrect formatting",
+   "error": "Currency symbol typed into a number",
+   "correct_value": "12.50",
+   "planted_value": "$12.50"
+  },
+  {
+   "row": 40,
+   "order_id": "HL-10039",
+   "column": "order_total",
+   "group": "Potential discrepancies",
+   "error": "Total entered 100 times too large",
+   "correct_value": "1273.30",
+   "planted_value": "127330.00"
+  },
+  {
+   "row": 41,
+   "order_id": "HL-10040",
+   "column": "email",
+   "group": "Missing information",
+   "error": "Email blank",
+   "correct_value": "elliot.osgood43@example.com",
+   "planted_value": ""
+  },
+  {
+   "row": 48,
+   "order_id": "HL-10047",
+   "column": "order_date",
+   "group": "Invalid values",
+   "error": "Impossible calendar date",
+   "correct_value": "2026-08-25",
+   "planted_value": "2026-09-31"
+  },
+  {
+   "row": 50,
+   "order_id": "HL-10049",
+   "column": "status",
+   "group": "Inconsistent information",
+   "error": "Misspelled label",
+   "correct_value": "Completed",
+   "planted_value": "Compleeted"
+  },
+  {
+   "row": 51,
+   "order_id": "HL-10050",
+   "column": "order_total",
+   "group": "Potential discrepancies",
+   "error": "Total does not equal quantity x unit price",
+   "correct_value": "96.81",
+   "planted_value": "113.49"
+  },
+  {
+   "row": 52,
+   "order_id": "HL-10051",
+   "column": "quantity",
+   "group": "Invalid values",
+   "error": "Negative quantity",
+   "correct_value": "20",
+   "planted_value": "-20"
+  },
+  {
+   "row": 54,
+   "order_id": "HL-10053",
+   "column": "ship_date",
+   "group": "Inconsistent information",
+   "error": "Shipped before it was ordered",
+   "correct_value": "2026-07-15",
+   "planted_value": "2026-07-03"
+  },
+  {
+   "row": 83,
+   "order_id": "HL-10082",
+   "column": "region",
+   "group": "Incorrect formatting",
+   "error": "Extra spaces",
+   "correct_value": "West",
+   "planted_value": " West "
+  },
+  {
+   "row": 84,
+   "order_id": "HL-10083",
+   "column": "quantity",
+   "group": "Invalid values",
+   "error": "Quantity of zero",
+   "correct_value": "8",
+   "planted_value": "0"
+  },
+  {
+   "row": 86,
+   "order_id": "HL-10085",
+   "column": "region",
+   "group": "Incorrect formatting",
+   "error": "Extra spaces",
+   "correct_value": "West",
+   "planted_value": " West "
+  },
+  {
+   "row": 105,
+   "order_id": "HL-10104",
+   "column": "quantity",
+   "group": "Invalid values",
+   "error": "Words in a number column",
+   "correct_value": "12",
+   "planted_value": "twelve"
+  },
+  {
+   "row": 118,
+   "order_id": "HL-10117",
+   "column": "phone",
+   "group": "Incorrect formatting",
+   "error": "Phone number missing a digit",
+   "correct_value": "(503) 555-0183",
+   "planted_value": "(503) 555-018"
+  },
+  {
+   "row": 121,
+   "order_id": "HL-10120",
+   "column": "email",
+   "group": "Missing information",
+   "error": "Email blank",
+   "correct_value": "wren.ashdown87@example.com",
+   "planted_value": ""
+  },
+  {
+   "row": 127,
+   "order_id": "HL-10126",
+   "column": "email",
+   "group": "Incorrect formatting",
+   "error": "Email without @",
+   "correct_value": "jordan.calloway25@example.com",
+   "planted_value": "jordan.calloway25 at example.com"
+  },
+  {
+   "row": 131,
+   "order_id": "HL-10130",
+   "column": "email",
+   "group": "Incorrect formatting",
+   "error": "Copied \"mailto:\" prefix",
+   "correct_value": "harper.ingleby36@example.com",
+   "planted_value": "mailto:harper.ingleby36@example.com"
+  },
+  {
+   "row": 140,
+   "order_id": "HL-10139",
+   "column": "quantity",
+   "group": "Invalid values",
+   "error": "Negative quantity",
+   "correct_value": "38",
+   "planted_value": "-38"
+  },
+  {
+   "row": 149,
+   "order_id": "HL-10148",
+   "column": "status",
+   "group": "Inconsistent information",
+   "error": "Misspelled label",
+   "correct_value": "Shipped",
+   "planted_value": "Shiped"
+  },
+  {
+   "row": 152,
+   "order_id": "HL-10151",
+   "column": "ship_date",
+   "group": "Inconsistent information",
+   "error": "Shipped before it was ordered",
+   "correct_value": "2026-09-30",
+   "planted_value": "2026-09-20"
+  },
+  {
+   "row": 158,
+   "order_id": "HL-10157",
+   "column": "status",
+   "group": "Inconsistent information",
+   "error": "Different capitalisation of a label",
+   "correct_value": "Processing",
+   "planted_value": "PROCESSING"
+  },
+  {
+   "row": 159,
+   "order_id": "HL-10158",
+   "column": "email",
+   "group": "Missing information",
+   "error": "Email blank",
+   "correct_value": "elliot.birchall88@example.com",
+   "planted_value": ""
+  },
+  {
+   "row": 169,
+   "order_id": "HL-10168",
+   "column": "phone",
+   "group": "Incorrect formatting",
+   "error": "Phone number missing a digit",
+   "correct_value": "(212) 555-0159",
+   "planted_value": "(212) 555-015"
+  },
+  {
+   "row": 178,
+   "order_id": "HL-10177",
+   "column": "unit_price",
+   "group": "Incorrect formatting",
+   "error": "Currency symbol typed into a number",
+   "correct_value": "15.52",
+   "planted_value": "$15.52"
+  },
+  {
+   "row": 186,
+   "order_id": "HL-10185",
+   "column": "order_date",
+   "group": "Invalid values",
+   "error": "Impossible calendar date",
+   "correct_value": "2026-08-16",
+   "planted_value": "2026-09-31"
+  },
+  {
+   "row": 187,
+   "order_id": "HL-10186",
+   "column": "status",
+   "group": "Inconsistent information",
+   "error": "Different capitalisation of a label",
+   "correct_value": "Cancelled",
+   "planted_value": "CANCELLED"
+  },
+  {
+   "row": 196,
+   "order_id": "HL-10195",
+   "column": "order_date",
+   "group": "Missing information",
+   "error": "Order date blank",
+   "correct_value": "2026-10-02",
+   "planted_value": ""
+  },
+  {
+   "row": 199,
+   "order_id": "HL-10198",
+   "column": "order_total",
+   "group": "Potential discrepancies",
+   "error": "Total does not equal quantity x unit price",
+   "correct_value": "3074.40",
+   "planted_value": "3388.84"
+  },
+  {
+   "row": 200,
+   "order_id": "HL-10199",
+   "column": "customer_name",
+   "group": "Missing information",
+   "error": "Placeholder instead of a value",
+   "correct_value": "Dakota Fairbourne",
+   "planted_value": "N/A"
+  },
+  {
+   "row": 204,
+   "order_id": "HL-10203",
+   "column": "email",
+   "group": "Incorrect formatting",
+   "error": "Email without @",
+   "correct_value": "emerson.garrick93@example.com",
+   "planted_value": "emerson.garrick93 at example.com"
+  },
+  {
+   "row": 211,
+   "order_id": "HL-10210",
+   "column": "quantity",
+   "group": "Invalid values",
+   "error": "Words in a number column",
+   "correct_value": "4",
+   "planted_value": "twelve"
+  },
+  {
+   "row": 231,
+   "order_id": "HL-10230",
+   "column": "customer_name",
+   "group": "Missing information",
+   "error": "Customer name blank",
+   "correct_value": "Avery Selwyn",
+   "planted_value": ""
+  },
+  {
+   "row": 238,
+   "order_id": "HL-10237",
+   "column": "order_date",
+   "group": "Invalid values",
+   "error": "Impossible calendar date",
+   "correct_value": "2026-10-17",
+   "planted_value": "2026-09-31"
+  },
+  {
+   "row": 250,
+   "order_id": "HL-10249",
+   "column": "quantity",
+   "group": "Invalid values",
+   "error": "Quantity of zero",
+   "correct_value": "31",
+   "planted_value": "0"
+  },
+  {
+   "row": 252,
+   "order_id": "HL-10251",
+   "column": "order_total",
+   "group": "Potential discrepancies",
+   "error": "Total does not equal quantity x unit price",
+   "correct_value": "1407.35",
+   "planted_value": "1555.09"
+  },
+  {
+   "row": 253,
+   "order_id": "HL-10252",
+   "column": "customer_name",
+   "group": "Missing information",
+   "error": "Placeholder instead of a value",
+   "correct_value": "Quinn Eastwick",
+   "planted_value": "N/A"
+  },
+  {
+   "row": 262,
+   "order_id": "HL-10261",
+   "column": "status",
+   "group": "Inconsistent information",
+   "error": "Misspelled label",
+   "correct_value": "Processing",
+   "planted_value": "Procesing"
+  },
+  {
+   "row": 280,
+   "order_id": "HL-10279",
+   "column": "order_total",
+   "group": "Potential discrepancies",
+   "error": "Total does not equal quantity x unit price",
+   "correct_value": "2407.30",
+   "planted_value": "2655.03"
+  },
+  {
+   "row": 283,
+   "order_id": "HL-10282",
+   "column": "region",
+   "group": "Incorrect formatting",
+   "error": "Extra spaces",
+   "correct_value": "Midwest",
+   "planted_value": " Midwest "
+  },
+  {
+   "row": 313,
+   "order_id": "HL-10312",
+   "column": "status",
+   "group": "Inconsistent information",
+   "error": "Different capitalisation of a label",
+   "correct_value": "Completed",
+   "planted_value": "COMPLETED"
+  },
+  {
+   "row": 319,
+   "order_id": "HL-10318",
+   "column": "customer_name",
+   "group": "Missing information",
+   "error": "Placeholder instead of a value",
+   "correct_value": "Jordan Hartwell",
+   "planted_value": "N/A"
+  },
+  {
+   "row": 334,
+   "order_id": "HL-10333",
+   "column": "status",
+   "group": "Inconsistent information",
+   "error": "Different capitalisation of a label",
+   "correct_value": "Shipped",
+   "planted_value": "SHIPPED"
+  },
+  {
+   "row": 355,
+   "order_id": "HL-10354",
+   "column": "unit_price",
+   "group": "Incorrect formatting",
+   "error": "Currency symbol typed into a number",
+   "correct_value": "48.87",
+   "planted_value": "$48.87"
+  },
+  {
+   "row": 357,
+   "order_id": "HL-10356",
+   "column": "customer_name",
+   "group": "Missing information",
+   "error": "Customer name blank",
+   "correct_value": "Tatum Quimby",
+   "planted_value": ""
+  },
+  {
+   "row": 367,
+   "order_id": "HL-10366",
+   "column": "phone",
+   "group": "Incorrect formatting",
+   "error": "Phone number missing a digit",
+   "correct_value": "(212) 555-0193",
+   "planted_value": "(212) 555-019"
+  },
+  {
+   "row": 378,
+   "order_id": "HL-10377",
+   "column": "quantity",
+   "group": "Invalid values",
+   "error": "Negative quantity",
+   "correct_value": "26",
+   "planted_value": "-26"
+  },
+  {
+   "row": 379,
+   "order_id": "HL-10378",
+   "column": "ship_date",
+   "group": "Inconsistent information",
+   "error": "Shipped before it was ordered",
+   "correct_value": "2026-07-27",
+   "planted_value": "2026-07-11"
+  },
+  {
+   "row": 380,
+   "order_id": "HL-10379",
+   "column": "ship_date",
+   "group": "Inconsistent information",
+   "error": "Shipped before it was ordered",
+   "correct_value": "2026-09-19",
+   "planted_value": "2026-09-03"
+  },
+  {
+   "row": 381,
+   "order_id": "HL-10380",
+   "column": "email",
+   "group": "Incorrect formatting",
+   "error": "Copied \"mailto:\" prefix",
+   "correct_value": "skyler.ashdown20@example.com",
+   "planted_value": "mailto:skyler.ashdown20@example.com"
+  },
+  {
+   "row": 382,
+   "order_id": "HL-10381",
+   "column": "phone",
+   "group": "Incorrect formatting",
+   "error": "Phone number missing a digit",
+   "correct_value": "(503) 555-0152",
+   "planted_value": "(503) 555-015"
+  },
+  {
+   "row": 385,
+   "order_id": "HL-10384",
+   "column": "order_total",
+   "group": "Potential discrepancies",
+   "error": "Total entered 100 times too large",
+   "correct_value": "1017.24",
+   "planted_value": "101724.00"
+  },
+  {
+   "row": 390,
+   "order_id": "HL-10389",
+   "column": "email",
+   "group": "Missing information",
+   "error": "Email blank",
+   "correct_value": "riley.quimby41@example.com",
+   "planted_value": ""
+  },
+  {
+   "row": 402,
+   "order_id": "HL-10401",
+   "column": "order_total",
+   "group": "Potential discrepancies",
+   "error": "Total does not equal quantity x unit price",
+   "correct_value": "669.42",
+   "planted_value": "743.36"
+  },
+  {
+   "row": 406,
+   "order_id": "HL-10405",
+   "column": "order_date",
+   "group": "Missing information",
+   "error": "Order date blank",
+   "correct_value": "2026-07-12",
+   "planted_value": ""
+  },
+  {
+   "row": 416,
+   "order_id": "HL-10415",
+   "column": "customer_name",
+   "group": "Missing information",
+   "error": "Customer name blank",
+   "correct_value": "Hollis Osgood",
+   "planted_value": ""
+  },
+  {
+   "row": 418,
+   "order_id": "HL-10417",
+   "column": "email",
+   "group": "Incorrect formatting",
+   "error": "Copied \"mailto:\" prefix",
+   "correct_value": "marlow.langford60@example.com",
+   "planted_value": "mailto:marlow.langford60@example.com"
+  },
+  {
+   "row": 421,
+   "order_id": "HL-10420",
+   "column": "order_total",
+   "group": "Potential discrepancies",
+   "error": "Total does not equal quantity x unit price",
+   "correct_value": "1151.02",
+   "planted_value": "1273.12"
+  },
+  {
+   "row": 422,
+   "order_id": "HL-10032",
+   "column": "(whole row)",
+   "group": "Duplicate records",
+   "error": "Exact duplicate row",
+   "correct_value": "remove",
+   "planted_value": "copy of row 33"
+  },
+  {
+   "row": 423,
+   "order_id": "HL-10119",
+   "column": "(whole row)",
+   "group": "Duplicate records",
+   "error": "Exact duplicate row",
+   "correct_value": "remove",
+   "planted_value": "copy of row 120"
+  },
+  {
+   "row": 424,
+   "order_id": "HL-10241",
+   "column": "(whole row)",
+   "group": "Duplicate records",
+   "error": "Exact duplicate row",
+   "correct_value": "remove",
+   "planted_value": "copy of row 242"
+  },
+  {
+   "row": 425,
+   "order_id": "HL-10306",
+   "column": "(whole row)",
+   "group": "Duplicate records",
+   "error": "Exact duplicate row",
+   "correct_value": "remove",
+   "planted_value": "copy of row 307"
+  },
+  {
+   "row": 426,
+   "order_id": "HL-10078",
+   "column": "order_id",
+   "group": "Duplicate records",
+   "error": "Order number used twice",
+   "correct_value": "investigate",
+   "planted_value": "same number as row 79"
+  },
+  {
+   "row": 427,
+   "order_id": "HL-10164",
+   "column": "order_id",
+   "group": "Duplicate records",
+   "error": "Order number used twice",
+   "correct_value": "investigate",
+   "planted_value": "same number as row 165"
+  },
+  {
+   "row": 428,
+   "order_id": "HL-10291",
+   "column": "order_id",
+   "group": "Duplicate records",
+   "error": "Order number used twice",
+   "correct_value": "investigate",
+   "planted_value": "same number as row 292"
+  }
+ ],
+ "records": 427
+}
