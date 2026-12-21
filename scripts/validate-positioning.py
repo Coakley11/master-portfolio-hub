@@ -36,9 +36,11 @@ BANNED = [
     r"1,242 tests", r"151 automated test modules", r"circle of fifths option",
     # Benchmark excluded until provenance is confirmed; never imply 100% detection
     r"26\s*/\s*26", r"26 of 26", r"100\s?% (detection|accuracy|recall)", r"detects (all|every) (data[- ]quality )?(error|problem|issue)",
+    # Business pages: no compliance, guarantee or customer claims
+    r"HIPAA[- ](compliant|certified|ready)", r"guaranteed? (accuracy|results|savings)", r"error[- ]free", r"trusted by", r"our (customers|clients) (say|include)", r"SOC ?2",
     r"about 80 curated", r"7 of 7 records",
 ]
-SCAN = ["index.html", "evaluation.html", "qa.html", "project.html", "resume.html", "career-profile.html",
+SCAN = [p.name for p in sorted(SITE.glob("services.html")) + sorted(SITE.glob("demo*.html")) + sorted(SITE.glob("industry-*.html"))] + ["js/demo.js"] + ["index.html", "evaluation.html", "qa.html", "project.html", "resume.html", "career-profile.html",
         "executive-summary.html", "contact.html", "data/projects.json", "data/case-studies.json",
         "js/main.js", "js/resume-pages.js", "js/project-detail.js", "js/evaluation.js"]
 

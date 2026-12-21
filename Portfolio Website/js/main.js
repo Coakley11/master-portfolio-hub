@@ -57,7 +57,7 @@ function renderHero(data) {
     banner.innerHTML = `<span class="dot" aria-hidden="true"></span><strong>${esc(pos.availability.headline)}</strong><span>${esc(pos.availability.detail)}</span>`;
   }
   const summary = document.getElementById('summary-text');
-  if (summary) summary.innerHTML = pos.summary.map(p => `<p>${p}</p>`).join('');
+  if (summary) summary.innerHTML = pos.summary.slice(0, 2).map(p => `<p>${p}</p>`).join('');
   const chips = document.getElementById('credential-strip');
   if (chips) chips.innerHTML = pos.credentials.map(c => `<span class="credential-chip"><b>${esc(c.label)}</b> ${esc(c.detail)}</span>`).join('');
   const cta = document.getElementById('hero-cta');
@@ -225,17 +225,12 @@ function renderCtaSection(data) {
   const avail = document.getElementById('cta-availability');
   const site = data.site;
   if (avail && data.positioning) avail.textContent = `${data.positioning.availability.headline}. ${data.positioning.availability.detail}`;
-  if (btns) {
-    btns.innerHTML = `
-      <a href="${esc(site.resumePdf)}" class="btn btn-primary" download>Résumé (PDF)</a>
-      <a href="${esc(site.resumeView || 'resume-preview.html')}" class="btn btn-secondary">View résumé online</a>
-      <a href="contact.html" class="btn btn-ghost">Contact</a>`;
-  }
+  if (btns) btns.innerHTML = businessButtons(site);
   if (contact) {
     contact.innerHTML = `
-      <span>✉️ <a href="mailto:${esc(site.email)}">Email me</a></span>
-      ${site.linkedin ? `<span>💼 <a href="${esc(site.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></span>` : ''}
-      <span>🔗 <a href="${esc(site.github)}" target="_blank" rel="noopener">GitHub</a></span>`;
+      <span><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></span>
+      ${site.linkedin ? `<span><a href="${esc(site.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></span>` : ''}
+      <span><a href="${esc(site.github)}" target="_blank" rel="noopener">GitHub</a></span>`;
   }
 }
 
@@ -316,6 +311,15 @@ function renderResumeBullets(data) {
     </div>`).join('');
 }
 
+const MAIL_NOTE = 'Please do not email patient, client or other confidential records. Describe the work first; a safe way to share a sample is agreed before anything is sent.';
+function mailto(email, subject) {
+  return `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent('Company:\nWork to be done:\nVolume and how often:\nCurrent format (Excel, CSV, PDF, scans):\n')}`;
+}
+function businessButtons(site) {
+  return ['Request a Paid Pilot', 'Request a Quote', 'Request a Demonstration', 'Outsource a Project', 'Discuss a Recurring Service Arrangement']
+    .map((t, i) => `<a class="btn ${i ? 'btn-secondary' : 'btn-primary'}" href="${esc(mailto(site.email, t))}">${t}</a>`).join('');
+}
+
 function renderContactPage(data) {
   const grid = document.getElementById('contact-grid');
   if (!grid) return;
@@ -330,10 +334,10 @@ function renderContactPage(data) {
   const avail = pos.availability ? `${pos.availability.headline}. ${pos.availability.detail}` : site.availability;
   grid.innerHTML = `
     <div class="contact-card contact-card--primary">
-      <h3>Get in touch</h3>
-      <p>${esc(avail)}</p>
-      <a href="mailto:${esc(site.email)}" class="btn btn-primary" style="margin-top:0.75rem;">Send email</a>
-      <p class="contact-note">I reply to recruiter, client and partner enquiries by email.</p>
+      <h3>Business services</h3>
+      <p>Tell us what comes in, what should come out, and how often.</p>
+      <div class="cta-buttons cta-buttons--wrap" style="margin-top:0.75rem;">${businessButtons(site)}</div>
+      <p class="contact-note">Or write to <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>. ${MAIL_NOTE}</p>
     </div>
     <div class="contact-card">
       <h3>Résumé</h3>
@@ -342,8 +346,9 @@ function renderContactPage(data) {
     </div>
     ${site.linkedin ? `<div class="contact-card"><h3>LinkedIn</h3><p><a href="${esc(site.linkedin)}" target="_blank" rel="noopener">View LinkedIn profile</a></p></div>` : ''}
     <div class="contact-card">
-      <h3>Roles I'm seeking</h3>
+      <h3>Individual roles</h3>
       <p>${esc(roles)}</p>
+      <p style="margin-top:0.5rem;">${esc(avail)} <a href="career-profile.html#availability">Details</a></p>
     </div>
     <div class="contact-card contact-card--github">
       <h3>GitHub</h3>

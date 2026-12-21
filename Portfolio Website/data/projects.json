@@ -574,8 +574,8 @@
       "private": true,
       "oneLiner": "Checks CSV and Excel files for missing, duplicate, invalid and inconsistent data, explains every finding in plain English, and evaluates AI-generated responses against rubrics, with a human review queue and auditable exports.",
       "statusKey": "dev",
-      "statusLabel": "In development · not yet hosted",
-      "statusNote": "Implemented on the development branch (Nov 22–29, 2026) and run locally. A private hosted deployment has been prepared but not launched. In the Command Center it appears as \"Hosting pending\".",
+      "statusLabel": "In development · used for client-style demonstrations",
+      "statusNote": "Runs locally from the development branch (December 2026) and produces the results shown in the business demonstrations. Hosted access is being prepared and is private.",
       "liveUrl": "",
       "github": "",
       "readme": "",
@@ -626,8 +626,8 @@
             "label": "evaluation check types"
           },
           {
-            "value": "11",
-            "label": "limitations documented with acceptance criteria"
+            "value": "11 of 11",
+            "label": "documented limitations fixed, with regression tests"
           }
         ],
         "table": {
@@ -760,7 +760,7 @@
         "doesNot": [
           "Use an AI model to judge responses: the AI-assist interface is disabled",
           "Score subjective rubric dimensions (helpfulness or tone scales) automatically: those go to a person",
-          "Claim general real-world accuracy: fixture results show behaviour on those files only, and eleven known gaps are tracked",
+          "Claim general real-world accuracy: fixture results show behaviour on those files only",
           "Provide severity or error-category fields for evaluation results: those are recorded in reviewer notes",
           "Persist review decisions between sessions; workflows are session-based",
           "Run as a public hosted service yet"
@@ -773,16 +773,16 @@
         },
         {
           "id": "backlog",
-          "title": "Improvement backlog: limitations I found and documented",
-          "body": "Preparing the case studies meant testing the checker as a reviewer would, and that turned up eleven gaps. Each is tracked with expected and actual behaviour, a reproducible example, a severity rating and testable acceptance criteria. None has been fixed yet: the portfolio refresh deliberately left the application untouched.",
+          "title": "Improvement backlog: limitations found, documented and fixed",
+          "body": "Preparing the case studies meant testing the checker as a reviewer would, and that turned up eleven gaps. Each was tracked with expected and actual behaviour, a reproducible example, a severity rating and testable acceptance criteria. All eleven were fixed on the development branch in December 2026, each with its own regression test. The list below shows what was found.",
           "items": [
-            "<strong>High</strong>: default exact-match scoring fails correct answers (\"B) Mars\" against the key \"B\"). Proposed: infer the answer-key check per question type, or route the item to review",
-            "<strong>High</strong>: currency-formatted columns ($1,234.50, (45.00)) are profiled as text, so no numeric checks run on them. Proposed: a currency profile reusing the cleaning parser",
-            "<strong>High</strong>: the spelling rule suggests an antonym (correctly spelled \"inactive\" → \"Active\"). Proposed: exclude negating-prefix pairs",
+            "<strong>High</strong>: default exact-match scoring fails correct answers (\"B) Mars\" against the key \"B\"). Fix: infer the answer-key check per question type, or route the item to review",
+            "<strong>High</strong>: currency-formatted columns ($1,234.50, (45.00)) are profiled as text, so no numeric checks run on them. Fix: a currency profile reusing the cleaning parser",
+            "<strong>High</strong>: the spelling rule suggests an antonym (correctly spelled \"inactive\" → \"Active\"). Fix: exclude negating-prefix pairs",
             "<strong>Medium</strong>: likely email-domain typos (gmial.com) and copied \"mailto:\" prefixes pass the scan; 9-digit phone numbers pass a generic 7–15-digit rule; \"N/A\" counts as present in the scan but as missing in cleaning",
-            "<strong>High</strong>: a floating-point error affecting review-boundary classification. At default settings, a response passing 3 of 4 checks (score 0.75) is auto-failed while 0.85 goes to human review; across 40 settings, 50 borderline scores skip the documented review. Proposed: exact decimal comparison and a documented inclusive band",
+            "<strong>High</strong>: a floating-point error affecting review-boundary classification. At default settings, a response passing 3 of 4 checks (score 0.75) is auto-failed while 0.85 goes to human review; across 40 settings, 50 borderline scores skip the documented review. Fix: exact decimal comparison and a documented inclusive band",
             "<strong>Low</strong>: case-only label variants and a rare misspelling go unflagged in small files",
-            "<strong>Low</strong>: when sign-in has not been set up on a server, the message points the user to their credentials rather than the setup. Sign-in still fails safely and grants no access. Proposed: a distinct, safe \"not configured\" message"
+            "<strong>Low</strong>: when sign-in has not been set up on a server, the message points the user to their credentials rather than the setup. Sign-in still fails safely and grants no access. Fix: a distinct, safe \"not configured\" message"
           ]
         },
         {
@@ -798,8 +798,8 @@
           "ref": "samples/expected_results.json"
         },
         {
-          "title": "Limitations found and tracked",
-          "text": "Eleven gaps found while preparing the case studies, including currency columns that skip numeric checks and an antonym spelling suggestion. Each has a reproducible example, a severity rating and acceptance criteria.",
+          "title": "Limitations found, tracked and fixed",
+          "text": "Eleven gaps found while preparing the case studies, including currency columns that skip numeric checks and an antonym spelling suggestion. Each has a reproducible example, a severity rating and acceptance criteria, and all eleven were fixed in December 2026.",
           "ref": "dqc-defect-tracker.md"
         },
         {
@@ -832,14 +832,14 @@
         }
       ],
       "limitations": [
-        "Not yet hosted publicly; the repository is private",
+        "Hosted access is private for now; the repository is private",
         "Phone checks cover North American formats; dates are handled at day precision",
         "Live database access rules, browser visuals and large-file performance are not yet verified"
       ],
       "evidence": [
         "Engine output reproduced for the case studies from the dev branch (commit 7bcc444, Nov 29, 2026)",
         "Regression fixture reproduces its reviewed expected output (18 findings; 0 on the clean file), re-verified Dec 1, 2026",
-        "11 limitations documented with reproducible examples and acceptance criteria (DQC-001–011)",
+        "11 limitations documented (DQC-001–011) and fixed in December 2026; the reproduction script no longer reproduces any of them",
         "79 tests passed (Nov 22, 2026)"
       ],
       "screenshotNote": "Interface screenshots from a signed-in local session of the development build (commit 7bcc444) on Dec 1, 2026, with Local-Only Processing Mode on and only the synthetic sample files that ship with the app. The account sidebar is cropped out. The worked case-study tables are on the <a href=\"evaluation.html\">AI Evaluation &amp; Data Quality</a> page.",
@@ -2936,7 +2936,7 @@
     ]
   },
   "founder": {
-    "intro": "<strong>How this supports the roles above:</strong> building these products is where I practise evaluation and QA every day: specifying correct behaviour, judging AI-generated work against it, and documenting what fails. Daniel AI Suite is my independent software venture (2024–present), where I am founder, product owner and lead reviewer. Development is AI-assisted: I direct AI coding agents such as Claude Code and Codex and evaluate what they produce, while the problems, requirements, domain logic, priorities, quality bar and final decisions are mine.",
+    "intro": "<strong>Why it matters for your work:</strong> the same habits run the business services: specify what correct looks like, check the output against it, and document what fails. Daniel AI Suite is my independent software venture (2024–present), where I am founder, product owner and lead reviewer. Development is AI-assisted: I direct AI coding agents such as Claude Code and Codex and evaluate what they produce, while the problems, requirements, domain logic, priorities, quality bar and final decisions are mine.",
     "areas": [
       {
         "title": "Product ownership & strategy",

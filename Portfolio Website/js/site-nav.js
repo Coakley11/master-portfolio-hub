@@ -2,16 +2,17 @@
 (function () {
   const ITEMS = [
     { href: 'index.html', page: 'home', label: 'Home' },
-    { href: 'evaluation.html', page: 'evaluation', label: 'AI Evaluation & Data Quality' },
-    { href: 'qa.html', page: 'qa', label: 'QA & Verification' },
-    { href: 'index.html#suite', page: 'projects', label: 'Projects' },
-    { href: 'career-profile.html', page: 'career', label: 'Career' },
+    { href: 'services.html', page: 'services', label: 'Business Services' },
+    { href: 'demos.html', page: 'demos', label: 'Demonstrations' },
+    { href: 'index.html#suite', page: 'projects', label: 'Software' },
+    { href: 'evaluation.html', page: 'evaluation', label: 'Case Studies' },
+    { href: 'career-profile.html', page: 'career', label: 'Founder' },
     { href: 'contact.html', page: 'contact', label: 'Contact' },
-    { href: 'resume.html', page: 'resume', label: 'Resume', cta: true }
+    { href: 'services.html#start', page: 'quote', label: 'Request a Quote', cta: true }
   ];
 
   const FOOTER = [
-    ['index.html', 'Home'], ['evaluation.html', 'AI Evaluation & Data Quality'], ['qa.html', 'QA & Verification'],
+    ['index.html', 'Home'], ['services.html', 'Business Services'], ['demos.html', 'Demonstrations'], ['evaluation.html', 'AI Evaluation & Data Quality'], ['qa.html', 'QA & Verification'],
     ['index.html#suite', 'Daniel AI Suite'], ['career-profile.html', 'Career Profile'], ['executive-summary.html', 'Executive Summary'],
     ['resume.html', 'Resume'], ['sql-excel.html', 'SQL & Excel'], ['contact.html', 'Contact']
   ];

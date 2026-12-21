@@ -1,3 +1,4 @@
+(function () { // scoped: the Founder page also loads main.js
 const DATA_PATH = new URL('data/projects.json', window.location.href).pathname;
 
 async function loadData() {
@@ -391,3 +392,4 @@ async function init() {
 }
 
 document.addEventListener('DOMContentLoaded', init);
+})();
