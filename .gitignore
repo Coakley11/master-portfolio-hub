@@ -3,3 +3,5 @@ Thumbs.db
 *.log
 .env
 .vscode/
+__pycache__/
+business/raw/
