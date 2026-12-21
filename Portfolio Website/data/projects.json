@@ -574,7 +574,7 @@
       "private": true,
       "oneLiner": "Checks CSV and Excel files for missing, duplicate, invalid and inconsistent data, explains every finding in plain English, and evaluates AI-generated responses against rubrics, with a human review queue and auditable exports.",
       "statusKey": "dev",
-      "statusLabel": "In development · used for client-style demonstrations",
+      "statusLabel": "In development · powers the business demonstrations",
       "statusNote": "Runs locally from the development branch (December 2026) and produces the results shown in the business demonstrations. Hosted access is being prepared and is private.",
       "liveUrl": "",
       "github": "",

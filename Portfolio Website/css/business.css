@@ -22,7 +22,7 @@
 .section--alt .link-list a { background: var(--bg); }
 .demo-card h3 a { color: var(--text); } .demo-stat { margin-top: 0.7rem; } .demo-stat b { color: var(--text); font-size: 1.1rem; }
 .cta-buttons--wrap { display: flex; flex-wrap: wrap; gap: 0.7rem; }
-.contact-line { font-size: 0.92rem; color: var(--muted); max-width: 70ch; margin: 1rem auto 0; }
+.contact-line { font-size: 0.92rem; color: var(--muted); max-width: 70ch; margin: 1rem 0 0; }
 /* Walkthrough */
 .demo-head { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
 .demo-tabs, .chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
@@ -35,7 +35,7 @@
 .demo-progress .is-done::before { content: "✓ "; color: var(--accent-2); }
 .demo-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem; min-height: 320px; }
 .demo-panel p { color: var(--muted); max-width: 74ch; } .stack { display: grid; gap: 1.1rem; grid-template-columns: minmax(0, 1fr); }
-.demo-table td { white-space: nowrap; } .demo-table td:last-child { white-space: normal; min-width: 170px; }
+.demo-table td { white-space: nowrap; } .demo-table td.wrap { white-space: normal; min-width: 240px; } .demo-table--fit td { white-space: normal; }
 .cell-flag { background: rgba(245, 158, 11, 0.2); color: var(--text) !important; box-shadow: inset 0 0 0 1px rgba(245, 158, 11, 0.55); }
 .blank { font-style: italic; }
 .pager { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
@@ -63,3 +63,4 @@
 .calc input:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; } .calc .kpi-row { margin-top: 1.1rem; }
 @media (max-width: 760px) { .read-view { grid-template-columns: 1fr; } .demo-head .btn { width: 100%; } .demo-panel { padding: 0.8rem; } }
 @media (max-width: 600px) { .demo-table--fit { min-width: 0 !important; } .cta-buttons--wrap .btn { width: 100%; } }
+.hire { display: flex; flex-direction: column; } .hire .btn { margin-top: auto; align-self: flex-start; } .hire p { margin-bottom: 0.8rem; }

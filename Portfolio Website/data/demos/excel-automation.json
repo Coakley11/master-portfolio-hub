@@ -1,0 +1,678 @@
+{
+ "workbooks": 4,
+ "sheets": 6,
+ "records": 241,
+ "expected_records": 241,
+ "cells_checked": 1446,
+ "cells_right": 1446,
+ "standardized": 317,
+ "not_changed": 0,
+ "total": "497013.65",
+ "expected_total": "497013.65",
+ "issues_planted": 8,
+ "issues_found": 8,
+ "issues_extra": 0,
+ "review": [
+  {
+   "issue": "Amount missing",
+   "reference": "SA-3016",
+   "department": "Sales",
+   "detail": "amount is blank in Sales_Q3_Spend.xlsx"
+  },
+  {
+   "issue": "Category missing",
+   "reference": "OP-3042",
+   "department": "Operations",
+   "detail": "category is blank in Operations_Q3_Expenses.xlsx"
+  },
+  {
+   "issue": "Approver missing",
+   "reference": "OP-3061",
+   "department": "Operations",
+   "detail": "approved_by is blank in Operations_Q3_Expenses.xlsx"
+  },
+  {
+   "issue": "Amount missing",
+   "reference": "MA-3031",
+   "department": "Marketing",
+   "detail": "amount is blank in Marketing_Spend_Tracker.xlsx"
+  },
+  {
+   "issue": "Category missing",
+   "reference": "FI-3013",
+   "department": "Finance",
+   "detail": "category is blank in Finance_GL_Export.xlsx"
+  },
+  {
+   "issue": "Same bill in two departments",
+   "reference": "MA-3012",
+   "department": "Marketing",
+   "detail": "same vendor, date and amount as SA-3008 (Sales)"
+  },
+  {
+   "issue": "Same bill in two departments",
+   "reference": "FI-3031",
+   "department": "Finance",
+   "detail": "same vendor, date and amount as OP-3021 (Operations)"
+  },
+  {
+   "issue": "Same bill in two departments",
+   "reference": "FI-3045",
+   "department": "Finance",
+   "detail": "same vendor, date and amount as MA-3026 (Marketing)"
+  }
+ ],
+ "tables": {
+  "department": [
+   {
+    "department": "Operations",
+    "records": 74,
+    "total": "160470.70"
+   },
+   {
+    "department": "Finance",
+    "records": 63,
+    "total": "120415.83"
+   },
+   {
+    "department": "Marketing",
+    "records": 46,
+    "total": "109963.53"
+   },
+   {
+    "department": "Sales",
+    "records": 58,
+    "total": "106163.59"
+   }
+  ],
+  "category": [
+   {
+    "category": "Utilities",
+    "records": 41,
+    "total": "69309.12"
+   },
+   {
+    "category": "Vehicles",
+    "records": 31,
+    "total": "68213.91"
+   },
+   {
+    "category": "Office Supplies",
+    "records": 29,
+    "total": "65100.24"
+   },
+   {
+    "category": "Events",
+    "records": 34,
+    "total": "64459.48"
+   },
+   {
+    "category": "Printing",
+    "records": 29,
+    "total": "64205.00"
+   },
+   {
+    "category": "Contract Labor",
+    "records": 29,
+    "total": "59976.00"
+   },
+   {
+    "category": "Software",
+    "records": 26,
+    "total": "59926.28"
+   },
+   {
+    "category": "Shipping",
+    "records": 20,
+    "total": "42473.10"
+   },
+   {
+    "category": "(missing)",
+    "records": 2,
+    "total": "3350.52"
+   }
+  ],
+  "vendor": [
+   {
+    "vendor": "Granite Fleet Rental",
+    "records": 32,
+    "total": "71323.09"
+   },
+   {
+    "vendor": "Summit Ridge Utilities",
+    "records": 41,
+    "total": "69309.12"
+   },
+   {
+    "vendor": "Marlow Office Supply",
+    "records": 29,
+    "total": "65100.24"
+   },
+   {
+    "vendor": "Copperleaf Catering",
+    "records": 35,
+    "total": "64700.82"
+   },
+   {
+    "vendor": "Fernhill Printing",
+    "records": 29,
+    "total": "64205.00"
+   },
+   {
+    "vendor": "Orchard Lane Staffing",
+    "records": 29,
+    "total": "59976.00"
+   },
+   {
+    "vendor": "Bluestem Software",
+    "records": 26,
+    "total": "59926.28"
+   },
+   {
+    "vendor": "Tidewater Freight",
+    "records": 20,
+    "total": "42473.10"
+   }
+  ],
+  "month": [
+   {
+    "month": "2026-07",
+    "records": 101,
+    "total": "216574.80"
+   },
+   {
+    "month": "2026-08",
+    "records": 77,
+    "total": "153790.01"
+   },
+   {
+    "month": "2026-09",
+    "records": 63,
+    "total": "126648.84"
+   }
+  ]
+ },
+ "before": {
+  "Sales_Q3_Spend.xlsx": {
+   "department": "Sales",
+   "sheets": [
+    "Q3 Spend"
+   ],
+   "header": [
+    "Ref",
+    "Purchase Date",
+    "Supplier",
+    "Type",
+    "Cost",
+    "Approved By"
+   ],
+   "rows": [
+    {
+     "Ref": "SA-3001",
+     "Purchase Date": "07/04/2026",
+     "Supplier": "ORCHARD LANE STAFFING",
+     "Type": "Contract Labor",
+     "Cost": "$708.78",
+     "Approved By": "H. Northcott"
+    },
+    {
+     "Ref": "SA-3002",
+     "Purchase Date": "08/11/2026",
+     "Supplier": "Orchard  Lane Staffing",
+     "Type": "Contract Labor",
+     "Cost": "$2,004.78",
+     "Approved By": "H. Northcott"
+    },
+    {
+     "Ref": "SA-3003",
+     "Purchase Date": "09/04/2026",
+     "Supplier": "granite fleet rental",
+     "Type": "Vehicles",
+     "Cost": "$987.46",
+     "Approved By": "H. Northcott"
+    },
+    {
+     "Ref": "SA-3004",
+     "Purchase Date": "08/30/2026",
+     "Supplier": "Summit Ridge Utilities",
+     "Type": "Utilities",
+     "Cost": "$143.51",
+     "Approved By": "H. Northcott"
+    },
+    {
+     "Ref": "SA-3005",
+     "Purchase Date": "09/12/2026",
+     "Supplier": "Copperleaf Catering",
+     "Type": "Events",
+     "Cost": "$834.99",
+     "Approved By": "H. Northcott"
+    },
+    {
+     "Ref": "SA-3006",
+     "Purchase Date": "07/04/2026",
+     "Supplier": "Summit Ridge Utilities",
+     "Type": "Utilities",
+     "Cost": "$646.62",
+     "Approved By": "H. Northcott"
+    }
+   ]
+  },
+  "Operations_Q3_Expenses.xlsx": {
+   "department": "Operations",
+   "sheets": [
+    "July",
+    "August",
+    "September"
+   ],
+   "header": [
+    "PO/Ref No",
+    "Date",
+    "Vendor Name",
+    "Expense Category",
+    "Amount (USD)",
+    "Manager"
+   ],
+   "rows": [
+    {
+     "PO/Ref No": "OP-3001",
+     "Date": "2026-07-08",
+     "Vendor Name": "ORCHARD LANE STAFFING",
+     "Expense Category": "Contract Labor",
+     "Amount (USD)": "3708.81",
+     "Manager": "R. Calloway"
+    },
+    {
+     "PO/Ref No": "OP-3007",
+     "Date": "2026-07-19",
+     "Vendor Name": "Copperleaf Catering",
+     "Expense Category": "Events",
+     "Amount (USD)": "708.66",
+     "Manager": "R. Calloway"
+    },
+    {
+     "PO/Ref No": "OP-3009",
+     "Date": "2026-07-29",
+     "Vendor Name": "Bluestem Software",
+     "Expense Category": "Software",
+     "Amount (USD)": "3480.14",
+     "Manager": "R. Calloway"
+    },
+    {
+     "PO/Ref No": "OP-3010",
+     "Date": "2026-07-14",
+     "Vendor Name": "FERNHILL PRINTING",
+     "Expense Category": "Printing",
+     "Amount (USD)": "2606.26",
+     "Manager": "R. Calloway"
+    },
+    {
+     "PO/Ref No": "OP-3012",
+     "Date": "2026-07-28",
+     "Vendor Name": "bluestem software",
+     "Expense Category": "Software",
+     "Amount (USD)": "4063.82",
+     "Manager": "R. Calloway"
+    },
+    {
+     "PO/Ref No": "OP-3014",
+     "Date": "2026-07-23",
+     "Vendor Name": "Marlow Office Supply",
+     "Expense Category": "Office Supplies",
+     "Amount (USD)": "3880.16",
+     "Manager": "R. Calloway"
+    }
+   ]
+  },
+  "Marketing_Spend_Tracker.xlsx": {
+   "department": "Marketing",
+   "sheets": [
+    "Tracker"
+   ],
+   "header": [
+    "Vendor",
+    "Spend",
+    "Bucket",
+    "When",
+    "Tracking #",
+    "Sign-off"
+   ],
+   "rows": [
+    {
+     "Vendor": "SUMMIT RIDGE UTILITIES",
+     "Spend": "2161.24",
+     "Bucket": "Utilities",
+     "When": "22 Sep 2026",
+     "Tracking #": "MA-3001",
+     "Sign-off": "T. Merriden"
+    },
+    {
+     "Vendor": "Granite  Fleet Rental",
+     "Spend": "3099.48",
+     "Bucket": "Vehicles",
+     "When": "08 Jul 2026",
+     "Tracking #": "MA-3002",
+     "Sign-off": "T. Merriden"
+    },
+    {
+     "Vendor": "fernhill printing",
+     "Spend": "3144.42",
+     "Bucket": "Printing",
+     "When": "14 Jul 2026",
+     "Tracking #": "MA-3003",
+     "Sign-off": "T. Merriden"
+    },
+    {
+     "Vendor": "Copperleaf Catering",
+     "Spend": "1938.41",
+     "Bucket": "Events",
+     "When": "02 Sep 2026",
+     "Tracking #": "MA-3004",
+     "Sign-off": "T. Merriden"
+    },
+    {
+     "Vendor": "Bluestem Software",
+     "Spend": "4058.94",
+     "Bucket": "Software",
+     "When": "15 Sep 2026",
+     "Tracking #": "MA-3005",
+     "Sign-off": "T. Merriden"
+    },
+    {
+     "Vendor": "Summit Ridge Utilities",
+     "Spend": "1463.39",
+     "Bucket": "Utilities",
+     "When": "23 Aug 2026",
+     "Tracking #": "MA-3006",
+     "Sign-off": "T. Merriden"
+    }
+   ]
+  },
+  "Finance_GL_Export.xlsx": {
+   "department": "Finance",
+   "sheets": [
+    "GL Export"
+   ],
+   "header": [
+    "Doc No",
+    "Posting Date",
+    "Payee",
+    "GL Category",
+    "Net Amount",
+    "Approver"
+   ],
+   "rows": [
+    {
+     "Doc No": "FI-3001",
+     "Posting Date": "2026-07-13",
+     "Payee": "MARLOW OFFICE SUPPLY",
+     "GL Category": "Office Supplies",
+     "Net Amount": "$3,081.51",
+     "Approver": "S. Osgood"
+    },
+    {
+     "Doc No": "FI-3002",
+     "Posting Date": "2026-07-02",
+     "Payee": "Tidewater  Freight",
+     "GL Category": "Shipping",
+     "Net Amount": "$20.25",
+     "Approver": "S. Osgood"
+    },
+    {
+     "Doc No": "FI-3003",
+     "Posting Date": "2026-07-15",
+     "Payee": "marlow office supply",
+     "GL Category": "Office Supplies",
+     "Net Amount": "$1,438.39",
+     "Approver": "S. Osgood"
+    },
+    {
+     "Doc No": "FI-3004",
+     "Posting Date": "2026-07-15",
+     "Payee": "Granite Fleet Rental",
+     "GL Category": "Vehicles",
+     "Net Amount": "$1,168.07",
+     "Approver": "S. Osgood"
+    },
+    {
+     "Doc No": "FI-3005",
+     "Posting Date": "2026-07-23",
+     "Payee": "Orchard Lane Staffing",
+     "GL Category": "Contract Labor",
+     "Net Amount": "$2,426.64",
+     "Approver": "S. Osgood"
+    },
+    {
+     "Doc No": "FI-3006",
+     "Posting Date": "2026-07-14",
+     "Payee": "Bluestem Software",
+     "GL Category": "Software",
+     "Net Amount": "($250.06)",
+     "Approver": "S. Osgood"
+    }
+   ]
+  }
+ },
+ "after": [
+  {
+   "reference": "FI-3008",
+   "date": "2026-07-01",
+   "department": "Finance",
+   "vendor": "Fernhill Printing",
+   "category": "Printing",
+   "amount": "2233.25",
+   "approved_by": "S. Osgood",
+   "source_file": "Finance_GL_Export.xlsx"
+  },
+  {
+   "reference": "FI-3053",
+   "date": "2026-07-01",
+   "department": "Finance",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "2523.52",
+   "approved_by": "S. Osgood",
+   "source_file": "Finance_GL_Export.xlsx"
+  },
+  {
+   "reference": "MA-3015",
+   "date": "2026-07-01",
+   "department": "Marketing",
+   "vendor": "Orchard Lane Staffing",
+   "category": "Contract Labor",
+   "amount": "3518.56",
+   "approved_by": "T. Merriden",
+   "source_file": "Marketing_Spend_Tracker.xlsx"
+  },
+  {
+   "reference": "OP-3047",
+   "date": "2026-07-01",
+   "department": "Operations",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "3373.92",
+   "approved_by": "R. Calloway",
+   "source_file": "Operations_Q3_Expenses.xlsx"
+  },
+  {
+   "reference": "SA-3011",
+   "date": "2026-07-01",
+   "department": "Sales",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "1782.01",
+   "approved_by": "H. Northcott",
+   "source_file": "Sales_Q3_Spend.xlsx"
+  },
+  {
+   "reference": "FI-3002",
+   "date": "2026-07-02",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "20.25",
+   "approved_by": "S. Osgood",
+   "source_file": "Finance_GL_Export.xlsx"
+  },
+  {
+   "reference": "FI-3056",
+   "date": "2026-07-02",
+   "department": "Finance",
+   "vendor": "Granite Fleet Rental",
+   "category": "Vehicles",
+   "amount": "2561.17",
+   "approved_by": "S. Osgood",
+   "source_file": "Finance_GL_Export.xlsx"
+  },
+  {
+   "reference": "OP-3033",
+   "date": "2026-07-02",
+   "department": "Operations",
+   "vendor": "Marlow Office Supply",
+   "category": "Office Supplies",
+   "amount": "1799.06",
+   "approved_by": "R. Calloway",
+   "source_file": "Operations_Q3_Expenses.xlsx"
+  },
+  {
+   "reference": "OP-3064",
+   "date": "2026-07-02",
+   "department": "Operations",
+   "vendor": "Summit Ridge Utilities",
+   "category": "Utilities",
+   "amount": "645.71",
+   "approved_by": "R. Calloway",
+   "source_file": "Operations_Q3_Expenses.xlsx"
+  },
+  {
+   "reference": "SA-3030",
+   "date": "2026-07-02",
+   "department": "Sales",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "2238.22",
+   "approved_by": "H. Northcott",
+   "source_file": "Sales_Q3_Spend.xlsx"
+  },
+  {
+   "reference": "FI-3009",
+   "date": "2026-07-03",
+   "department": "Finance",
+   "vendor": "Bluestem Software",
+   "category": "Software",
+   "amount": "1972.64",
+   "approved_by": "S. Osgood",
+   "source_file": "Finance_GL_Export.xlsx"
+  },
+  {
+   "reference": "FI-3014",
+   "date": "2026-07-03",
+   "department": "Finance",
+   "vendor": "Tidewater Freight",
+   "category": "Shipping",
+   "amount": "563.35",
+   "approved_by": "S. Osgood",
+   "source_file": "Finance_GL_Export.xlsx"
+  }
+ ],
+ "change_sample": [
+  {
+   "reference": "SA-3001",
+   "field": "date",
+   "before": "07/04/2026",
+   "after": "2026-07-04",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3001",
+   "field": "vendor",
+   "before": "ORCHARD LANE STAFFING",
+   "after": "Orchard Lane Staffing",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3001",
+   "field": "amount",
+   "before": "$708.78",
+   "after": "708.78",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3002",
+   "field": "date",
+   "before": "08/11/2026",
+   "after": "2026-08-11",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3002",
+   "field": "vendor",
+   "before": "Orchard  Lane Staffing",
+   "after": "Orchard Lane Staffing",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3002",
+   "field": "amount",
+   "before": "$2,004.78",
+   "after": "2004.78",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3003",
+   "field": "date",
+   "before": "09/04/2026",
+   "after": "2026-09-04",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3003",
+   "field": "vendor",
+   "before": "granite fleet rental",
+   "after": "Granite Fleet Rental",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3003",
+   "field": "amount",
+   "before": "$987.46",
+   "after": "987.46",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3004",
+   "field": "date",
+   "before": "08/30/2026",
+   "after": "2026-08-30",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3004",
+   "field": "amount",
+   "before": "$143.51",
+   "after": "143.51",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3005",
+   "field": "date",
+   "before": "09/12/2026",
+   "after": "2026-09-12",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3005",
+   "field": "amount",
+   "before": "$834.99",
+   "after": "834.99",
+   "note": "standardized"
+  },
+  {
+   "reference": "SA-3006",
+   "field": "date",
+   "before": "07/04/2026",
+   "after": "2026-07-04",
+   "note": "standardized"
+  }
+ ],
+ "seconds": 0.46
+}

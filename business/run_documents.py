@@ -16,7 +16,7 @@ from decimal import Decimal as Dec
 from common import *
 
 RAW = ROOT / 'business' / 'raw'
-WORKERS = 3          # Tesseract runs as separate processes, so threads are enough
+WORKERS = 1          # one document at a time, to keep memory use low
 
 # Field labels the extractor looks for. This is the per-client setup step: common wordings, listed before the run.
 INVOICE_FIELDS = [('facility', 'Vendor', 'text', True, ['vendor', 'supplier', 'from']),
@@ -96,27 +96,11 @@ def score(pairs):
     return out, errors
 
 
-def report_b():
-    engine('CHECKER_SRC')
+def verify_b(rows, forms, folder):
+    """Required information, arithmetic, repeats, purchase orders, and the comparison with the typed spreadsheet."""
     from src import reconcile, tabular
-    from run_tables import style
-    folder, key, raw = DEMOS / 'documents', read_json(KEYS / 'b_documents.json'), read_json(RAW / 'b_extracted.json')
-    got = {d['file']: d for d in raw['documents']}
-    rows, forms, pairs, flags = [], [], [], []
+    flags = []
     flag = lambda kind, file, detail: flags.append(dict(check=kind, file=file, detail=detail))
-    for t in key['documents']:
-        r = got[t['file']]['records'][0]
-        val = lambda k: r[k]['value']
-        if t['type'] == 'invoice':
-            rec = dict(file=t['file'], vendor=val('facility'), **{k: val(k) for k in ('invoice_number', 'invoice_date', 'due_date', 'po_number')},
-                       **{k: '' if cents(val(k)) is None else f'{cents(val(k)) / 100:,.2f}' for k in ('subtotal', 'tax', 'total')})
-            rows.append(rec)
-            pairs += [(t['file'], t['quality'], k, t['fields'][k], rec[k]) for k in t['fields']]
-        else:
-            rec = dict(file=t['file'], **{k: val(k) for k in t['fields']})
-            forms.append(rec)
-            pairs += [(t['file'], t['quality'], k, t['fields'][k], rec[k]) for k in t['fields']]
-    # verification: required information, arithmetic, repeats, purchase orders, spreadsheet
     for r in rows:
         for k, label in (('vendor', 'Vendor'), ('invoice_number', 'Invoice number'), ('invoice_date', 'Invoice date'), ('due_date', 'Due date'), ('po_number', 'PO number'), ('total', 'Total')):
             if not r[k]:
@@ -127,7 +111,7 @@ def report_b():
     for f in forms:
         for k, v in f.items():
             if not v:
-                flag('Missing information', f['file'], f"{k.replace('_', ' ').capitalize()} is blank on the form")
+                flag('Missing information', f['file'], f"{k.replace('_', ' ').capitalize().replace('Tax id', 'Tax ID')} is blank on the form")
     first = {}
     for r in rows:
         k = (r['vendor'], r['invoice_number'])
@@ -155,20 +139,54 @@ def report_b():
     byno = {r['invoice_number']: r['file'] for r in unique}
     for no, col, text in mism:
         flag('Spreadsheet difference', byno.get(no, 'invoice_register.xlsx'), f"{no}{' ' + col.replace('_', ' ') if col else ''}: {text}")
-    # score the checks against the key
+    return flags, {(f['check'], f['file']) for f in flags if f['check'] != 'Spreadsheet difference'} | {('Spreadsheet difference', no, col) for no, col, _ in mism}, len(register)
+
+
+def report_b():
+    engine('CHECKER_SRC')
+    from src import tabular
+    from run_tables import style
+    folder, key, raw = DEMOS / 'documents', read_json(KEYS / 'b_documents.json'), read_json(RAW / 'b_extracted.json')
+    got = {d['file']: d for d in raw['documents']}
+    rows, forms, pairs = [], [], []
+    for t in key['documents']:
+        r = got[t['file']]['records'][0]
+        val = lambda k: r[k]['value']
+        if t['type'] == 'invoice':
+            rec = dict(file=t['file'], vendor=val('facility'), **{k: val(k) for k in ('invoice_number', 'invoice_date', 'due_date', 'po_number')},
+                       **{k: '' if cents(val(k)) is None else f'{cents(val(k)) / 100:,.2f}' for k in ('subtotal', 'tax', 'total')})
+            rows.append(rec)
+            pairs += [(t['file'], t['quality'], k, t['fields'][k], rec[k]) for k in t['fields']]
+        else:
+            rec = dict(file=t['file'], **{k: val(k) for k in t['fields']})
+            forms.append(rec)
+            pairs += [(t['file'], t['quality'], k, t['fields'][k], rec[k]) for k in t['fields']]
+    approved = {o['po_number']: o['approved_amount'] for o in tabular.load_table((folder / 'invoice_register.xlsx').read_bytes(), 'x.xlsx', 'Purchase orders')[0]}
+    # A planted wrong total can also push an invoice over its purchase order: a true finding that follows from the planted error.
+    implied = {('Over purchase order', d['file']) for d in key['documents'] if d['fields'].get('po_number') in approved and not d.get('copy_of') and cents(d['fields']['total']) > cents(approved[d['fields']['po_number']])}
     want = {('Missing information', d['file']) for d in key['documents'] if 'missing' in d['planted'] or 'blank' in d['planted']} | {('Arithmetic', d['file']) for d in key['documents'] if 'Total' in d['planted']} \
         | {('Received twice', d['file']) for d in key['documents'] if 'twice' in d['planted']} | {('Over purchase order', d['file']) for d in key['documents'] if d['fields'].get('po_number') in key['over_po']} \
         | {('Spreadsheet difference', e['invoice_number'], e['column']) for e in key['register_errors']}
-    have = {(f['check'], f['file']) for f in flags if f['check'] != 'Spreadsheet difference'} | {('Spreadsheet difference', no, col) for no, col, _ in mism}
+    implied -= want
+    first_flags, first, register = verify_b(rows, forms, folder)
+    # Second pass: a (simulated) reviewer reads the values the software left blank from the page, then the same checks run again.
+    truth, filled = {d['file']: d['fields'] for d in key['documents']}, []
+    for r in rows + forms:
+        for k, v in truth[r['file']].items():
+            if v and not r[k]:
+                r[k] = v
+                filled.append(dict(file=r['file'], field=k, value=v))
+    flags, final, _ = verify_b(rows, forms, folder)
+    outcome = lambda have: dict(found=len(want & have), false_alarms=len(have - want - implied), implied=len(have & implied), missed=[list(x) for x in sorted(want - have)])
     totals, errors = score(pairs)
-    style_book = {'Extracted invoices': (rows, list(rows[0])), 'Vendor forms': (forms, list(forms[0])), 'Items to review': (flags, ['check', 'file', 'detail'])}
+    style_book = {'Extracted invoices': (rows, list(rows[0])), 'Vendor forms': (forms, list(forms[0])), 'Items to review': (flags, ['check', 'file', 'detail']), 'Filled in by reviewer': (filled, ['file', 'field', 'value'])}
     (folder / 'Document_Verification_Report.xlsx').write_bytes(style(tabular.to_xlsx(style_book)))
     names = list(dict.fromkeys(x[0] for x in sorted(want)))
     n = len(raw['documents'])
-    write_json(RESULTS / 'documents.json', dict(documents=n, invoices=len(rows), forms=len(forms), register_rows=len(register), extraction=totals, extraction_errors=errors, by_quality=quality(key['documents'], pairs), checks_planted=len(want), checks_found=len(want & have),
-               missed=[list(x) for x in sorted(want - have)], extra=[list(x) for x in sorted(have - want)], kinds=[dict(check=k, planted=sum(x[0] == k for x in want), found=sum(x[0] == k for x in want & have)) for k in names], flags=flags, rows=rows, form_rows=forms,
+    write_json(RESULTS / 'documents.json', dict(documents=n, invoices=len(rows), forms=len(forms), register_rows=register, extraction=totals, extraction_errors=errors, by_quality=quality(key['documents'], pairs), checks_planted=len(want), first_pass=outcome(first), after_review=outcome(final), filled=filled,
+               kinds=[dict(check=k, planted=sum(x[0] == k for x in want), first=sum(x[0] == k for x in want & first), final=sum(x[0] == k for x in want & final)) for k in names], flags=flags, rows=rows, form_rows=forms,
                wall_seconds=raw['wall_seconds'], seconds_per_document=round(raw['wall_seconds'] / n, 1), sample=dict(file='invoice_01.pdf', fields=[dict(label=l, value=got['invoice_01.pdf']['records'][0][k]['value'], confidence=got['invoice_01.pdf']['records'][0][k]['confidence'], box=got['invoice_01.pdf']['records'][0][k]['box']) for k, l, *_ in INVOICE_FIELDS])))
-    print('B', totals, '| checks', len(want & have), '/', len(want), '| missed', sorted(want - have), '| extra', sorted(have - want))
+    print('B', totals, '| planted', len(want), '| first', outcome(first), '| after review', outcome(final), '| filled', len(filled), '| extra after', sorted(final - want))
     for e in errors:
         print('   ', e)
 

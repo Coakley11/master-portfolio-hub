@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data quality checking demonstration | Daniel AI Suite</title>
+  <meta name="description" content="An order file with 427 records and 65 errors we planted on purpose. See which ones the Checker finds and what a corrected file looks like.">
+  <link rel="canonical" href="https://coakley11.github.io/master-portfolio-hub/demo-data-quality.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Data quality checking demonstration | Daniel AI Suite">
+  <meta property="og:description" content="An order file with 427 records and 65 errors we planted on purpose. See which ones the Checker finds and what a corrected file looks like.">
+  <meta property="og:url" content="https://coakley11.github.io/master-portfolio-hub/demo-data-quality.html">
+  <meta property="og:image" content="https://coakley11.github.io/master-portfolio-hub/assets/social-card-services.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f1419">
+  <link rel="icon" href="assets/brand/suite-mark.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/professional.css">
+  <link rel="stylesheet" href="css/refresh.css">
+  <link rel="stylesheet" href="css/business.css">
+</head>
+<body data-page="demos">
+  <header class="site-header"><div class="header-inner">
+    <a href="index.html" class="logo logo-mark"><span>Daniel AI Suite<small>Business data services</small></span></a>
+    <nav><ul class="nav-links"></ul></nav>
+  </div></header>
+  <main id="main">
+  <section class="hero hero--compact hero-biz"><div class="container">
+      <p class="hero-eyebrow">Demonstration A</p><h1>Data quality checking</h1>
+      <p class="hero-lead">An order file with 427 records and 65 errors we planted on purpose. See which ones the Checker finds and what a corrected file looks like.</p>
+      <div class="badges"><span class="status-badge status--live">Real engine output</span><span class="tech-tag">Recorded December 20, 2026</span><span class="tech-tag">Fictional data: Harborlight Supply Co.</span></div>
+      <div class="kpi-row"><div class="kpi"><b>427</b><span>records checked</span></div><div class="kpi"><b>65 of 65</b><span>planted errors found</span></div><div class="kpi"><b>under 1 s</b><span>checking time</span></div><div class="kpi"><b>62</b><span>corrections logged</span></div></div>
+    </div></section>
+  <section class="section section--alt" id="exchange"><div class="container"><div class="grid-3">
+      <article class="card"><h2 class="card-title">You send</h2><p>Your order, customer or product file (Excel or CSV) and the rules it should follow.</p></article><article class="card"><h2 class="card-title">We do</h2><p>Test every record, correct formatting, and look up or query anything that needs a decision.</p></article><article class="card"><h2 class="card-title">You receive</h2><p>A corrected file, a report of every problem, and a log of every change.</p></article>
+    </div></div></section>
+  <section class="section" id="try"><div class="container">
+      <h2 class="section-title">Walk through it</h2>
+      <p class="section-desc">Look at the original data, then run it. This page replays a recorded run of our software, so you see its actual output without uploading anything.</p>
+      <div id="demo-app" data-demo="data-quality"><noscript><p>The walkthrough needs JavaScript. The measured results are below.</p></noscript></div>
+    </div></section>
+  <section class="section section--alt" id="results"><div class="container prose">
+      <h2 class="section-title">Measured results</h2>
+      <p>We planted 65 errors of known type, then counted how many were found. The standard automatic scan found <strong>59</strong> with no setup. Adding this client's business rules and one calculation check brought the total to <strong>65 of 65</strong>. No planted error was missed on this file. There was one false alarm: a correct but unusually small amount was flagged for a second look.</p>
+          <div class="table-wrap"><table class="data-table demo-table--fit"><thead><tr><th scope=col>Type of error</th><th scope=col>Planted</th><th scope=col>Found by the automatic scan</th><th scope=col>Found with client rules added</th></tr></thead><tbody><tr><td>Missing information</td><td>13</td><td>13</td><td>13</td></tr><tr><td>Incorrect formatting</td><td>16</td><td>16</td><td>16</td></tr><tr><td>Potential discrepancies</td><td>8</td><td>2</td><td>8</td></tr><tr><td>Invalid values</td><td>10</td><td>10</td><td>10</td></tr><tr><td>Inconsistent information</td><td>11</td><td>11</td><td>11</td></tr><tr><td>Duplicate records</td><td>7</td><td>7</td><td>7</td></tr></tbody></table></div>
+          <p>In the corrected file, 0 cells still differ from the true values, and re-running every check leaves 7 items: the order numbers used twice, which only the client can resolve, and the one unusual but correct amount.</p>
+      <p class="engine-note">Figures describe this fictional sample, which we wrote ourselves with its answer key fixed before the software was run. Your files will differ, which is what a pilot measures. Processing time was measured on an ordinary laptop.</p>
+    </div></section>
+  <section class="section" id="value"><div class="container"><div class="grid-2">
+      <div class="prose"><h2 class="section-title">What it means for your business</h2><p>A weekly order or customer export can be checked in seconds, so people spend their time on the records that need a decision instead of reading every row.</p><p>You would not need this software yourself. You send the files, we run the process, and finished work comes back for a fixed price or a monthly fee.</p>
+        <h3>How the run was done</h3><ul><li>The automatic scan and the business-rule engine are the Daniel AI Data Quality Checker, unchanged.</li><li>The calculation check (quantity × price = total) is a small rule written for this file, the kind of customization a client project includes.</li><li>Of 62 corrections, 9 were made by the software and the rest by a reviewer. In this demonstration the reviewer’s answers come from the answer key.</li></ul></div>
+      <form class="card calc" id="time-calc"><h3>Estimate your time saving</h3><p>These starting values are assumptions, not measurements. Replace them with your own.</p>
+        <label>Records per month<input type="number" name="items" min="0" value="427"></label>
+        <label>Minutes each, done by hand<input type="number" name="manual" min="0" step="0.5" value="1"></label>
+        <label>Share that needs a person to look (%)<input type="number" name="share" min="0" max="100" value="15"></label>
+        <label>Minutes for each of those<input type="number" name="review" min="0" step="0.5" value="2"></label>
+        <label>Hours to run and deliver, per month<input type="number" name="setup" min="0" step="0.5" value="1"></label>
+        <div id="time-out" aria-live="polite"></div></form>
+    </div></div></section>
+  <section class="section section--alt"><div class="container"><h2 class="section-title">Other demonstrations</h2><ul class="link-list"><li><a href="demo-documents.html">Document processing and verification</a></li><li><a href="demo-excel-automation.html">Excel automation</a></li><li><a href="demo-reconciliation.html">Financial data reconciliation</a></li><li><a href="demo-radiology.html">Radiology administrative processing</a></li><li><a href="demo-reporting.html">Data analysis and reporting</a></li><li><a href="services.html">All services</a></li></ul></div></section>
+<section class="section section--cta" id="start"><div class="container cta-panel"><div class="cta-content">
+      <h2>Try it on your own work</h2>
+      <p>A paid pilot is a small, fixed-fee piece of your real work: one file, one batch or one month. We do the work with our own software and return the result, the error report and the time it took. You have nothing to buy or install.</p>
+      <div class="cta-buttons cta-buttons--wrap"><a class="btn btn-primary" href="mailto:daniel.cohen11@yahoo.com?subject=Request%20a%20Paid%20Pilot%3A%20Data%20quality%20checking&amp;body=We%20would%20like%20to%20start%20with%20a%20small%20paid%20pilot.%0A%0ACompany%3A%0ATask%20to%20test%3A%0ASample%20we%20could%20share%20%28de-identified%20or%20fictional%29%3A%0AWhat%20a%20good%20result%20looks%20like%3A%0A">Request a Paid Pilot</a><a class="btn btn-secondary" href="mailto:daniel.cohen11@yahoo.com?subject=Request%20a%20Quote%3A%20Data%20quality%20checking&amp;body=I%20would%20like%20a%20quote.%0A%0ACompany%3A%0AWork%20to%20be%20done%3A%0AApproximate%20volume%20and%20how%20often%3A%0ACurrent%20format%20%28Excel%2C%20CSV%2C%20PDF%2C%20paper%20scans%29%3A%0ADeadline%3A%0A">Request a Quote</a><a class="btn btn-secondary" href="mailto:daniel.cohen11@yahoo.com?subject=Request%20a%20Demonstration%3A%20Data%20quality%20checking&amp;body=I%20would%20like%20to%20see%20a%20demonstration.%0A%0ACompany%3A%0AWhat%20we%20process%20%28files%2C%20documents%2C%20volumes%29%3A%0AGood%20times%20to%20talk%3A%0A">Request a Demonstration</a><a class="btn btn-secondary" href="mailto:daniel.cohen11@yahoo.com?subject=Outsource%20a%20Project%3A%20Data%20quality%20checking&amp;body=We%20have%20a%20one-time%20project%20to%20outsource.%0A%0ACompany%3A%0AProject%3A%0AVolume%20and%20format%3A%0ADeadline%3A%0A">Outsource a Project</a><a class="btn btn-secondary" href="mailto:daniel.cohen11@yahoo.com?subject=Discuss%20a%20Recurring%20Service%20Arrangement%3A%20Data%20quality%20checking&amp;body=We%20would%20like%20to%20discuss%20recurring%20work.%0A%0ACompany%3A%0AWork%20that%20repeats%20%28daily%2C%20weekly%2C%20monthly%29%3A%0AVolume%20per%20period%3A%0A">Discuss a Recurring Service Arrangement</a></div>
+      <p class="contact-line">Or write to <a href="mailto:daniel.cohen11@yahoo.com">daniel.cohen11@yahoo.com</a>. Please do not email patient, client or other confidential records. Describe the work first; a safe way to share a sample is agreed before anything is sent.</p>
+    </div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>Daniel AI Suite · Business data services and software · Founded by Daniel Cohen</p></div></footer>
+  <script src="js/site-nav.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/demo.js"></script>
+</body>
+</html>

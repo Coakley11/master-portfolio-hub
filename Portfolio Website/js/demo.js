@@ -8,7 +8,7 @@
   const esc = window.Portfolio.esc;
   const fmt = n => Number(n).toLocaleString('en-US');
   const money = n => (Number(n) < 0 ? '-$' : '$') + Math.abs(Number(n)).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const cap = s => String(s).replace(/_/g, ' ').replace(/^./, c => c.toUpperCase());
+  const cap = s => String(s).replace(/_/g, ' ').replace(/^./, c => c.toUpperCase()).replace(/\b(id|po)\b/gi, m => m.toUpperCase());
 
   function parseCsv(text) {
     const rows = []; let row = [], cell = '', q = false;
@@ -37,12 +37,12 @@
     const draw = () => {
       const part = rows.slice(page * size, page * size + size);
       const pages = Math.max(1, Math.ceil(rows.length / size));
-      box.innerHTML = `<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(opts.caption || 'Table')}"><table class="data-table demo-table"><caption>${esc(opts.caption || '')}</caption>
+      box.innerHTML = `<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(opts.caption || 'Table')}"><table class="data-table demo-table${cols.length <= 4 ? ' demo-table--fit' : ''}"><caption>${esc(opts.caption || '')}</caption>
         <thead><tr>${cols.map(c => `<th scope="col">${esc(opts.label ? opts.label(c) : cap(c))}</th>`).join('')}</tr></thead>
         <tbody>${part.map(r => `<tr>${cols.map(c => {
           const hot = opts.mark && opts.mark(r, c);
           const v = opts.cell ? opts.cell(r, c) : null;
-          return `<td${hot ? ' class="cell-flag"' : ''}>${v != null ? v : (r[c] === '' || r[c] == null) ? '<span class="blank">(blank)</span>' : esc(r[c])}</td>`;
+          return `<td class="${hot ? 'cell-flag' : ''}${String(r[c]).length > 42 ? ' wrap' : ''}">${v != null ? v : (r[c] === '' || r[c] == null) ? '<span class="blank">(blank)</span>' : esc(r[c])}</td>`;
         }).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length}">Nothing to show for this filter.</td></tr>`}</tbody></table></div>
         ${pages > 1 ? `<div class="pager"><button type="button" class="btn btn-ghost btn-sm" data-p="-1" ${page ? '' : 'disabled'}>Previous</button><span>Page ${page + 1} of ${pages} · ${fmt(rows.length)} rows</span><button type="button" class="btn btn-ghost btn-sm" data-p="1" ${page < pages - 1 ? '' : 'disabled'}>Next</button></div>` : ''}`;
       box.querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', () => { page += Number(b.dataset.p); draw(); }));
@@ -150,8 +150,9 @@
           `<div class="doc-strip">${['invoice_01', 'invoice_02', 'invoice_03', 'invoice_20', 'vendor_form_2'].map(n => `<a href="${A}${n.startsWith('v') ? 'forms' : 'invoices'}/${n}.pdf" target="_blank" rel="noopener"><img src="${A}preview/${n}.jpg" alt="Fictional sample: ${cap(n)}" width="425" height="550" loading="lazy"><span>${cap(n)} (PDF)</span></a>`).join('')}</div>`),
         panels: [
           ['What was read', () => readView(d.sample, A + 'preview/invoice_01.jpg')],
-          ['Extracted records', () => stack(table(d.rows, { cols: ['file', 'vendor', 'invoice_number', 'invoice_date', 'due_date', 'po_number', 'subtotal', 'tax', 'total'], mark: (r, c) => !r[c], caption: 'Invoices turned into a spreadsheet; blanks go to a person instead of being guessed' }),
+          ['Extracted records', () => stack(table(d.rows, { cols: ['file', 'vendor', 'invoice_number', 'invoice_date', 'due_date', 'po_number', 'subtotal', 'tax', 'total'], mark: (r, c) => !r[c], caption: 'Invoices turned into a spreadsheet, after a reviewer filled in the values the software had left blank' }),
             table(d.form_rows, { mark: (r, c) => !r[c], caption: 'Vendor forms' }))],
+          ['Sent to a person', () => stack('<p>The software left these values blank because it was not sure of them. A reviewer read them from the page, and the checks ran again.</p>', table(d.filled, { caption: 'Values filled in by the reviewer' }))],
           ['Problems found', () => filtered(d.flags, 'check', { cols: ['check', 'file', 'detail'], caption: 'Missing information, arithmetic, repeats, purchase orders and spreadsheet differences' })],
           ['Reports to download', () => html(files([['Document_Verification_Report.xlsx', 'Verification report (Excel)', 'Extracted invoices, forms and items to review'], ['invoice_register.xlsx', 'Invoice spreadsheet as typed (Excel)', 'With planted typing errors, plus purchase orders'],
             ['invoices/invoice_01.pdf', 'Sample invoice (PDF)', 'Clean'], ['invoices/invoice_20.pdf', 'Sample invoice (PDF)', 'Poor fax'], ['forms/vendor_form_2.pdf', 'Sample vendor form (PDF)', 'Tax ID left blank']]))]
@@ -162,13 +163,13 @@
       const d = await getJson('data/demos/excel-automation.json');
       const sum = (k, name) => table(d.tables[k].map(r => ({ [name]: r[k], records: r.records, total: money(r.total) })), { caption: `Spend by ${name}`, size: 9 });
       return {
-        steps: [`Opening ${d.workbooks} workbooks, ${d.sheets} sheets`, 'Finding the header row in each sheet', 'Matching different column names', 'Standardising dates, amounts, suppliers and categories', 'Checking for gaps and repeated bills', 'Writing one report'],
+        steps: [`Opening ${d.workbooks} workbooks, ${d.sheets} sheets`, 'Finding the header row in each sheet', 'Matching different column names', 'Standardizing dates, amounts, suppliers and categories', 'Checking for gaps and repeated bills', 'Writing one report'],
         original: () => stack('<p>Four departments, four habits: different column names, date styles, currency formats and spellings. One workbook has a sheet per month; another has title rows above the table.</p>',
           ...Object.entries(d.before).map(([f, b]) => table(b.rows.slice(0, 4), { cols: b.header, label: c => c, caption: `${f} · ${b.department} · sheets: ${b.sheets.join(', ')} (first rows)` }))),
         panels: [
-          ['One clean table', () => stack(`<p>${fmt(d.records)} records in one layout. ${fmt(d.standardised)} cells were standardised and each change is logged.</p>`, table(d.after, { caption: 'Consolidated table (first rows, by date)' }),
+          ['One clean table', () => stack(`<p>${fmt(d.records)} records in one layout. ${fmt(d.standardized)} cells were standardized and each change is logged.</p>`, table(d.after, { caption: 'Consolidated table (first rows, by date)' }),
             table(d.change_sample, { cols: ['reference', 'field', 'before', 'after'], mark: (r, c) => c === 'before', caption: 'Before and after: examples from the change log' }))],
-          ['Summary report', () => { const g = document.createElement('div'); g.className = 'grid-2'; g.append(sum('department', 'department'), sum('month', 'month'), sum('category', 'category'), sum('vendor', 'supplier')); return stack(`<p>Total spend ${money(d.total)}, equal to the control total worked out separately from the source data.</p>`, g); }],
+          ['Summary report', () => { const g = document.createElement('div'); g.className = 'grid-2 grid-2--fixed'; g.append(sum('department', 'department'), sum('month', 'month'), sum('category', 'category'), sum('vendor', 'supplier')); return stack(`<p>Total spend ${money(d.total)}, equal to the control total worked out separately from the source data.</p>`, g); }],
           ['Items to review', () => table(d.review, { caption: 'Blank cells and bills submitted by two departments' })],
           ['Reports to download', () => html(files([['Consolidated_Q3_Spend_Report.xlsx', 'Finished report (Excel)', 'Four summaries, full table, items to review, change log'], ...Object.keys(d.before).map(f => [f, f, `${d.before[f].department} original`])]))]
         ]
@@ -181,9 +182,9 @@
         original: () => stack(table(inv, { size: 6, caption: 'Vendor invoices' }), table(pay, { size: 6, caption: 'Payment ledger' }), table(bank, { size: 6, caption: 'Bank statement' })),
         panels: [
           ['Summary', () => stack(table(d.summary.map(r => ({ finding: r.finding, items: r.items, amount: money(r.amount) })), { caption: `As of ${d.as_of}` }), table(d.aging.map(r => ({ age: r.age, invoices: r.invoices, balance: money(r.balance) })), { caption: 'Outstanding balances by age' }))],
-          ['Discrepancies', () => stack(filtered(d.findings, 'finding', { cols: ['finding', 'ref', 'amount', 'detail'], caption: 'Every finding, with the reason' }),
-            d.cleared.length ? table(d.cleared, { caption: 'Checked and cleared: looked like double payments, but are instalments' }) : null)],
-          ['Outstanding balances', () => table(d.balances, { caption: 'Unpaid and partly paid invoices' })],
+          ['Discrepancies', () => stack(filtered(d.findings, 'finding', { cols: ['finding', 'ref', 'amount', 'detail'], cell: (r, c) => c === 'amount' ? money(r[c]) : null, caption: 'Every finding, with the reason' }),
+            d.cleared.length ? table(d.cleared, { caption: 'Checked and cleared: looked like double payments, but are installments' }) : null)],
+          ['Outstanding balances', () => table(d.balances, { cell: (r, c) => ['invoice_amount', 'paid', 'balance'].includes(c) ? money(r[c]) : null, caption: 'Unpaid and partly paid invoices' })],
           ['Reports to download', () => html(files([['Reconciliation_Report.xlsx', 'Reconciliation report (Excel)', 'Summary, findings, balances, cleared items'], ['vendor_invoices.csv', 'Vendor invoices (CSV)', `${d.invoices} records`], ['payment_ledger.csv', 'Payment ledger (CSV)', `${d.payments} records`], ['bank_statement.csv', 'Bank statement (CSV)', `${d.bank} lines`], ['answer_key.csv', 'Answer key (CSV)', 'The discrepancies we planted']]))]
         ]
       };
@@ -191,7 +192,7 @@
     'radiology-admin': async () => {
       const d = await getJson('data/demos/radiology-admin.json');
       return {
-        steps: [`Reading ${d.documents} scanned documents (OCR)`, 'Extracting case details', 'Organising one line per examination', 'Checking required fields and dates', 'Looking for repeated cases', 'Preparing the administrative report'],
+        steps: [`Reading ${d.documents} scanned documents (OCR)`, 'Extracting case details', 'Organizing one line per examination', 'Checking required fields and dates', 'Looking for repeated cases', 'Preparing the administrative report'],
         original: () => stack(`<p>${d.documents} invented request forms, referral letters and study sheets. No real patient, physician, law firm or facility appears in any of them.</p>`,
           `<div class="doc-strip">${['case_doc_01', 'case_doc_02', 'case_doc_03', 'case_doc_07', 'case_doc_19'].map(n => `<a href="${A}documents/${n}.pdf" target="_blank" rel="noopener"><img src="${A}preview/${n}.jpg" alt="Fictional sample: ${cap(n)}" width="425" height="550" loading="lazy"><span>${cap(n)} (PDF)</span></a>`).join('')}</div>`),
         panels: [
@@ -210,7 +211,7 @@
         steps: [`Reading ${fmt(d.records)} sales records`, 'Profiling every column', 'Grouping by month, store and category', 'Testing which differences are larger than chance', 'Writing the report'],
         original: () => table(rows, { caption: 'Pine & Paper Stationers (fictional): twelve months of sales' }),
         panels: [
-          ['Trends', () => { const g = document.createElement('div'); g.className = 'grid-2'; g.append(bars('Revenue by month', monthly, 'label', 'revenue', v => '$' + fmt(Math.round(v))), bars('Online share of revenue, by month', monthly, 'label', 'online_share', v => v + '%'), bars('Units per sale, by month', monthly, 'label', 'units_per_sale', v => String(v)), bars('Return rate by store', d.stores, 'store', 'return_rate', v => v + '%')); return g; }],
+          ['Trends', () => { const g = document.createElement('div'); g.className = 'grid-2 grid-2--fixed'; g.append(bars('Revenue by month', monthly, 'label', 'revenue', v => '$' + fmt(Math.round(v))), bars('Online share of revenue, by month', monthly, 'label', 'online_share', v => v + '%'), bars('Units per sale, by month', monthly, 'label', 'units_per_sale', v => String(v)), bars('Return rate by store', d.stores, 'store', 'return_rate', v => v + '%')); return g; }],
           ['What it means', () => html(document.getElementById('demo-insights').innerHTML)],
           ['Tables', () => stack(table(d.stores.map(s => ({ store: s.store, sales: s.sales, revenue: money(s.revenue), average_sale: money(s.average_sale), returns: s.returns, return_rate: s.return_rate + '%' })), { caption: 'By store' }), table(d.categories.map(s => ({ category: s.category, revenue: money(s.revenue) })), { caption: 'By category' }))],
           ['Reports to download', () => html(files([['Sales_Insights_Report.xlsx', 'Sales insights report (Excel)', 'Summary, months, stores, categories, findings'], ['sales_records.csv', 'Sales records (CSV)', `${fmt(d.records)} records`]]))]
@@ -273,6 +274,6 @@
   document.addEventListener('DOMContentLoaded', async () => {
     calculator();
     try { mount(await DEMOS[id]()); }
-    catch (e) { console.error(e); root.innerHTML = '<p>The demonstration could not be loaded. The results are summarised below, and the sample files are linked there.</p>'; }
+    catch (e) { console.error(e); root.innerHTML = '<p>The demonstration could not be loaded. The results are summarized below, and the sample files are linked there.</p>'; }
   });
 })();

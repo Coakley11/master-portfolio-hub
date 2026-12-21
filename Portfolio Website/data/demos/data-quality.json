@@ -1,0 +1,1409 @@
+{
+ "records": 427,
+ "columns": 12,
+ "planted": 65,
+ "found": {
+  "automatic": 59,
+  "rules": 44,
+  "calculation": 8,
+  "all": 65
+ },
+ "raw_findings": {
+  "automatic": 67,
+  "rules": 53,
+  "calculation": 8
+ },
+ "findings": [
+  {
+   "row": 24,
+   "order_id": "HL-10023",
+   "column": "customer_name",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 34,
+   "order_id": "HL-10033",
+   "column": "email",
+   "value": "jordan.langford43 at example.com",
+   "severity": "Definite error",
+   "message": "Value does not have a valid basic email structure.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 36,
+   "order_id": "HL-10035",
+   "column": "unit_price",
+   "value": "$12.50",
+   "severity": "Needs review",
+   "message": "Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 40,
+   "order_id": "HL-10039",
+   "column": "order_total",
+   "value": "127330.00",
+   "severity": "Needs review",
+   "message": "Far from the positive-value distribution in this column; not evidence of an incorrect amount.",
+   "checks": [
+    "automatic",
+    "calculation"
+   ]
+  },
+  {
+   "row": 41,
+   "order_id": "HL-10040",
+   "column": "email",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 48,
+   "order_id": "HL-10047",
+   "column": "order_date",
+   "value": "2026-09-31",
+   "severity": "Definite error",
+   "message": "Impossible calendar date or unsupported date format.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 50,
+   "order_id": "HL-10049",
+   "column": "status",
+   "value": "Compleeted",
+   "severity": "Needs review",
+   "message": "Rare category label resembles one repeated label; this may be legitimate.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 51,
+   "order_id": "HL-10050",
+   "column": "order_total",
+   "value": "113.49",
+   "severity": "Likely error",
+   "message": "7 x 13.83 = 96.81, but the file says 113.49.",
+   "checks": [
+    "calculation"
+   ]
+  },
+  {
+   "row": 52,
+   "order_id": "HL-10051",
+   "column": "quantity",
+   "value": "-20",
+   "severity": "Needs review",
+   "message": "Negative business value may be a refund, credit or data-entry error.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 54,
+   "order_id": "HL-10053",
+   "column": "order_date, ship_date",
+   "value": "2026-07-12 | 2026-07-03",
+   "severity": "Rule broken",
+   "message": "Expected order_date <= ship_date",
+   "checks": [
+    "rules"
+   ]
+  },
+  {
+   "row": 54,
+   "order_id": "HL-10053",
+   "column": "ship_date",
+   "value": "2026-07-03",
+   "severity": "Likely error",
+   "message": "ship_date is earlier than order_date.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 83,
+   "order_id": "HL-10082",
+   "column": "region",
+   "value": " West ",
+   "severity": "Needs review",
+   "message": "Leading/trailing or repeated label spacing may be unintended.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 84,
+   "order_id": "HL-10083",
+   "column": "quantity",
+   "value": "0",
+   "severity": "Needs review",
+   "message": "A quantity of zero is unusual for a recorded line item.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 86,
+   "order_id": "HL-10085",
+   "column": "region",
+   "value": " West ",
+   "severity": "Needs review",
+   "message": "Leading/trailing or repeated label spacing may be unintended.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 105,
+   "order_id": "HL-10104",
+   "column": "quantity",
+   "value": "twelve",
+   "severity": "Definite error",
+   "message": "Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 118,
+   "order_id": "HL-10117",
+   "column": "phone",
+   "value": "(503) 555-018",
+   "severity": "Needs review",
+   "message": "9 digits where this column uses 10.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 121,
+   "order_id": "HL-10120",
+   "column": "email",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 127,
+   "order_id": "HL-10126",
+   "column": "email",
+   "value": "jordan.calloway25 at example.com",
+   "severity": "Definite error",
+   "message": "Value does not have a valid basic email structure.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 131,
+   "order_id": "HL-10130",
+   "column": "email",
+   "value": "mailto:harper.ingleby36@example.com",
+   "severity": "Likely error",
+   "message": "A \"mailto:\" prefix was copied with the address; mail merges and imports will fail.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 140,
+   "order_id": "HL-10139",
+   "column": "quantity",
+   "value": "-38",
+   "severity": "Needs review",
+   "message": "Negative business value may be a refund, credit or data-entry error.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 149,
+   "order_id": "HL-10148",
+   "column": "status",
+   "value": "Shiped",
+   "severity": "Needs review",
+   "message": "Rare category label resembles one repeated label; this may be legitimate.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 152,
+   "order_id": "HL-10151",
+   "column": "order_date, ship_date",
+   "value": "2026-09-29 | 2026-09-20",
+   "severity": "Rule broken",
+   "message": "Expected order_date <= ship_date",
+   "checks": [
+    "rules"
+   ]
+  },
+  {
+   "row": 152,
+   "order_id": "HL-10151",
+   "column": "ship_date",
+   "value": "2026-09-20",
+   "severity": "Likely error",
+   "message": "ship_date is earlier than order_date.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 158,
+   "order_id": "HL-10157",
+   "column": "status",
+   "value": "PROCESSING",
+   "severity": "Likely error",
+   "message": "This label differs in case/spacing from a much more common equivalent.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 159,
+   "order_id": "HL-10158",
+   "column": "email",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 169,
+   "order_id": "HL-10168",
+   "column": "phone",
+   "value": "(212) 555-015",
+   "severity": "Needs review",
+   "message": "9 digits where this column uses 10.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 178,
+   "order_id": "HL-10177",
+   "column": "unit_price",
+   "value": "$15.52",
+   "severity": "Needs review",
+   "message": "Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 186,
+   "order_id": "HL-10185",
+   "column": "order_date",
+   "value": "2026-09-31",
+   "severity": "Definite error",
+   "message": "Impossible calendar date or unsupported date format.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 187,
+   "order_id": "HL-10186",
+   "column": "status",
+   "value": "CANCELLED",
+   "severity": "Likely error",
+   "message": "This label differs in case/spacing from a much more common equivalent.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 192,
+   "order_id": "HL-10191",
+   "column": "order_total",
+   "value": "7.13",
+   "severity": "Needs review",
+   "message": "Far from the positive-value distribution in this column; not evidence of an incorrect amount.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 196,
+   "order_id": "HL-10195",
+   "column": "order_date",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 199,
+   "order_id": "HL-10198",
+   "column": "order_total",
+   "value": "3388.84",
+   "severity": "Likely error",
+   "message": "21 x 146.40 = 3074.40, but the file says 3388.84.",
+   "checks": [
+    "calculation"
+   ]
+  },
+  {
+   "row": 200,
+   "order_id": "HL-10199",
+   "column": "customer_name",
+   "value": "N/A",
+   "severity": "Likely error",
+   "message": "'N/A' stands in for a missing value in a field that appears to be required.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 204,
+   "order_id": "HL-10203",
+   "column": "email",
+   "value": "emerson.garrick93 at example.com",
+   "severity": "Definite error",
+   "message": "Value does not have a valid basic email structure.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 211,
+   "order_id": "HL-10210",
+   "column": "quantity",
+   "value": "twelve",
+   "severity": "Definite error",
+   "message": "Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 231,
+   "order_id": "HL-10230",
+   "column": "customer_name",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 238,
+   "order_id": "HL-10237",
+   "column": "order_date",
+   "value": "2026-09-31",
+   "severity": "Definite error",
+   "message": "Impossible calendar date or unsupported date format.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 250,
+   "order_id": "HL-10249",
+   "column": "quantity",
+   "value": "0",
+   "severity": "Needs review",
+   "message": "A quantity of zero is unusual for a recorded line item.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 252,
+   "order_id": "HL-10251",
+   "column": "order_total",
+   "value": "1555.09",
+   "severity": "Likely error",
+   "message": "35 x 40.21 = 1407.35, but the file says 1555.09.",
+   "checks": [
+    "calculation"
+   ]
+  },
+  {
+   "row": 253,
+   "order_id": "HL-10252",
+   "column": "customer_name",
+   "value": "N/A",
+   "severity": "Likely error",
+   "message": "'N/A' stands in for a missing value in a field that appears to be required.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 262,
+   "order_id": "HL-10261",
+   "column": "status",
+   "value": "Procesing",
+   "severity": "Needs review",
+   "message": "Rare category label resembles one repeated label; this may be legitimate.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 280,
+   "order_id": "HL-10279",
+   "column": "order_total",
+   "value": "2655.03",
+   "severity": "Likely error",
+   "message": "19 x 126.70 = 2407.30, but the file says 2655.03.",
+   "checks": [
+    "calculation"
+   ]
+  },
+  {
+   "row": 283,
+   "order_id": "HL-10282",
+   "column": "region",
+   "value": " Midwest ",
+   "severity": "Needs review",
+   "message": "Leading/trailing or repeated label spacing may be unintended.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 313,
+   "order_id": "HL-10312",
+   "column": "status",
+   "value": "COMPLETED",
+   "severity": "Likely error",
+   "message": "This label differs in case/spacing from a much more common equivalent.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 319,
+   "order_id": "HL-10318",
+   "column": "customer_name",
+   "value": "N/A",
+   "severity": "Likely error",
+   "message": "'N/A' stands in for a missing value in a field that appears to be required.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 334,
+   "order_id": "HL-10333",
+   "column": "status",
+   "value": "SHIPPED",
+   "severity": "Likely error",
+   "message": "This label differs in case/spacing from a much more common equivalent.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 355,
+   "order_id": "HL-10354",
+   "column": "unit_price",
+   "value": "$48.87",
+   "severity": "Needs review",
+   "message": "Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 357,
+   "order_id": "HL-10356",
+   "column": "customer_name",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 367,
+   "order_id": "HL-10366",
+   "column": "phone",
+   "value": "(212) 555-019",
+   "severity": "Needs review",
+   "message": "9 digits where this column uses 10.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 378,
+   "order_id": "HL-10377",
+   "column": "quantity",
+   "value": "-26",
+   "severity": "Needs review",
+   "message": "Negative business value may be a refund, credit or data-entry error.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 379,
+   "order_id": "HL-10378",
+   "column": "order_date, ship_date",
+   "value": "2026-07-20 | 2026-07-11",
+   "severity": "Rule broken",
+   "message": "Expected order_date <= ship_date",
+   "checks": [
+    "rules"
+   ]
+  },
+  {
+   "row": 379,
+   "order_id": "HL-10378",
+   "column": "ship_date",
+   "value": "2026-07-11",
+   "severity": "Likely error",
+   "message": "ship_date is earlier than order_date.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 380,
+   "order_id": "HL-10379",
+   "column": "order_date, ship_date",
+   "value": "2026-09-12 | 2026-09-03",
+   "severity": "Rule broken",
+   "message": "Expected order_date <= ship_date",
+   "checks": [
+    "rules"
+   ]
+  },
+  {
+   "row": 380,
+   "order_id": "HL-10379",
+   "column": "ship_date",
+   "value": "2026-09-03",
+   "severity": "Likely error",
+   "message": "ship_date is earlier than order_date.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 381,
+   "order_id": "HL-10380",
+   "column": "email",
+   "value": "mailto:skyler.ashdown20@example.com",
+   "severity": "Likely error",
+   "message": "A \"mailto:\" prefix was copied with the address; mail merges and imports will fail.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 382,
+   "order_id": "HL-10381",
+   "column": "phone",
+   "value": "(503) 555-015",
+   "severity": "Needs review",
+   "message": "9 digits where this column uses 10.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 385,
+   "order_id": "HL-10384",
+   "column": "order_total",
+   "value": "101724.00",
+   "severity": "Needs review",
+   "message": "Far from the positive-value distribution in this column; not evidence of an incorrect amount.",
+   "checks": [
+    "automatic",
+    "calculation"
+   ]
+  },
+  {
+   "row": 390,
+   "order_id": "HL-10389",
+   "column": "email",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 402,
+   "order_id": "HL-10401",
+   "column": "order_total",
+   "value": "743.36",
+   "severity": "Likely error",
+   "message": "9 x 74.38 = 669.42, but the file says 743.36.",
+   "checks": [
+    "calculation"
+   ]
+  },
+  {
+   "row": 406,
+   "order_id": "HL-10405",
+   "column": "order_date",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 416,
+   "order_id": "HL-10415",
+   "column": "customer_name",
+   "value": "",
+   "severity": "Likely error",
+   "message": "Blank in a field that appears to be required; this is an inferred business rule.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 418,
+   "order_id": "HL-10417",
+   "column": "email",
+   "value": "mailto:marlow.langford60@example.com",
+   "severity": "Likely error",
+   "message": "A \"mailto:\" prefix was copied with the address; mail merges and imports will fail.",
+   "checks": [
+    "automatic"
+   ]
+  },
+  {
+   "row": 421,
+   "order_id": "HL-10420",
+   "column": "order_total",
+   "value": "1273.12",
+   "severity": "Likely error",
+   "message": "26 x 44.27 = 1151.02, but the file says 1273.12.",
+   "checks": [
+    "calculation"
+   ]
+  },
+  {
+   "row": 422,
+   "order_id": "HL-10032",
+   "column": "(whole row)",
+   "value": "HL-10032 | 2026-10-07 | Rowan Selwyn | rowan.selwyn59@example.com | (503) 555-01",
+   "severity": "Definite error",
+   "message": "Every value exactly matches record 33.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 422,
+   "order_id": "HL-10032",
+   "column": "order_id",
+   "value": "HL-10032",
+   "severity": "Likely error",
+   "message": "Matches record 33. Identifier/combination uniqueness may depend on the business workflow.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 423,
+   "order_id": "HL-10119",
+   "column": "(whole row)",
+   "value": "HL-10119 | 2026-10-06 | Skyler Ashdown | skyler.ashdown20@example.com | (503) 55",
+   "severity": "Definite error",
+   "message": "Every value exactly matches record 120.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 423,
+   "order_id": "HL-10119",
+   "column": "order_id",
+   "value": "HL-10119",
+   "severity": "Likely error",
+   "message": "Matches record 120. Identifier/combination uniqueness may depend on the business workflow.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 424,
+   "order_id": "HL-10241",
+   "column": "(whole row)",
+   "value": "HL-10241 | 2026-11-03 | Harper Osgood | harper.osgood25@example.com | (503) 555-",
+   "severity": "Definite error",
+   "message": "Every value exactly matches record 242.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 424,
+   "order_id": "HL-10241",
+   "column": "order_id",
+   "value": "HL-10241",
+   "severity": "Likely error",
+   "message": "Matches record 242. Identifier/combination uniqueness may depend on the business workflow.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 425,
+   "order_id": "HL-10306",
+   "column": "(whole row)",
+   "value": "HL-10306 | 2026-09-13 | Casey Osgood | casey.osgood11@example.com | (617) 555-01",
+   "severity": "Definite error",
+   "message": "Every value exactly matches record 307.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 425,
+   "order_id": "HL-10306",
+   "column": "order_id",
+   "value": "HL-10306",
+   "severity": "Likely error",
+   "message": "Matches record 307. Identifier/combination uniqueness may depend on the business workflow.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 426,
+   "order_id": "HL-10078",
+   "column": "order_id",
+   "value": "HL-10078",
+   "severity": "Likely error",
+   "message": "Matches record 79. Identifier/combination uniqueness may depend on the business workflow.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 427,
+   "order_id": "HL-10164",
+   "column": "order_id",
+   "value": "HL-10164",
+   "severity": "Likely error",
+   "message": "Matches record 165. Identifier/combination uniqueness may depend on the business workflow.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  },
+  {
+   "row": 428,
+   "order_id": "HL-10291",
+   "column": "order_id",
+   "value": "HL-10291",
+   "severity": "Likely error",
+   "message": "Matches record 292. Identifier/combination uniqueness may depend on the business workflow.",
+   "checks": [
+    "automatic",
+    "rules"
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "source": "automatic",
+   "row": "192",
+   "column": "order_total",
+   "rule": "numeric_outlier",
+   "severity": "Needs review",
+   "value": "7.13",
+   "message": "Far from the positive-value distribution in this column; not evidence of an incorrect amount."
+  }
+ ],
+ "groups": [
+  {
+   "group": "Missing information",
+   "planted": 13,
+   "automatic": 13,
+   "all_checks": 13
+  },
+  {
+   "group": "Incorrect formatting",
+   "planted": 16,
+   "automatic": 16,
+   "all_checks": 16
+  },
+  {
+   "group": "Potential discrepancies",
+   "planted": 8,
+   "automatic": 2,
+   "all_checks": 8
+  },
+  {
+   "group": "Invalid values",
+   "planted": 10,
+   "automatic": 10,
+   "all_checks": 10
+  },
+  {
+   "group": "Inconsistent information",
+   "planted": 11,
+   "automatic": 11,
+   "all_checks": 11
+  },
+  {
+   "group": "Duplicate records",
+   "planted": 7,
+   "automatic": 7,
+   "all_checks": 7
+  }
+ ],
+ "missed": [],
+ "seconds": {
+  "automatic": 0.1,
+  "rules": 0.01,
+  "calculation": 0.001
+ },
+ "correction": {
+  "safe": 9,
+  "confirmed": 7,
+  "typed": 42,
+  "removed": 4,
+  "records_after": 423,
+  "cells_changed": 58,
+  "findings_after": 7,
+  "cells_still_wrong": 0
+ },
+ "changes": [
+  {
+   "row": 24,
+   "column": "customer_name",
+   "before": "",
+   "after": "Hollis Ashdown",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 34,
+   "column": "email",
+   "before": "jordan.langford43 at example.com",
+   "after": "jordan.langford43@example.com",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 36,
+   "column": "unit_price",
+   "before": "$12.50",
+   "after": "12.50",
+   "source": "suggestion",
+   "reason": "removed currency marker $"
+  },
+  {
+   "row": 40,
+   "column": "order_total",
+   "before": "127330.00",
+   "after": "1273.30",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 41,
+   "column": "email",
+   "before": "",
+   "after": "elliot.osgood43@example.com",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 48,
+   "column": "order_date",
+   "before": "2026-09-31",
+   "after": "2026-08-25",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 50,
+   "column": "status",
+   "before": "Compleeted",
+   "after": "Completed",
+   "source": "suggestion",
+   "reason": "Spelling is close to a common label; confirm it is what was meant"
+  },
+  {
+   "row": 51,
+   "column": "order_total",
+   "before": "113.49",
+   "after": "96.81",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 52,
+   "column": "quantity",
+   "before": "-20",
+   "after": "20",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 54,
+   "column": "ship_date",
+   "before": "2026-07-03",
+   "after": "2026-07-15",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 83,
+   "column": "region",
+   "before": " West ",
+   "after": "West",
+   "source": "suggestion",
+   "reason": "Trim and collapse extra spaces"
+  },
+  {
+   "row": 84,
+   "column": "quantity",
+   "before": "0",
+   "after": "8",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 86,
+   "column": "region",
+   "before": " West ",
+   "after": "West",
+   "source": "suggestion",
+   "reason": "Trim and collapse extra spaces"
+  },
+  {
+   "row": 105,
+   "column": "quantity",
+   "before": "twelve",
+   "after": "12",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 118,
+   "column": "phone",
+   "before": "(503) 555-018",
+   "after": "(503) 555-0183",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 121,
+   "column": "email",
+   "before": "",
+   "after": "wren.ashdown87@example.com",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 127,
+   "column": "email",
+   "before": "jordan.calloway25 at example.com",
+   "after": "jordan.calloway25@example.com",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 131,
+   "column": "email",
+   "before": "mailto:harper.ingleby36@example.com",
+   "after": "harper.ingleby36@example.com",
+   "source": "suggestion",
+   "reason": "Remove the copied \"mailto:\" prefix"
+  },
+  {
+   "row": 140,
+   "column": "quantity",
+   "before": "-38",
+   "after": "38",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 149,
+   "column": "status",
+   "before": "Shiped",
+   "after": "Shipped",
+   "source": "suggestion",
+   "reason": "Spelling is close to a common label; confirm it is what was meant"
+  },
+  {
+   "row": 152,
+   "column": "ship_date",
+   "before": "2026-09-20",
+   "after": "2026-09-30",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 158,
+   "column": "status",
+   "before": "PROCESSING",
+   "after": "Processing",
+   "source": "suggestion",
+   "reason": "Use the most common written form, 'Processing'"
+  },
+  {
+   "row": 159,
+   "column": "email",
+   "before": "",
+   "after": "elliot.birchall88@example.com",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 169,
+   "column": "phone",
+   "before": "(212) 555-015",
+   "after": "(212) 555-0159",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 178,
+   "column": "unit_price",
+   "before": "$15.52",
+   "after": "15.52",
+   "source": "suggestion",
+   "reason": "removed currency marker $"
+  },
+  {
+   "row": 186,
+   "column": "order_date",
+   "before": "2026-09-31",
+   "after": "2026-08-16",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 187,
+   "column": "status",
+   "before": "CANCELLED",
+   "after": "Cancelled",
+   "source": "suggestion",
+   "reason": "Use the most common written form, 'Cancelled'"
+  },
+  {
+   "row": 196,
+   "column": "order_date",
+   "before": "",
+   "after": "2026-10-02",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 199,
+   "column": "order_total",
+   "before": "3388.84",
+   "after": "3074.40",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 200,
+   "column": "customer_name",
+   "before": "N/A",
+   "after": "Dakota Fairbourne",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 204,
+   "column": "email",
+   "before": "emerson.garrick93 at example.com",
+   "after": "emerson.garrick93@example.com",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 211,
+   "column": "quantity",
+   "before": "twelve",
+   "after": "4",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 231,
+   "column": "customer_name",
+   "before": "",
+   "after": "Avery Selwyn",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 238,
+   "column": "order_date",
+   "before": "2026-09-31",
+   "after": "2026-10-17",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 250,
+   "column": "quantity",
+   "before": "0",
+   "after": "31",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 252,
+   "column": "order_total",
+   "before": "1555.09",
+   "after": "1407.35",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 253,
+   "column": "customer_name",
+   "before": "N/A",
+   "after": "Quinn Eastwick",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 262,
+   "column": "status",
+   "before": "Procesing",
+   "after": "Processing",
+   "source": "suggestion",
+   "reason": "Spelling is close to a common label; confirm it is what was meant"
+  },
+  {
+   "row": 280,
+   "column": "order_total",
+   "before": "2655.03",
+   "after": "2407.30",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 283,
+   "column": "region",
+   "before": " Midwest ",
+   "after": "Midwest",
+   "source": "suggestion",
+   "reason": "Trim and collapse extra spaces"
+  },
+  {
+   "row": 313,
+   "column": "status",
+   "before": "COMPLETED",
+   "after": "Completed",
+   "source": "suggestion",
+   "reason": "Use the most common written form, 'Completed'"
+  },
+  {
+   "row": 319,
+   "column": "customer_name",
+   "before": "N/A",
+   "after": "Jordan Hartwell",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 334,
+   "column": "status",
+   "before": "SHIPPED",
+   "after": "Shipped",
+   "source": "suggestion",
+   "reason": "Use the most common written form, 'Shipped'"
+  },
+  {
+   "row": 355,
+   "column": "unit_price",
+   "before": "$48.87",
+   "after": "48.87",
+   "source": "suggestion",
+   "reason": "removed currency marker $"
+  },
+  {
+   "row": 357,
+   "column": "customer_name",
+   "before": "",
+   "after": "Tatum Quimby",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 367,
+   "column": "phone",
+   "before": "(212) 555-019",
+   "after": "(212) 555-0193",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 378,
+   "column": "quantity",
+   "before": "-26",
+   "after": "26",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 379,
+   "column": "ship_date",
+   "before": "2026-07-11",
+   "after": "2026-07-27",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 380,
+   "column": "ship_date",
+   "before": "2026-09-03",
+   "after": "2026-09-19",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 381,
+   "column": "email",
+   "before": "mailto:skyler.ashdown20@example.com",
+   "after": "skyler.ashdown20@example.com",
+   "source": "suggestion",
+   "reason": "Remove the copied \"mailto:\" prefix"
+  },
+  {
+   "row": 382,
+   "column": "phone",
+   "before": "(503) 555-015",
+   "after": "(503) 555-0152",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 385,
+   "column": "order_total",
+   "before": "101724.00",
+   "after": "1017.24",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 390,
+   "column": "email",
+   "before": "",
+   "after": "riley.quimby41@example.com",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 402,
+   "column": "order_total",
+   "before": "743.36",
+   "after": "669.42",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 406,
+   "column": "order_date",
+   "before": "",
+   "after": "2026-07-12",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 416,
+   "column": "customer_name",
+   "before": "",
+   "after": "Hollis Osgood",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  },
+  {
+   "row": 418,
+   "column": "email",
+   "before": "mailto:marlow.langford60@example.com",
+   "after": "marlow.langford60@example.com",
+   "source": "suggestion",
+   "reason": "Remove the copied \"mailto:\" prefix"
+  },
+  {
+   "row": 421,
+   "column": "order_total",
+   "before": "1273.12",
+   "after": "1151.02",
+   "source": "manual",
+   "reason": "Value supplied from the source record"
+  }
+ ]
+}

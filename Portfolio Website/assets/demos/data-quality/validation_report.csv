@@ -1,0 +1,75 @@
+row,order_id,column,value,severity,message,checks
+24,HL-10023,customer_name,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+34,HL-10033,email,jordan.langford43 at example.com,Definite error,Value does not have a valid basic email structure.,automatic + rules
+36,HL-10035,unit_price,$12.50,Needs review,Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.,automatic + rules
+40,HL-10039,order_total,127330.00,Needs review,Far from the positive-value distribution in this column; not evidence of an incorrect amount.,automatic + calculation
+41,HL-10040,email,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+48,HL-10047,order_date,2026-09-31,Definite error,Impossible calendar date or unsupported date format.,automatic + rules
+50,HL-10049,status,Compleeted,Needs review,Rare category label resembles one repeated label; this may be legitimate.,automatic + rules
+51,HL-10050,order_total,113.49,Likely error,"7 x 13.83 = 96.81, but the file says 113.49.",calculation
+52,HL-10051,quantity,-20,Needs review,"Negative business value may be a refund, credit or data-entry error.",automatic + rules
+54,HL-10053,"order_date, ship_date",2026-07-12 | 2026-07-03,Rule broken,Expected order_date <= ship_date,rules
+54,HL-10053,ship_date,2026-07-03,Likely error,ship_date is earlier than order_date.,automatic
+83,HL-10082,region, West ,Needs review,Leading/trailing or repeated label spacing may be unintended.,automatic
+84,HL-10083,quantity,0,Needs review,A quantity of zero is unusual for a recorded line item.,automatic + rules
+86,HL-10085,region, West ,Needs review,Leading/trailing or repeated label spacing may be unintended.,automatic
+105,HL-10104,quantity,twelve,Definite error,Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.,automatic + rules
+118,HL-10117,phone,(503) 555-018,Needs review,9 digits where this column uses 10.,automatic
+121,HL-10120,email,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+127,HL-10126,email,jordan.calloway25 at example.com,Definite error,Value does not have a valid basic email structure.,automatic + rules
+131,HL-10130,email,mailto:harper.ingleby36@example.com,Likely error,"A ""mailto:"" prefix was copied with the address; mail merges and imports will fail.",automatic
+140,HL-10139,quantity,-38,Needs review,"Negative business value may be a refund, credit or data-entry error.",automatic + rules
+149,HL-10148,status,Shiped,Needs review,Rare category label resembles one repeated label; this may be legitimate.,automatic + rules
+152,HL-10151,"order_date, ship_date",2026-09-29 | 2026-09-20,Rule broken,Expected order_date <= ship_date,rules
+152,HL-10151,ship_date,2026-09-20,Likely error,ship_date is earlier than order_date.,automatic
+158,HL-10157,status,PROCESSING,Likely error,This label differs in case/spacing from a much more common equivalent.,automatic + rules
+159,HL-10158,email,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+169,HL-10168,phone,(212) 555-015,Needs review,9 digits where this column uses 10.,automatic
+178,HL-10177,unit_price,$15.52,Needs review,Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.,automatic + rules
+186,HL-10185,order_date,2026-09-31,Definite error,Impossible calendar date or unsupported date format.,automatic + rules
+187,HL-10186,status,CANCELLED,Likely error,This label differs in case/spacing from a much more common equivalent.,automatic + rules
+192,HL-10191,order_total,7.13,Needs review,Far from the positive-value distribution in this column; not evidence of an incorrect amount.,automatic
+196,HL-10195,order_date,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+199,HL-10198,order_total,3388.84,Likely error,"21 x 146.40 = 3074.40, but the file says 3388.84.",calculation
+200,HL-10199,customer_name,N/A,Likely error,'N/A' stands in for a missing value in a field that appears to be required.,automatic
+204,HL-10203,email,emerson.garrick93 at example.com,Definite error,Value does not have a valid basic email structure.,automatic + rules
+211,HL-10210,quantity,twelve,Definite error,Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.,automatic + rules
+231,HL-10230,customer_name,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+238,HL-10237,order_date,2026-09-31,Definite error,Impossible calendar date or unsupported date format.,automatic + rules
+250,HL-10249,quantity,0,Needs review,A quantity of zero is unusual for a recorded line item.,automatic + rules
+252,HL-10251,order_total,1555.09,Likely error,"35 x 40.21 = 1407.35, but the file says 1555.09.",calculation
+253,HL-10252,customer_name,N/A,Likely error,'N/A' stands in for a missing value in a field that appears to be required.,automatic
+262,HL-10261,status,Procesing,Needs review,Rare category label resembles one repeated label; this may be legitimate.,automatic + rules
+280,HL-10279,order_total,2655.03,Likely error,"19 x 126.70 = 2407.30, but the file says 2655.03.",calculation
+283,HL-10282,region, Midwest ,Needs review,Leading/trailing or repeated label spacing may be unintended.,automatic
+313,HL-10312,status,COMPLETED,Likely error,This label differs in case/spacing from a much more common equivalent.,automatic + rules
+319,HL-10318,customer_name,N/A,Likely error,'N/A' stands in for a missing value in a field that appears to be required.,automatic
+334,HL-10333,status,SHIPPED,Likely error,This label differs in case/spacing from a much more common equivalent.,automatic + rules
+355,HL-10354,unit_price,$48.87,Needs review,Not a finite number in the scanner format. Currency symbols or locale separators may be valid in another format and need explicit interpretation.,automatic + rules
+357,HL-10356,customer_name,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+367,HL-10366,phone,(212) 555-019,Needs review,9 digits where this column uses 10.,automatic
+378,HL-10377,quantity,-26,Needs review,"Negative business value may be a refund, credit or data-entry error.",automatic + rules
+379,HL-10378,"order_date, ship_date",2026-07-20 | 2026-07-11,Rule broken,Expected order_date <= ship_date,rules
+379,HL-10378,ship_date,2026-07-11,Likely error,ship_date is earlier than order_date.,automatic
+380,HL-10379,"order_date, ship_date",2026-09-12 | 2026-09-03,Rule broken,Expected order_date <= ship_date,rules
+380,HL-10379,ship_date,2026-09-03,Likely error,ship_date is earlier than order_date.,automatic
+381,HL-10380,email,mailto:skyler.ashdown20@example.com,Likely error,"A ""mailto:"" prefix was copied with the address; mail merges and imports will fail.",automatic
+382,HL-10381,phone,(503) 555-015,Needs review,9 digits where this column uses 10.,automatic
+385,HL-10384,order_total,101724.00,Needs review,Far from the positive-value distribution in this column; not evidence of an incorrect amount.,automatic + calculation
+390,HL-10389,email,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+402,HL-10401,order_total,743.36,Likely error,"9 x 74.38 = 669.42, but the file says 743.36.",calculation
+406,HL-10405,order_date,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+416,HL-10415,customer_name,,Likely error,Blank in a field that appears to be required; this is an inferred business rule.,automatic + rules
+418,HL-10417,email,mailto:marlow.langford60@example.com,Likely error,"A ""mailto:"" prefix was copied with the address; mail merges and imports will fail.",automatic
+421,HL-10420,order_total,1273.12,Likely error,"26 x 44.27 = 1151.02, but the file says 1273.12.",calculation
+422,HL-10032,(whole row),HL-10032 | 2026-10-07 | Rowan Selwyn | rowan.selwyn59@example.com | (503) 555-01,Definite error,Every value exactly matches record 33.,automatic + rules
+422,HL-10032,order_id,HL-10032,Likely error,Matches record 33. Identifier/combination uniqueness may depend on the business workflow.,automatic + rules
+423,HL-10119,(whole row),HL-10119 | 2026-10-06 | Skyler Ashdown | skyler.ashdown20@example.com | (503) 55,Definite error,Every value exactly matches record 120.,automatic + rules
+423,HL-10119,order_id,HL-10119,Likely error,Matches record 120. Identifier/combination uniqueness may depend on the business workflow.,automatic + rules
+424,HL-10241,(whole row),HL-10241 | 2026-11-03 | Harper Osgood | harper.osgood25@example.com | (503) 555-,Definite error,Every value exactly matches record 242.,automatic + rules
+424,HL-10241,order_id,HL-10241,Likely error,Matches record 242. Identifier/combination uniqueness may depend on the business workflow.,automatic + rules
+425,HL-10306,(whole row),HL-10306 | 2026-09-13 | Casey Osgood | casey.osgood11@example.com | (617) 555-01,Definite error,Every value exactly matches record 307.,automatic + rules
+425,HL-10306,order_id,HL-10306,Likely error,Matches record 307. Identifier/combination uniqueness may depend on the business workflow.,automatic + rules
+426,HL-10078,order_id,HL-10078,Likely error,Matches record 79. Identifier/combination uniqueness may depend on the business workflow.,automatic + rules
+427,HL-10164,order_id,HL-10164,Likely error,Matches record 165. Identifier/combination uniqueness may depend on the business workflow.,automatic + rules
+428,HL-10291,order_id,HL-10291,Likely error,Matches record 292. Identifier/combination uniqueness may depend on the business workflow.,automatic + rules

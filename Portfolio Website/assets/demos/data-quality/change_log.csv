@@ -1,0 +1,59 @@
+row,column,before,after,source,reason
+24,customer_name,,Hollis Ashdown,manual,Value supplied from the source record
+34,email,jordan.langford43 at example.com,jordan.langford43@example.com,manual,Value supplied from the source record
+36,unit_price,$12.50,12.50,suggestion,removed currency marker $
+40,order_total,127330.00,1273.30,manual,Value supplied from the source record
+41,email,,elliot.osgood43@example.com,manual,Value supplied from the source record
+48,order_date,2026-09-31,2026-08-25,manual,Value supplied from the source record
+50,status,Compleeted,Completed,suggestion,Spelling is close to a common label; confirm it is what was meant
+51,order_total,113.49,96.81,manual,Value supplied from the source record
+52,quantity,-20,20,manual,Value supplied from the source record
+54,ship_date,2026-07-03,2026-07-15,manual,Value supplied from the source record
+83,region, West ,West,suggestion,Trim and collapse extra spaces
+84,quantity,0,8,manual,Value supplied from the source record
+86,region, West ,West,suggestion,Trim and collapse extra spaces
+105,quantity,twelve,12,manual,Value supplied from the source record
+118,phone,(503) 555-018,(503) 555-0183,manual,Value supplied from the source record
+121,email,,wren.ashdown87@example.com,manual,Value supplied from the source record
+127,email,jordan.calloway25 at example.com,jordan.calloway25@example.com,manual,Value supplied from the source record
+131,email,mailto:harper.ingleby36@example.com,harper.ingleby36@example.com,suggestion,"Remove the copied ""mailto:"" prefix"
+140,quantity,-38,38,manual,Value supplied from the source record
+149,status,Shiped,Shipped,suggestion,Spelling is close to a common label; confirm it is what was meant
+152,ship_date,2026-09-20,2026-09-30,manual,Value supplied from the source record
+158,status,PROCESSING,Processing,suggestion,"Use the most common written form, 'Processing'"
+159,email,,elliot.birchall88@example.com,manual,Value supplied from the source record
+169,phone,(212) 555-015,(212) 555-0159,manual,Value supplied from the source record
+178,unit_price,$15.52,15.52,suggestion,removed currency marker $
+186,order_date,2026-09-31,2026-08-16,manual,Value supplied from the source record
+187,status,CANCELLED,Cancelled,suggestion,"Use the most common written form, 'Cancelled'"
+196,order_date,,2026-10-02,manual,Value supplied from the source record
+199,order_total,3388.84,3074.40,manual,Value supplied from the source record
+200,customer_name,N/A,Dakota Fairbourne,manual,Value supplied from the source record
+204,email,emerson.garrick93 at example.com,emerson.garrick93@example.com,manual,Value supplied from the source record
+211,quantity,twelve,4,manual,Value supplied from the source record
+231,customer_name,,Avery Selwyn,manual,Value supplied from the source record
+238,order_date,2026-09-31,2026-10-17,manual,Value supplied from the source record
+250,quantity,0,31,manual,Value supplied from the source record
+252,order_total,1555.09,1407.35,manual,Value supplied from the source record
+253,customer_name,N/A,Quinn Eastwick,manual,Value supplied from the source record
+262,status,Procesing,Processing,suggestion,Spelling is close to a common label; confirm it is what was meant
+280,order_total,2655.03,2407.30,manual,Value supplied from the source record
+283,region, Midwest ,Midwest,suggestion,Trim and collapse extra spaces
+313,status,COMPLETED,Completed,suggestion,"Use the most common written form, 'Completed'"
+319,customer_name,N/A,Jordan Hartwell,manual,Value supplied from the source record
+334,status,SHIPPED,Shipped,suggestion,"Use the most common written form, 'Shipped'"
+355,unit_price,$48.87,48.87,suggestion,removed currency marker $
+357,customer_name,,Tatum Quimby,manual,Value supplied from the source record
+367,phone,(212) 555-019,(212) 555-0193,manual,Value supplied from the source record
+378,quantity,-26,26,manual,Value supplied from the source record
+379,ship_date,2026-07-11,2026-07-27,manual,Value supplied from the source record
+380,ship_date,2026-09-03,2026-09-19,manual,Value supplied from the source record
+381,email,mailto:skyler.ashdown20@example.com,skyler.ashdown20@example.com,suggestion,"Remove the copied ""mailto:"" prefix"
+382,phone,(503) 555-015,(503) 555-0152,manual,Value supplied from the source record
+385,order_total,101724.00,1017.24,manual,Value supplied from the source record
+390,email,,riley.quimby41@example.com,manual,Value supplied from the source record
+402,order_total,743.36,669.42,manual,Value supplied from the source record
+406,order_date,,2026-07-12,manual,Value supplied from the source record
+416,customer_name,,Hollis Osgood,manual,Value supplied from the source record
+418,email,mailto:marlow.langford60@example.com,marlow.langford60@example.com,suggestion,"Remove the copied ""mailto:"" prefix"
+421,order_total,1273.12,1151.02,manual,Value supplied from the source record

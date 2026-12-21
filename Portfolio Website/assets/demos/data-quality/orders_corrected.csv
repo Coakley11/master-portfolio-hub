@@ -1,0 +1,424 @@
+order_id,order_date,customer_name,email,phone,region,product_category,quantity,unit_price,order_total,status,ship_date
+HL-10001,2026-08-16,Finley Denholm,finley.denholm96@example.com,(212) 555-0196,West,Safety Gear,18,53.46,962.28,Completed,2026-08-23
+HL-10002,2026-11-12,Finley Pembroke,finley.pembroke79@example.com,(503) 555-0179,Northeast,Lighting,37,81.88,3029.56,Processing,
+HL-10003,2026-07-16,Sage Ashdown,sage.ashdown49@example.com,(312) 555-0149,Northeast,Lighting,19,51.30,974.70,Cancelled,
+HL-10004,2026-09-28,Avery Northcott,avery.northcott54@example.com,(312) 555-0154,Northeast,Packaging,32,28.43,909.76,Completed,2026-10-01
+HL-10005,2026-11-02,Marlow Selwyn,marlow.selwyn76@example.com,(312) 555-0176,Northeast,Lighting,35,65.90,2306.50,Completed,2026-11-05
+HL-10006,2026-08-18,Quinn Hartwell,quinn.hartwell36@example.com,(617) 555-0136,Southeast,Lighting,17,45.52,773.84,Processing,
+HL-10007,2026-09-25,Avery Calloway,avery.calloway49@example.com,(503) 555-0149,West,Lighting,2,110.59,221.18,Completed,2026-10-02
+HL-10008,2026-10-22,Tatum Fairbourne,tatum.fairbourne47@example.com,(404) 555-0147,Midwest,Lighting,28,107.56,3011.68,Shipped,2026-10-26
+HL-10009,2026-09-14,Wren Birchall,wren.birchall26@example.com,(404) 555-0126,Southeast,Safety Gear,37,29.85,1104.45,Completed,2026-09-21
+HL-10010,2026-10-28,Harper Ravensby,harper.ravensby52@example.com,(312) 555-0152,Southeast,Packaging,17,20.40,346.80,Completed,2026-11-01
+HL-10011,2026-09-29,Sage Ashdown,sage.ashdown49@example.com,(312) 555-0149,Northeast,Packaging,25,31.44,786.00,Completed,2026-10-01
+HL-10012,2026-10-08,Marlow Merriden,marlow.merriden76@example.com,(212) 555-0176,Midwest,Shelving,39,155.18,6052.02,Cancelled,
+HL-10013,2026-11-20,Morgan Northcott,morgan.northcott29@example.com,(617) 555-0129,West,Safety Gear,30,21.88,656.40,Completed,2026-11-22
+HL-10014,2026-07-28,Reese Eastwick,reese.eastwick47@example.com,(212) 555-0147,Northeast,Shelving,4,159.84,639.36,Shipped,2026-08-01
+HL-10015,2026-07-05,Marlow Merriden,marlow.merriden76@example.com,(212) 555-0176,Midwest,Lighting,10,93.35,933.50,Shipped,2026-07-10
+HL-10016,2026-08-29,Reese Garrick,reese.garrick17@example.com,(617) 555-0117,Southeast,Packaging,1,27.75,27.75,Processing,
+HL-10017,2026-08-30,Quinn Jessop,quinn.jessop30@example.com,(212) 555-0130,West,Lighting,3,33.78,101.34,Completed,2026-09-06
+HL-10018,2026-09-12,Wren Ashdown,wren.ashdown87@example.com,(312) 555-0187,Northeast,Lighting,27,40.26,1087.02,Completed,2026-09-17
+HL-10019,2026-08-03,Avery Calloway,avery.calloway18@example.com,(212) 555-0118,Midwest,Safety Gear,19,37.47,711.93,Completed,2026-08-08
+HL-10020,2026-08-18,Jordan Calloway,jordan.calloway40@example.com,(312) 555-0140,Northeast,Safety Gear,2,22.60,45.20,Shipped,2026-08-25
+HL-10021,2026-09-12,Avery Northcott,avery.northcott54@example.com,(312) 555-0154,Northeast,Packaging,9,20.65,185.85,Cancelled,
+HL-10022,2026-10-26,Riley Northcott,riley.northcott39@example.com,(212) 555-0139,Southeast,Safety Gear,6,15.06,90.36,Shipped,2026-10-28
+HL-10023,2026-08-13,Hollis Ashdown,hollis.ashdown43@example.com,(503) 555-0143,Southeast,Hand Tools,1,43.10,43.10,Completed,2026-08-17
+HL-10024,2026-11-18,Dakota Fairbourne,dakota.fairbourne54@example.com,(404) 555-0154,Northeast,Shelving,26,168.01,4368.26,Completed,2026-11-23
+HL-10025,2026-07-10,Rowan Fairbourne,rowan.fairbourne72@example.com,(212) 555-0172,Southeast,Hand Tools,20,62.27,1245.40,Shipped,2026-07-17
+HL-10026,2026-08-24,Elliot Jessop,elliot.jessop11@example.com,(312) 555-0111,Northeast,Lighting,13,86.63,1126.19,Cancelled,
+HL-10027,2026-09-29,Hollis Northcott,hollis.northcott10@example.com,(404) 555-0110,Midwest,Shelving,32,70.96,2270.72,Completed,2026-09-30
+HL-10028,2026-10-11,Parker Hartwell,parker.hartwell58@example.com,(212) 555-0158,Northeast,Hand Tools,25,117.87,2946.75,Shipped,2026-10-12
+HL-10029,2026-08-31,Riley Ravensby,riley.ravensby85@example.com,(404) 555-0185,Northeast,Packaging,12,24.74,296.88,Completed,2026-09-05
+HL-10030,2026-11-01,Elliot Birchall,elliot.birchall55@example.com,(503) 555-0155,Midwest,Lighting,36,80.28,2890.08,Cancelled,
+HL-10031,2026-10-09,Jordan Birchall,jordan.birchall15@example.com,(503) 555-0115,Northeast,Safety Gear,22,76.14,1675.08,Completed,2026-10-14
+HL-10032,2026-10-07,Rowan Selwyn,rowan.selwyn59@example.com,(503) 555-0159,Midwest,Lighting,37,71.78,2655.86,Processing,
+HL-10033,2026-08-31,Jordan Langford,jordan.langford43@example.com,(312) 555-0143,Midwest,Hand Tools,6,16.46,98.76,Processing,
+HL-10034,2026-08-19,Rowan Calloway,rowan.calloway89@example.com,(404) 555-0189,Northeast,Packaging,23,14.54,334.42,Shipped,2026-08-21
+HL-10035,2026-09-12,Quinn Ingleby,quinn.ingleby77@example.com,(503) 555-0177,Midwest,Safety Gear,9,12.50,112.50,Completed,2026-09-13
+HL-10036,2026-09-27,Hollis Pembroke,hollis.pembroke65@example.com,(312) 555-0165,Midwest,Shelving,18,112.27,2020.86,Cancelled,
+HL-10037,2026-09-12,Riley Pembroke,riley.pembroke24@example.com,(312) 555-0124,Northeast,Lighting,30,48.23,1446.90,Completed,2026-09-13
+HL-10038,2026-11-18,Jordan Fairbourne,jordan.fairbourne25@example.com,(212) 555-0125,Midwest,Shelving,13,56.01,728.13,Completed,2026-11-23
+HL-10039,2026-11-04,Wren Birchall,wren.birchall26@example.com,(404) 555-0126,Southeast,Packaging,35,36.38,1273.30,Completed,2026-11-06
+HL-10040,2026-10-01,Elliot Osgood,elliot.osgood43@example.com,(312) 555-0143,Midwest,Lighting,4,20.82,83.28,Completed,2026-10-08
+HL-10041,2026-11-14,Wren Ashdown,wren.ashdown87@example.com,(312) 555-0187,Northeast,Shelving,24,144.27,3462.48,Processing,
+HL-10042,2026-08-19,Marlow Calloway,marlow.calloway48@example.com,(404) 555-0148,West,Shelving,16,180.23,2883.68,Cancelled,
+HL-10043,2026-09-07,Reese Selwyn,reese.selwyn32@example.com,(312) 555-0132,Midwest,Lighting,11,131.91,1451.01,Completed,2026-09-13
+HL-10044,2026-11-19,Hollis Ashdown,hollis.ashdown43@example.com,(503) 555-0143,Southeast,Packaging,21,40.90,858.90,Shipped,2026-11-23
+HL-10045,2026-11-15,Reese Ingleby,reese.ingleby19@example.com,(212) 555-0119,Northeast,Hand Tools,1,53.43,53.43,Shipped,2026-11-22
+HL-10046,2026-10-31,Reese Selwyn,reese.selwyn32@example.com,(312) 555-0132,Midwest,Shelving,14,162.93,2281.02,Completed,2026-11-06
+HL-10047,2026-08-25,Elliot Birchall,elliot.birchall55@example.com,(503) 555-0155,Midwest,Packaging,17,39.81,676.77,Cancelled,
+HL-10048,2026-07-06,Riley Ravensby,riley.ravensby85@example.com,(404) 555-0185,Northeast,Lighting,18,131.62,2369.16,Processing,
+HL-10049,2026-10-09,Harper Eastwick,harper.eastwick14@example.com,(503) 555-0114,Southeast,Packaging,24,20.57,493.68,Completed,2026-10-10
+HL-10050,2026-11-04,Tatum Kirkwood,tatum.kirkwood14@example.com,(312) 555-0114,Northeast,Safety Gear,7,13.83,96.81,Completed,2026-11-05
+HL-10051,2026-09-02,Morgan Osgood,morgan.osgood11@example.com,(404) 555-0111,Northeast,Safety Gear,20,70.06,1401.20,Completed,2026-09-09
+HL-10052,2026-08-06,Finley Quimby,finley.quimby59@example.com,(404) 555-0159,Midwest,Safety Gear,32,28.20,902.40,Completed,2026-08-09
+HL-10053,2026-07-12,Morgan Pembroke,morgan.pembroke74@example.com,(212) 555-0174,Midwest,Hand Tools,10,94.72,947.20,Shipped,2026-07-15
+HL-10054,2026-09-28,Sage Merriden,sage.merriden12@example.com,(212) 555-0112,West,Packaging,19,25.67,487.73,Completed,2026-10-02
+HL-10055,2026-09-09,Harper Jessop,harper.jessop12@example.com,(503) 555-0112,Northeast,Hand Tools,32,109.74,3511.68,Completed,2026-09-12
+HL-10056,2026-09-16,Marlow Langford,marlow.langford98@example.com,(404) 555-0198,West,Safety Gear,13,26.21,340.73,Completed,2026-09-21
+HL-10057,2026-10-09,Reese Ingleby,reese.ingleby59@example.com,(503) 555-0159,West,Shelving,10,181.89,1818.90,Shipped,2026-10-11
+HL-10058,2026-10-19,Sage Ashdown,sage.ashdown49@example.com,(312) 555-0149,Northeast,Shelving,32,72.72,2327.04,Shipped,2026-10-23
+HL-10059,2026-07-17,Wren Calloway,wren.calloway26@example.com,(503) 555-0126,Southeast,Safety Gear,33,55.80,1841.40,Completed,2026-07-18
+HL-10060,2026-08-27,Emerson Calloway,emerson.calloway64@example.com,(212) 555-0164,Midwest,Hand Tools,38,81.72,3105.36,Processing,
+HL-10061,2026-10-10,Riley Hartwell,riley.hartwell91@example.com,(212) 555-0191,West,Packaging,28,43.55,1219.40,Completed,2026-10-14
+HL-10062,2026-09-17,Dakota Denholm,dakota.denholm78@example.com,(312) 555-0178,Midwest,Shelving,18,40.17,723.06,Shipped,2026-09-22
+HL-10063,2026-08-07,Marlow Selwyn,marlow.selwyn79@example.com,(212) 555-0179,Midwest,Packaging,39,11.37,443.43,Shipped,2026-08-14
+HL-10064,2026-07-17,Harper Hartwell,harper.hartwell84@example.com,(312) 555-0184,Midwest,Lighting,3,68.24,204.72,Shipped,2026-07-18
+HL-10065,2026-08-28,Reese Ingleby,reese.ingleby59@example.com,(503) 555-0159,West,Safety Gear,23,13.34,306.82,Completed,2026-08-31
+HL-10066,2026-08-21,Marlow Langford,marlow.langford98@example.com,(404) 555-0198,West,Shelving,31,146.16,4530.96,Completed,2026-08-27
+HL-10067,2026-08-23,Riley Northcott,riley.northcott94@example.com,(404) 555-0194,West,Shelving,36,170.87,6151.32,Processing,
+HL-10068,2026-08-25,Tatum Quimby,tatum.quimby76@example.com,(503) 555-0176,Northeast,Safety Gear,32,13.60,435.20,Processing,
+HL-10069,2026-08-24,Morgan Calloway,morgan.calloway22@example.com,(212) 555-0122,Southeast,Hand Tools,12,28.31,339.72,Completed,2026-08-31
+HL-10070,2026-09-22,Tatum Quimby,tatum.quimby76@example.com,(503) 555-0176,Northeast,Lighting,24,83.50,2004.00,Shipped,2026-09-24
+HL-10071,2026-08-02,Casey Jessop,casey.jessop68@example.com,(212) 555-0168,Midwest,Lighting,24,118.70,2848.80,Completed,2026-08-07
+HL-10072,2026-08-13,Jordan Birchall,jordan.birchall15@example.com,(503) 555-0115,Northeast,Packaging,26,42.44,1103.44,Completed,2026-08-15
+HL-10073,2026-09-07,Skyler Quimby,skyler.quimby77@example.com,(404) 555-0177,Southeast,Safety Gear,33,60.81,2006.73,Processing,
+HL-10074,2026-07-02,Finley Hartwell,finley.hartwell61@example.com,(212) 555-0161,West,Hand Tools,13,38.69,502.97,Shipped,2026-07-04
+HL-10075,2026-11-07,Quinn Ingleby,quinn.ingleby77@example.com,(503) 555-0177,Midwest,Hand Tools,12,110.24,1322.88,Completed,2026-11-14
+HL-10076,2026-09-03,Tatum Ravensby,tatum.ravensby29@example.com,(212) 555-0129,Northeast,Shelving,18,63.27,1138.86,Processing,
+HL-10077,2026-11-11,Riley Merriden,riley.merriden52@example.com,(312) 555-0152,Southeast,Packaging,34,25.89,880.26,Shipped,2026-11-17
+HL-10078,2026-07-04,Finley Quimby,finley.quimby59@example.com,(404) 555-0159,Midwest,Safety Gear,17,14.67,249.39,Cancelled,
+HL-10079,2026-10-21,Hollis Garrick,hollis.garrick98@example.com,(617) 555-0198,Midwest,Hand Tools,40,69.25,2770.00,Shipped,2026-10-24
+HL-10080,2026-08-15,Marlow Ravensby,marlow.ravensby40@example.com,(503) 555-0140,West,Lighting,7,43.71,305.97,Processing,
+HL-10081,2026-10-10,Hollis Garrick,hollis.garrick98@example.com,(617) 555-0198,Midwest,Packaging,9,21.80,196.20,Cancelled,
+HL-10082,2026-08-02,Wren Pembroke,wren.pembroke48@example.com,(404) 555-0148,West,Safety Gear,21,58.09,1219.89,Completed,2026-08-06
+HL-10083,2026-10-19,Tatum Ashdown,tatum.ashdown72@example.com,(503) 555-0172,West,Packaging,8,12.00,96.00,Completed,2026-10-24
+HL-10084,2026-11-17,Finley Garrick,finley.garrick95@example.com,(312) 555-0195,West,Packaging,37,27.62,1021.94,Shipped,2026-11-19
+HL-10085,2026-09-30,Riley Hartwell,riley.hartwell91@example.com,(212) 555-0191,West,Hand Tools,37,96.89,3584.93,Shipped,2026-10-01
+HL-10086,2026-09-10,Avery Thornbury,avery.thornbury85@example.com,(617) 555-0185,Midwest,Shelving,20,66.05,1321.00,Completed,2026-09-15
+HL-10087,2026-09-17,Emerson Calloway,emerson.calloway64@example.com,(212) 555-0164,Midwest,Hand Tools,8,45.28,362.24,Completed,2026-09-24
+HL-10088,2026-08-24,Morgan Garrick,morgan.garrick94@example.com,(617) 555-0194,Midwest,Packaging,29,13.67,396.43,Shipped,2026-08-31
+HL-10089,2026-08-08,Sage Denholm,sage.denholm40@example.com,(404) 555-0140,Northeast,Hand Tools,32,32.07,1026.24,Completed,2026-08-14
+HL-10090,2026-07-18,Wren Ashdown,wren.ashdown21@example.com,(312) 555-0121,Southeast,Shelving,3,135.32,405.96,Completed,2026-07-20
+HL-10091,2026-10-09,Casey Denholm,casey.denholm90@example.com,(617) 555-0190,Southeast,Safety Gear,33,54.38,1794.54,Shipped,2026-10-10
+HL-10092,2026-09-23,Emerson Calloway,emerson.calloway64@example.com,(212) 555-0164,Midwest,Packaging,12,34.43,413.16,Completed,2026-09-24
+HL-10093,2026-11-05,Casey Fairbourne,casey.fairbourne66@example.com,(503) 555-0166,Midwest,Hand Tools,26,30.67,797.42,Shipped,2026-11-06
+HL-10094,2026-10-27,Rowan Merriden,rowan.merriden46@example.com,(404) 555-0146,West,Hand Tools,36,84.80,3052.80,Shipped,2026-10-29
+HL-10095,2026-10-18,Tatum Thornbury,tatum.thornbury60@example.com,(503) 555-0160,Northeast,Hand Tools,11,98.35,1081.85,Shipped,2026-10-22
+HL-10096,2026-07-28,Reese Ingleby,reese.ingleby59@example.com,(503) 555-0159,West,Lighting,3,116.57,349.71,Cancelled,
+HL-10097,2026-09-07,Tatum Thornbury,tatum.thornbury66@example.com,(404) 555-0166,Northeast,Safety Gear,13,47.16,613.08,Shipped,2026-09-13
+HL-10098,2026-08-01,Skyler Jessop,skyler.jessop14@example.com,(503) 555-0114,West,Shelving,31,175.83,5450.73,Completed,2026-08-03
+HL-10099,2026-09-03,Emerson Ravensby,emerson.ravensby19@example.com,(312) 555-0119,Northeast,Safety Gear,4,14.95,59.80,Completed,2026-09-05
+HL-10100,2026-11-23,Riley Merriden,riley.merriden52@example.com,(312) 555-0152,Southeast,Lighting,37,44.06,1630.22,Cancelled,
+HL-10101,2026-10-25,Harper Osgood,harper.osgood25@example.com,(503) 555-0125,Northeast,Hand Tools,14,101.90,1426.60,Shipped,2026-10-26
+HL-10102,2026-10-02,Quinn Northcott,quinn.northcott29@example.com,(617) 555-0129,West,Hand Tools,10,110.99,1109.90,Completed,2026-10-08
+HL-10103,2026-07-02,Hollis Northcott,hollis.northcott75@example.com,(312) 555-0175,Southeast,Safety Gear,15,74.86,1122.90,Completed,2026-07-06
+HL-10104,2026-10-04,Sage Garrick,sage.garrick10@example.com,(503) 555-0110,Southeast,Lighting,12,46.22,554.64,Processing,
+HL-10105,2026-10-27,Quinn Northcott,quinn.northcott29@example.com,(617) 555-0129,West,Lighting,15,38.05,570.75,Completed,2026-10-31
+HL-10106,2026-07-04,Morgan Garrick,morgan.garrick88@example.com,(503) 555-0188,Northeast,Packaging,40,44.19,1767.60,Shipped,2026-07-05
+HL-10107,2026-10-20,Jordan Calloway,jordan.calloway25@example.com,(617) 555-0125,West,Safety Gear,17,73.81,1254.77,Shipped,2026-10-22
+HL-10108,2026-07-01,Emerson Fairbourne,emerson.fairbourne70@example.com,(617) 555-0170,Midwest,Packaging,28,31.48,881.44,Completed,2026-07-06
+HL-10109,2026-09-22,Wren Merriden,wren.merriden73@example.com,(312) 555-0173,Midwest,Safety Gear,18,21.27,382.86,Processing,
+HL-10110,2026-11-03,Dakota Fairbourne,dakota.fairbourne54@example.com,(404) 555-0154,Northeast,Lighting,12,32.33,387.96,Shipped,2026-11-10
+HL-10111,2026-08-19,Reese Northcott,reese.northcott70@example.com,(617) 555-0170,Northeast,Packaging,29,41.55,1204.95,Cancelled,
+HL-10112,2026-08-29,Morgan Garrick,morgan.garrick88@example.com,(503) 555-0188,Northeast,Lighting,12,65.74,788.88,Completed,2026-09-02
+HL-10113,2026-09-26,Harper Hartwell,harper.hartwell84@example.com,(312) 555-0184,Midwest,Safety Gear,6,38.73,232.38,Completed,2026-09-28
+HL-10114,2026-10-08,Harper Ravensby,harper.ravensby52@example.com,(312) 555-0152,Southeast,Hand Tools,14,66.33,928.62,Completed,2026-10-13
+HL-10115,2026-11-04,Wren Denholm,wren.denholm88@example.com,(212) 555-0188,Midwest,Lighting,17,134.51,2286.67,Completed,2026-11-06
+HL-10116,2026-11-06,Wren Calloway,wren.calloway26@example.com,(503) 555-0126,Southeast,Lighting,36,32.63,1174.68,Shipped,2026-11-12
+HL-10117,2026-08-27,Harper Jessop,harper.jessop83@example.com,(503) 555-0183,West,Shelving,31,68.01,2108.31,Completed,2026-09-03
+HL-10118,2026-09-25,Emerson Fairbourne,emerson.fairbourne70@example.com,(617) 555-0170,Midwest,Shelving,34,123.02,4182.68,Cancelled,
+HL-10119,2026-10-06,Skyler Ashdown,skyler.ashdown20@example.com,(503) 555-0120,Southeast,Lighting,5,98.67,493.35,Processing,
+HL-10120,2026-07-30,Wren Ashdown,wren.ashdown87@example.com,(312) 555-0187,Northeast,Packaging,5,28.94,144.70,Completed,2026-08-01
+HL-10121,2026-07-08,Parker Quimby,parker.quimby94@example.com,(212) 555-0194,Northeast,Shelving,25,39.40,985.00,Completed,2026-07-14
+HL-10122,2026-07-23,Harper Birchall,harper.birchall94@example.com,(312) 555-0194,Midwest,Safety Gear,35,84.64,2962.40,Shipped,2026-07-30
+HL-10123,2026-08-26,Harper Calloway,harper.calloway80@example.com,(404) 555-0180,West,Safety Gear,12,83.25,999.00,Completed,2026-09-02
+HL-10124,2026-07-28,Wren Denholm,wren.denholm88@example.com,(212) 555-0188,Midwest,Safety Gear,19,45.67,867.73,Shipped,2026-07-31
+HL-10125,2026-08-10,Dakota Denholm,dakota.denholm12@example.com,(617) 555-0112,Southeast,Shelving,2,166.76,333.52,Completed,2026-08-14
+HL-10126,2026-11-05,Jordan Calloway,jordan.calloway25@example.com,(617) 555-0125,West,Safety Gear,7,16.14,112.98,Completed,2026-11-10
+HL-10127,2026-08-21,Reese Ravensby,reese.ravensby47@example.com,(312) 555-0147,Midwest,Packaging,22,39.78,875.16,Shipped,2026-08-22
+HL-10128,2026-07-31,Quinn Hartwell,quinn.hartwell36@example.com,(617) 555-0136,Southeast,Packaging,14,20.32,284.48,Shipped,2026-08-02
+HL-10129,2026-10-15,Marlow Garrick,marlow.garrick51@example.com,(212) 555-0151,Southeast,Safety Gear,3,58.25,174.75,Completed,2026-10-22
+HL-10130,2026-08-13,Harper Ingleby,harper.ingleby36@example.com,(312) 555-0136,Southeast,Safety Gear,6,32.12,192.72,Completed,2026-08-15
+HL-10131,2026-07-12,Skyler Hartwell,skyler.hartwell71@example.com,(503) 555-0171,Northeast,Packaging,21,12.63,265.23,Completed,2026-07-16
+HL-10132,2026-10-13,Sage Merriden,sage.merriden12@example.com,(212) 555-0112,West,Safety Gear,29,72.67,2107.43,Completed,2026-10-15
+HL-10133,2026-10-20,Riley Hartwell,riley.hartwell91@example.com,(212) 555-0191,West,Hand Tools,32,59.73,1911.36,Completed,2026-10-25
+HL-10134,2026-11-22,Hollis Quimby,hollis.quimby51@example.com,(617) 555-0151,Northeast,Packaging,11,37.95,417.45,Processing,
+HL-10135,2026-07-20,Avery Garrick,avery.garrick98@example.com,(212) 555-0198,Northeast,Hand Tools,3,62.87,188.61,Cancelled,
+HL-10136,2026-09-07,Wren Langford,wren.langford56@example.com,(312) 555-0156,Southeast,Packaging,29,17.38,504.02,Processing,
+HL-10137,2026-11-01,Emerson Ravensby,emerson.ravensby19@example.com,(312) 555-0119,Northeast,Packaging,8,38.27,306.16,Shipped,2026-11-08
+HL-10138,2026-07-25,Skyler Quimby,skyler.quimby46@example.com,(312) 555-0146,Northeast,Safety Gear,2,20.39,40.78,Processing,
+HL-10139,2026-07-29,Hollis Ashdown,hollis.ashdown43@example.com,(503) 555-0143,Southeast,Shelving,38,39.24,1491.12,Completed,2026-07-30
+HL-10140,2026-11-21,Skyler Ashdown,skyler.ashdown12@example.com,(312) 555-0112,Northeast,Shelving,36,79.41,2858.76,Shipped,2026-11-27
+HL-10141,2026-11-04,Quinn Denholm,quinn.denholm93@example.com,(212) 555-0193,Southeast,Lighting,32,27.31,873.92,Cancelled,
+HL-10142,2026-09-14,Dakota Hartwell,dakota.hartwell97@example.com,(617) 555-0197,Southeast,Lighting,18,48.96,881.28,Cancelled,
+HL-10143,2026-07-15,Skyler Birchall,skyler.birchall45@example.com,(212) 555-0145,West,Packaging,13,42.86,557.18,Completed,2026-07-21
+HL-10144,2026-10-15,Elliot Calloway,elliot.calloway90@example.com,(212) 555-0190,Midwest,Lighting,27,42.30,1142.10,Cancelled,
+HL-10145,2026-09-27,Skyler Garrick,skyler.garrick56@example.com,(503) 555-0156,West,Packaging,20,37.66,753.20,Shipped,2026-09-29
+HL-10146,2026-10-20,Casey Northcott,casey.northcott87@example.com,(503) 555-0187,Southeast,Hand Tools,29,85.73,2486.17,Processing,
+HL-10147,2026-08-11,Reese Jessop,reese.jessop33@example.com,(404) 555-0133,Southeast,Safety Gear,21,46.11,968.31,Completed,2026-08-14
+HL-10148,2026-08-14,Elliot Ingleby,elliot.ingleby66@example.com,(404) 555-0166,Northeast,Packaging,14,36.41,509.74,Shipped,2026-08-15
+HL-10149,2026-07-12,Marlow Jessop,marlow.jessop97@example.com,(212) 555-0197,Midwest,Shelving,23,48.38,1112.74,Processing,
+HL-10150,2026-07-12,Sage Ingleby,sage.ingleby17@example.com,(617) 555-0117,Northeast,Shelving,34,138.64,4713.76,Completed,2026-07-18
+HL-10151,2026-09-29,Avery Northcott,avery.northcott54@example.com,(312) 555-0154,Northeast,Safety Gear,17,30.03,510.51,Shipped,2026-09-30
+HL-10152,2026-09-19,Morgan Northcott,morgan.northcott17@example.com,(404) 555-0117,Southeast,Hand Tools,4,38.00,152.00,Processing,
+HL-10153,2026-10-10,Hollis Thornbury,hollis.thornbury92@example.com,(503) 555-0192,Northeast,Shelving,10,141.33,1413.30,Cancelled,
+HL-10154,2026-10-01,Harper Eastwick,harper.eastwick14@example.com,(503) 555-0114,Southeast,Hand Tools,12,37.22,446.64,Shipped,2026-10-03
+HL-10155,2026-08-15,Finley Pembroke,finley.pembroke79@example.com,(503) 555-0179,Northeast,Shelving,28,128.63,3601.64,Completed,2026-08-21
+HL-10156,2026-07-30,Wren Denholm,wren.denholm58@example.com,(404) 555-0158,West,Shelving,16,128.54,2056.64,Completed,2026-08-02
+HL-10157,2026-09-09,Wren Garrick,wren.garrick21@example.com,(212) 555-0121,Midwest,Hand Tools,33,26.00,858.00,Processing,
+HL-10158,2026-11-23,Elliot Birchall,elliot.birchall88@example.com,(617) 555-0188,Southeast,Hand Tools,19,116.59,2215.21,Processing,
+HL-10159,2026-11-10,Jordan Jessop,jordan.jessop40@example.com,(503) 555-0140,West,Hand Tools,20,28.48,569.60,Shipped,2026-11-17
+HL-10160,2026-07-14,Riley Fairbourne,riley.fairbourne69@example.com,(404) 555-0169,Midwest,Hand Tools,19,42.11,800.09,Cancelled,
+HL-10161,2026-09-07,Rowan Osgood,rowan.osgood22@example.com,(212) 555-0122,Midwest,Hand Tools,16,33.07,529.12,Processing,
+HL-10162,2026-07-11,Jordan Birchall,jordan.birchall15@example.com,(503) 555-0115,Northeast,Hand Tools,2,97.04,194.08,Shipped,2026-07-14
+HL-10163,2026-08-18,Tatum Northcott,tatum.northcott91@example.com,(212) 555-0191,Southeast,Shelving,39,140.82,5491.98,Processing,
+HL-10164,2026-08-18,Skyler Quimby,skyler.quimby46@example.com,(312) 555-0146,Northeast,Safety Gear,39,56.28,2194.92,Completed,2026-08-19
+HL-10165,2026-08-07,Riley Ingleby,riley.ingleby23@example.com,(312) 555-0123,West,Hand Tools,31,9.25,286.75,Completed,2026-08-09
+HL-10166,2026-09-04,Casey Thornbury,casey.thornbury14@example.com,(503) 555-0114,West,Packaging,24,18.25,438.00,Shipped,2026-09-10
+HL-10167,2026-10-11,Avery Selwyn,avery.selwyn18@example.com,(617) 555-0118,Southeast,Hand Tools,40,32.58,1303.20,Completed,2026-10-14
+HL-10168,2026-08-16,Quinn Quimby,quinn.quimby59@example.com,(212) 555-0159,West,Shelving,33,127.47,4206.51,Cancelled,
+HL-10169,2026-08-28,Morgan Selwyn,morgan.selwyn40@example.com,(617) 555-0140,Northeast,Shelving,8,166.96,1335.68,Completed,2026-09-03
+HL-10170,2026-09-16,Morgan Northcott,morgan.northcott29@example.com,(617) 555-0129,West,Lighting,36,126.53,4555.08,Completed,2026-09-23
+HL-10171,2026-10-13,Avery Fairbourne,avery.fairbourne21@example.com,(312) 555-0121,West,Hand Tools,18,91.17,1641.06,Cancelled,
+HL-10172,2026-09-08,Harper Ingleby,harper.ingleby40@example.com,(617) 555-0140,West,Hand Tools,37,114.64,4241.68,Completed,2026-09-13
+HL-10173,2026-07-25,Morgan Selwyn,morgan.selwyn40@example.com,(617) 555-0140,Northeast,Packaging,13,40.13,521.69,Completed,2026-07-29
+HL-10174,2026-11-23,Hollis Northcott,hollis.northcott34@example.com,(503) 555-0134,Northeast,Packaging,24,42.19,1012.56,Shipped,2026-11-30
+HL-10175,2026-07-15,Jordan Fairbourne,jordan.fairbourne25@example.com,(212) 555-0125,Midwest,Hand Tools,40,9.13,365.20,Shipped,2026-07-21
+HL-10176,2026-07-27,Emerson Ingleby,emerson.ingleby23@example.com,(212) 555-0123,Midwest,Safety Gear,8,66.05,528.40,Processing,
+HL-10177,2026-08-22,Finley Denholm,finley.denholm96@example.com,(212) 555-0196,West,Packaging,2,15.52,31.04,Shipped,2026-08-24
+HL-10178,2026-07-20,Rowan Birchall,rowan.birchall92@example.com,(312) 555-0192,Midwest,Hand Tools,5,63.95,319.75,Completed,2026-07-25
+HL-10179,2026-11-17,Riley Pembroke,riley.pembroke24@example.com,(312) 555-0124,Northeast,Packaging,24,28.44,682.56,Shipped,2026-11-23
+HL-10180,2026-07-28,Finley Hartwell,finley.hartwell12@example.com,(212) 555-0112,Northeast,Packaging,38,22.54,856.52,Completed,2026-07-31
+HL-10181,2026-09-11,Finley Quimby,finley.quimby59@example.com,(404) 555-0159,Midwest,Lighting,27,35.44,956.88,Completed,2026-09-14
+HL-10182,2026-08-16,Finley Ingleby,finley.ingleby47@example.com,(312) 555-0147,West,Packaging,17,36.85,626.45,Completed,2026-08-20
+HL-10183,2026-10-28,Finley Pembroke,finley.pembroke30@example.com,(212) 555-0130,Southeast,Lighting,27,24.76,668.52,Processing,
+HL-10184,2026-08-28,Jordan Pembroke,jordan.pembroke57@example.com,(503) 555-0157,Midwest,Lighting,13,84.76,1101.88,Processing,
+HL-10185,2026-08-16,Marlow Selwyn,marlow.selwyn79@example.com,(212) 555-0179,Midwest,Hand Tools,12,26.13,313.56,Processing,
+HL-10186,2026-11-23,Morgan Calloway,morgan.calloway22@example.com,(212) 555-0122,Southeast,Shelving,35,64.09,2243.15,Cancelled,
+HL-10187,2026-08-18,Tatum Thornbury,tatum.thornbury60@example.com,(503) 555-0160,Northeast,Hand Tools,38,87.26,3315.88,Processing,
+HL-10188,2026-09-17,Quinn Fairbourne,quinn.fairbourne14@example.com,(617) 555-0114,Midwest,Safety Gear,28,59.76,1673.28,Completed,2026-09-22
+HL-10189,2026-09-17,Hollis Fairbourne,hollis.fairbourne90@example.com,(404) 555-0190,Midwest,Safety Gear,3,74.57,223.71,Processing,
+HL-10190,2026-11-06,Riley Northcott,riley.northcott39@example.com,(212) 555-0139,Southeast,Packaging,16,7.83,125.28,Processing,
+HL-10191,2026-11-09,Finley Eastwick,finley.eastwick12@example.com,(503) 555-0112,Southeast,Packaging,1,7.13,7.13,Shipped,2026-11-15
+HL-10192,2026-08-06,Wren Denholm,wren.denholm58@example.com,(404) 555-0158,West,Hand Tools,13,25.57,332.41,Shipped,2026-08-13
+HL-10193,2026-09-03,Tatum Quimby,tatum.quimby76@example.com,(503) 555-0176,Northeast,Hand Tools,15,65.11,976.65,Cancelled,
+HL-10194,2026-07-21,Casey Thornbury,casey.thornbury14@example.com,(503) 555-0114,West,Safety Gear,6,42.64,255.84,Completed,2026-07-25
+HL-10195,2026-10-02,Skyler Pembroke,skyler.pembroke92@example.com,(503) 555-0192,Midwest,Packaging,11,17.90,196.90,Shipped,2026-10-09
+HL-10196,2026-08-22,Avery Fairbourne,avery.fairbourne21@example.com,(312) 555-0121,West,Packaging,40,42.49,1699.60,Shipped,2026-08-28
+HL-10197,2026-09-10,Hollis Northcott,hollis.northcott10@example.com,(404) 555-0110,Midwest,Lighting,23,78.55,1806.65,Shipped,2026-09-17
+HL-10198,2026-09-27,Jordan Langford,jordan.langford43@example.com,(312) 555-0143,Midwest,Shelving,21,146.40,3074.40,Shipped,2026-09-28
+HL-10199,2026-10-12,Dakota Fairbourne,dakota.fairbourne54@example.com,(404) 555-0154,Northeast,Shelving,11,51.37,565.07,Completed,2026-10-13
+HL-10200,2026-10-18,Quinn Quimby,quinn.quimby59@example.com,(212) 555-0159,West,Packaging,2,25.67,51.34,Shipped,2026-10-22
+HL-10201,2026-07-15,Elliot Calloway,elliot.calloway90@example.com,(212) 555-0190,Midwest,Shelving,1,176.39,176.39,Completed,2026-07-22
+HL-10202,2026-11-17,Harper Ingleby,harper.ingleby52@example.com,(212) 555-0152,West,Lighting,20,49.26,985.20,Shipped,2026-11-19
+HL-10203,2026-11-07,Emerson Garrick,emerson.garrick93@example.com,(212) 555-0193,Midwest,Packaging,24,41.34,992.16,Completed,2026-11-11
+HL-10204,2026-09-21,Skyler Hartwell,skyler.hartwell71@example.com,(503) 555-0171,Northeast,Shelving,30,91.97,2759.10,Completed,2026-09-26
+HL-10205,2026-10-03,Elliot Osgood,elliot.osgood79@example.com,(312) 555-0179,Southeast,Lighting,4,102.57,410.28,Processing,
+HL-10206,2026-08-09,Rowan Birchall,rowan.birchall92@example.com,(312) 555-0192,Midwest,Shelving,10,118.55,1185.50,Processing,
+HL-10207,2026-08-22,Casey Calloway,casey.calloway50@example.com,(312) 555-0150,Southeast,Shelving,29,74.34,2155.86,Processing,
+HL-10208,2026-10-16,Riley Jessop,riley.jessop66@example.com,(312) 555-0166,Midwest,Shelving,37,59.68,2208.16,Completed,2026-10-17
+HL-10209,2026-11-02,Sage Garrick,sage.garrick10@example.com,(503) 555-0110,Southeast,Safety Gear,24,34.58,829.92,Completed,2026-11-07
+HL-10210,2026-10-21,Emerson Garrick,emerson.garrick93@example.com,(212) 555-0193,Midwest,Shelving,4,152.55,610.20,Completed,2026-10-22
+HL-10211,2026-10-31,Wren Denholm,wren.denholm88@example.com,(212) 555-0188,Midwest,Hand Tools,31,47.53,1473.43,Processing,
+HL-10212,2026-07-20,Marlow Langford,marlow.langford98@example.com,(404) 555-0198,West,Safety Gear,38,54.12,2056.56,Shipped,2026-07-27
+HL-10213,2026-07-06,Morgan Pembroke,morgan.pembroke86@example.com,(312) 555-0186,Northeast,Shelving,21,172.38,3619.98,Shipped,2026-07-13
+HL-10214,2026-11-22,Avery Selwyn,avery.selwyn18@example.com,(617) 555-0118,Southeast,Lighting,3,107.72,323.16,Cancelled,
+HL-10215,2026-07-15,Finley Calloway,finley.calloway77@example.com,(503) 555-0177,Southeast,Lighting,20,56.72,1134.40,Shipped,2026-07-20
+HL-10216,2026-10-01,Sage Northcott,sage.northcott63@example.com,(212) 555-0163,Southeast,Packaging,18,15.52,279.36,Completed,2026-10-06
+HL-10217,2026-09-16,Harper Calloway,harper.calloway80@example.com,(404) 555-0180,West,Lighting,7,126.39,884.73,Processing,
+HL-10218,2026-11-22,Marlow Thornbury,marlow.thornbury84@example.com,(404) 555-0184,West,Shelving,26,131.11,3408.86,Completed,2026-11-27
+HL-10219,2026-11-08,Sage Quimby,sage.quimby43@example.com,(617) 555-0143,Midwest,Safety Gear,13,27.71,360.23,Cancelled,
+HL-10220,2026-10-14,Parker Birchall,parker.birchall76@example.com,(312) 555-0176,Southeast,Packaging,8,36.37,290.96,Cancelled,
+HL-10221,2026-08-13,Riley Jessop,riley.jessop87@example.com,(404) 555-0187,Midwest,Packaging,6,36.09,216.54,Completed,2026-08-17
+HL-10222,2026-07-18,Emerson Fairbourne,emerson.fairbourne70@example.com,(617) 555-0170,Midwest,Packaging,10,13.25,132.50,Cancelled,
+HL-10223,2026-11-12,Casey Osgood,casey.osgood38@example.com,(404) 555-0138,Southeast,Packaging,19,40.35,766.65,Shipped,2026-11-19
+HL-10224,2026-09-18,Skyler Selwyn,skyler.selwyn26@example.com,(617) 555-0126,Midwest,Safety Gear,19,71.37,1356.03,Shipped,2026-09-23
+HL-10225,2026-09-20,Riley Ravensby,riley.ravensby85@example.com,(404) 555-0185,Northeast,Hand Tools,4,17.09,68.36,Completed,2026-09-25
+HL-10226,2026-08-01,Parker Hartwell,parker.hartwell58@example.com,(212) 555-0158,Northeast,Shelving,26,132.12,3435.12,Shipped,2026-08-08
+HL-10227,2026-07-07,Casey Osgood,casey.osgood38@example.com,(404) 555-0138,Southeast,Hand Tools,3,15.18,45.54,Completed,2026-07-12
+HL-10228,2026-08-02,Parker Ashdown,parker.ashdown45@example.com,(312) 555-0145,Midwest,Packaging,32,39.56,1265.92,Completed,2026-08-04
+HL-10229,2026-10-08,Tatum Thornbury,tatum.thornbury60@example.com,(503) 555-0160,Northeast,Safety Gear,24,84.40,2025.60,Processing,
+HL-10230,2026-09-18,Avery Selwyn,avery.selwyn18@example.com,(617) 555-0118,Southeast,Packaging,40,6.96,278.40,Completed,2026-09-22
+HL-10231,2026-09-07,Quinn Fairbourne,quinn.fairbourne14@example.com,(617) 555-0114,Midwest,Hand Tools,18,78.11,1405.98,Completed,2026-09-08
+HL-10232,2026-08-14,Hollis Northcott,hollis.northcott34@example.com,(503) 555-0134,Northeast,Safety Gear,33,79.27,2615.91,Completed,2026-08-21
+HL-10233,2026-11-03,Wren Birchall,wren.birchall26@example.com,(404) 555-0126,Southeast,Lighting,9,58.96,530.64,Completed,2026-11-06
+HL-10234,2026-07-08,Morgan Calloway,morgan.calloway22@example.com,(212) 555-0122,Southeast,Lighting,28,74.79,2094.12,Completed,2026-07-10
+HL-10235,2026-10-14,Marlow Jessop,marlow.jessop97@example.com,(212) 555-0197,Midwest,Hand Tools,17,99.11,1684.87,Shipped,2026-10-15
+HL-10236,2026-07-10,Hollis Langford,hollis.langford89@example.com,(312) 555-0189,Southeast,Safety Gear,7,48.96,342.72,Completed,2026-07-11
+HL-10237,2026-10-17,Finley Calloway,finley.calloway40@example.com,(503) 555-0140,Southeast,Safety Gear,7,50.65,354.55,Processing,
+HL-10238,2026-08-30,Jordan Osgood,jordan.osgood52@example.com,(503) 555-0152,Midwest,Lighting,16,126.55,2024.80,Completed,2026-08-31
+HL-10239,2026-09-17,Riley Ravensby,riley.ravensby39@example.com,(312) 555-0139,Southeast,Lighting,6,95.49,572.94,Completed,2026-09-23
+HL-10240,2026-09-16,Hollis Selwyn,hollis.selwyn49@example.com,(503) 555-0149,Northeast,Lighting,27,61.63,1664.01,Completed,2026-09-19
+HL-10241,2026-11-03,Harper Osgood,harper.osgood25@example.com,(503) 555-0125,Northeast,Safety Gear,1,51.38,51.38,Cancelled,
+HL-10242,2026-09-12,Sage Quimby,sage.quimby23@example.com,(503) 555-0123,Midwest,Shelving,13,159.61,2074.93,Completed,2026-09-17
+HL-10243,2026-09-07,Casey Denholm,casey.denholm90@example.com,(617) 555-0190,Southeast,Hand Tools,2,118.80,237.60,Processing,
+HL-10244,2026-09-23,Harper Birchall,harper.birchall92@example.com,(312) 555-0192,West,Packaging,12,25.50,306.00,Processing,
+HL-10245,2026-09-30,Hollis Selwyn,hollis.selwyn49@example.com,(503) 555-0149,Northeast,Safety Gear,2,65.94,131.88,Processing,
+HL-10246,2026-07-13,Wren Calloway,wren.calloway78@example.com,(212) 555-0178,Midwest,Hand Tools,14,113.79,1593.06,Processing,
+HL-10247,2026-09-11,Morgan Pembroke,morgan.pembroke74@example.com,(212) 555-0174,Midwest,Hand Tools,6,64.45,386.70,Shipped,2026-09-18
+HL-10248,2026-07-27,Casey Osgood,casey.osgood84@example.com,(617) 555-0184,West,Packaging,16,15.71,251.36,Shipped,2026-07-28
+HL-10249,2026-10-21,Hollis Selwyn,hollis.selwyn12@example.com,(617) 555-0112,West,Lighting,31,133.81,4148.11,Completed,2026-10-23
+HL-10250,2026-07-29,Morgan Northcott,morgan.northcott29@example.com,(617) 555-0129,West,Hand Tools,19,25.14,477.66,Completed,2026-08-02
+HL-10251,2026-07-27,Sage Denholm,sage.denholm80@example.com,(312) 555-0180,Midwest,Packaging,35,40.21,1407.35,Completed,2026-08-03
+HL-10252,2026-07-03,Quinn Eastwick,quinn.eastwick49@example.com,(312) 555-0149,Midwest,Lighting,27,28.07,757.89,Completed,2026-07-05
+HL-10253,2026-07-05,Hollis Merriden,hollis.merriden59@example.com,(617) 555-0159,Southeast,Shelving,28,85.11,2383.08,Shipped,2026-07-07
+HL-10254,2026-11-13,Casey Osgood,casey.osgood84@example.com,(617) 555-0184,West,Shelving,10,129.45,1294.50,Cancelled,
+HL-10255,2026-11-19,Jordan Merriden,jordan.merriden12@example.com,(617) 555-0112,Northeast,Packaging,13,21.34,277.42,Shipped,2026-11-25
+HL-10256,2026-09-08,Emerson Calloway,emerson.calloway64@example.com,(212) 555-0164,Midwest,Lighting,21,95.27,2000.67,Processing,
+HL-10257,2026-09-18,Hollis Ingleby,hollis.ingleby25@example.com,(404) 555-0125,Midwest,Safety Gear,22,87.65,1928.30,Completed,2026-09-22
+HL-10258,2026-08-06,Marlow Langford,marlow.langford98@example.com,(404) 555-0198,West,Shelving,23,153.81,3537.63,Completed,2026-08-10
+HL-10259,2026-10-10,Reese Selwyn,reese.selwyn32@example.com,(312) 555-0132,Midwest,Packaging,33,14.77,487.41,Processing,
+HL-10260,2026-07-11,Tatum Ravensby,tatum.ravensby29@example.com,(212) 555-0129,Northeast,Hand Tools,24,69.81,1675.44,Completed,2026-07-14
+HL-10261,2026-08-07,Reese Merriden,reese.merriden22@example.com,(404) 555-0122,Southeast,Safety Gear,6,69.72,418.32,Processing,
+HL-10262,2026-08-05,Avery Birchall,avery.birchall42@example.com,(503) 555-0142,Northeast,Safety Gear,35,48.02,1680.70,Shipped,2026-08-11
+HL-10263,2026-07-22,Sage Denholm,sage.denholm80@example.com,(312) 555-0180,Midwest,Shelving,11,117.16,1288.76,Shipped,2026-07-25
+HL-10264,2026-10-31,Harper Ingleby,harper.ingleby40@example.com,(617) 555-0140,West,Hand Tools,33,31.67,1045.11,Completed,2026-11-02
+HL-10265,2026-10-16,Marlow Calloway,marlow.calloway48@example.com,(404) 555-0148,West,Safety Gear,5,37.83,189.15,Processing,
+HL-10266,2026-07-15,Skyler Ingleby,skyler.ingleby50@example.com,(212) 555-0150,West,Packaging,22,37.26,819.72,Cancelled,
+HL-10267,2026-08-09,Casey Fairbourne,casey.fairbourne66@example.com,(503) 555-0166,Midwest,Packaging,2,35.75,71.50,Completed,2026-08-13
+HL-10268,2026-07-05,Hollis Northcott,hollis.northcott75@example.com,(312) 555-0175,Southeast,Lighting,35,59.85,2094.75,Completed,2026-07-07
+HL-10269,2026-09-04,Avery Calloway,avery.calloway49@example.com,(503) 555-0149,West,Safety Gear,11,81.39,895.29,Processing,
+HL-10270,2026-07-29,Elliot Garrick,elliot.garrick68@example.com,(404) 555-0168,West,Safety Gear,35,85.90,3006.50,Completed,2026-08-01
+HL-10271,2026-09-01,Reese Jessop,reese.jessop33@example.com,(404) 555-0133,Southeast,Lighting,22,130.26,2865.72,Completed,2026-09-05
+HL-10272,2026-08-22,Harper Ingleby,harper.ingleby36@example.com,(312) 555-0136,Southeast,Lighting,5,109.69,548.45,Shipped,2026-08-25
+HL-10273,2026-09-21,Wren Jessop,wren.jessop44@example.com,(503) 555-0144,Midwest,Packaging,18,29.68,534.24,Processing,
+HL-10274,2026-09-10,Jordan Merriden,jordan.merriden12@example.com,(617) 555-0112,Northeast,Shelving,19,151.78,2883.82,Processing,
+HL-10275,2026-11-04,Quinn Osgood,quinn.osgood50@example.com,(503) 555-0150,Northeast,Shelving,31,161.61,5009.91,Completed,2026-11-10
+HL-10276,2026-08-01,Hollis Langford,hollis.langford26@example.com,(617) 555-0126,Midwest,Packaging,9,10.85,97.65,Completed,2026-08-05
+HL-10277,2026-11-21,Harper Ingleby,harper.ingleby36@example.com,(312) 555-0136,Southeast,Shelving,13,184.19,2394.47,Cancelled,
+HL-10278,2026-07-19,Finley Pembroke,finley.pembroke79@example.com,(503) 555-0179,Northeast,Lighting,3,57.08,171.24,Shipped,2026-07-20
+HL-10279,2026-11-17,Wren Ashdown,wren.ashdown21@example.com,(312) 555-0121,Southeast,Shelving,19,126.70,2407.30,Completed,2026-11-19
+HL-10280,2026-08-14,Quinn Eastwick,quinn.eastwick49@example.com,(312) 555-0149,Midwest,Safety Gear,18,68.34,1230.12,Completed,2026-08-18
+HL-10281,2026-07-11,Harper Selwyn,harper.selwyn51@example.com,(617) 555-0151,Midwest,Safety Gear,25,75.31,1882.75,Shipped,2026-07-12
+HL-10282,2026-07-26,Riley Jessop,riley.jessop66@example.com,(312) 555-0166,Midwest,Hand Tools,4,42.17,168.68,Processing,
+HL-10283,2026-11-17,Emerson Denholm,emerson.denholm56@example.com,(404) 555-0156,West,Lighting,7,27.81,194.67,Processing,
+HL-10284,2026-10-18,Wren Thornbury,wren.thornbury80@example.com,(404) 555-0180,Midwest,Safety Gear,16,76.56,1224.96,Shipped,2026-10-25
+HL-10285,2026-11-05,Emerson Garrick,emerson.garrick93@example.com,(212) 555-0193,Midwest,Hand Tools,18,82.23,1480.14,Shipped,2026-11-08
+HL-10286,2026-10-22,Casey Thornbury,casey.thornbury14@example.com,(503) 555-0114,West,Hand Tools,35,50.59,1770.65,Completed,2026-10-23
+HL-10287,2026-09-16,Skyler Osgood,skyler.osgood51@example.com,(617) 555-0151,Southeast,Shelving,28,139.78,3913.84,Shipped,2026-09-18
+HL-10288,2026-07-06,Riley Eastwick,riley.eastwick34@example.com,(503) 555-0134,Northeast,Hand Tools,6,99.66,597.96,Completed,2026-07-09
+HL-10289,2026-11-12,Wren Jessop,wren.jessop44@example.com,(503) 555-0144,Midwest,Lighting,39,134.62,5250.18,Processing,
+HL-10290,2026-10-21,Avery Calloway,avery.calloway49@example.com,(503) 555-0149,West,Hand Tools,18,48.23,868.14,Completed,2026-10-24
+HL-10291,2026-11-02,Avery Birchall,avery.birchall79@example.com,(404) 555-0179,Northeast,Safety Gear,30,37.53,1125.90,Completed,2026-11-06
+HL-10292,2026-08-10,Morgan Northcott,morgan.northcott17@example.com,(404) 555-0117,Southeast,Hand Tools,16,47.01,752.16,Processing,
+HL-10293,2026-10-09,Marlow Selwyn,marlow.selwyn79@example.com,(212) 555-0179,Midwest,Lighting,18,86.49,1556.82,Processing,
+HL-10294,2026-10-07,Emerson Ingleby,emerson.ingleby23@example.com,(212) 555-0123,Midwest,Shelving,34,85.29,2899.86,Completed,2026-10-13
+HL-10295,2026-11-15,Marlow Jessop,marlow.jessop97@example.com,(212) 555-0197,Midwest,Safety Gear,4,24.20,96.80,Completed,2026-11-22
+HL-10296,2026-09-26,Wren Calloway,wren.calloway78@example.com,(212) 555-0178,Midwest,Lighting,32,85.30,2729.60,Completed,2026-10-02
+HL-10297,2026-09-15,Elliot Garrick,elliot.garrick68@example.com,(404) 555-0168,West,Shelving,35,70.19,2456.65,Completed,2026-09-16
+HL-10298,2026-08-28,Tatum Thornbury,tatum.thornbury60@example.com,(503) 555-0160,Northeast,Shelving,30,67.81,2034.30,Completed,2026-08-30
+HL-10299,2026-08-19,Rowan Osgood,rowan.osgood22@example.com,(212) 555-0122,Midwest,Hand Tools,34,53.89,1832.26,Completed,2026-08-22
+HL-10300,2026-08-30,Elliot Calloway,elliot.calloway90@example.com,(212) 555-0190,Midwest,Hand Tools,25,85.76,2144.00,Completed,2026-09-05
+HL-10301,2026-09-18,Rowan Osgood,rowan.osgood22@example.com,(212) 555-0122,Midwest,Lighting,9,113.20,1018.80,Cancelled,
+HL-10302,2026-10-12,Finley Calloway,finley.calloway40@example.com,(503) 555-0140,Southeast,Hand Tools,23,72.26,1661.98,Completed,2026-10-18
+HL-10303,2026-10-19,Dakota Hartwell,dakota.hartwell97@example.com,(617) 555-0197,Southeast,Lighting,13,139.66,1815.58,Processing,
+HL-10304,2026-10-15,Elliot Jessop,elliot.jessop11@example.com,(312) 555-0111,Northeast,Packaging,5,7.54,37.70,Processing,
+HL-10305,2026-10-24,Harper Thornbury,harper.thornbury41@example.com,(212) 555-0141,Midwest,Shelving,36,179.84,6474.24,Completed,2026-10-28
+HL-10306,2026-09-13,Casey Osgood,casey.osgood11@example.com,(617) 555-0111,West,Packaging,10,21.52,215.20,Completed,2026-09-20
+HL-10307,2026-07-14,Elliot Garrick,elliot.garrick68@example.com,(404) 555-0168,West,Packaging,4,9.33,37.32,Completed,2026-07-19
+HL-10308,2026-10-17,Jordan Calloway,jordan.calloway93@example.com,(617) 555-0193,Northeast,Safety Gear,28,56.07,1569.96,Processing,
+HL-10309,2026-08-03,Skyler Thornbury,skyler.thornbury34@example.com,(212) 555-0134,Southeast,Hand Tools,15,83.63,1254.45,Completed,2026-08-09
+HL-10310,2026-07-08,Quinn Northcott,quinn.northcott29@example.com,(617) 555-0129,West,Shelving,16,159.75,2556.00,Shipped,2026-07-09
+HL-10311,2026-07-11,Casey Denholm,casey.denholm90@example.com,(617) 555-0190,Southeast,Lighting,2,50.78,101.56,Completed,2026-07-16
+HL-10312,2026-07-31,Hollis Jessop,hollis.jessop52@example.com,(503) 555-0152,Southeast,Lighting,2,47.68,95.36,Completed,2026-08-01
+HL-10313,2026-08-04,Morgan Ravensby,morgan.ravensby52@example.com,(212) 555-0152,Northeast,Shelving,25,61.56,1539.00,Shipped,2026-08-08
+HL-10314,2026-08-26,Elliot Birchall,elliot.birchall88@example.com,(617) 555-0188,Southeast,Safety Gear,13,25.52,331.76,Cancelled,
+HL-10315,2026-11-19,Emerson Ravensby,emerson.ravensby19@example.com,(312) 555-0119,Northeast,Shelving,8,134.88,1079.04,Processing,
+HL-10316,2026-08-31,Avery Northcott,avery.northcott54@example.com,(312) 555-0154,Northeast,Packaging,39,28.75,1121.25,Completed,2026-09-02
+HL-10317,2026-09-21,Harper Birchall,harper.birchall94@example.com,(312) 555-0194,Midwest,Packaging,32,19.77,632.64,Completed,2026-09-23
+HL-10318,2026-10-31,Jordan Hartwell,jordan.hartwell71@example.com,(503) 555-0171,Midwest,Shelving,37,87.86,3250.82,Shipped,2026-11-05
+HL-10319,2026-11-05,Skyler Ingleby,skyler.ingleby34@example.com,(404) 555-0134,Southeast,Packaging,14,44.59,624.26,Completed,2026-11-09
+HL-10320,2026-07-29,Skyler Quimby,skyler.quimby77@example.com,(404) 555-0177,Southeast,Hand Tools,36,13.11,471.96,Completed,2026-08-01
+HL-10321,2026-07-30,Quinn Fairbourne,quinn.fairbourne14@example.com,(617) 555-0114,Midwest,Packaging,32,29.47,943.04,Completed,2026-08-03
+HL-10322,2026-11-04,Hollis Denholm,hollis.denholm68@example.com,(617) 555-0168,Midwest,Packaging,3,36.25,108.75,Shipped,2026-11-10
+HL-10323,2026-10-04,Jordan Hartwell,jordan.hartwell71@example.com,(503) 555-0171,Midwest,Lighting,32,107.86,3451.52,Shipped,2026-10-09
+HL-10324,2026-07-18,Morgan Fairbourne,morgan.fairbourne65@example.com,(404) 555-0165,Midwest,Hand Tools,7,27.95,195.65,Processing,
+HL-10325,2026-10-11,Skyler Thornbury,skyler.thornbury71@example.com,(503) 555-0171,Southeast,Shelving,26,71.45,1857.70,Completed,2026-10-18
+HL-10326,2026-07-19,Sage Quimby,sage.quimby43@example.com,(617) 555-0143,Midwest,Safety Gear,36,80.77,2907.72,Completed,2026-07-24
+HL-10327,2026-09-14,Morgan Osgood,morgan.osgood11@example.com,(404) 555-0111,Northeast,Shelving,36,137.22,4939.92,Completed,2026-09-17
+HL-10328,2026-10-27,Casey Osgood,casey.osgood84@example.com,(617) 555-0184,West,Lighting,39,79.26,3091.14,Shipped,2026-11-01
+HL-10329,2026-08-24,Rowan Thornbury,rowan.thornbury71@example.com,(212) 555-0171,Midwest,Hand Tools,38,111.11,4222.18,Shipped,2026-08-26
+HL-10330,2026-08-25,Wren Jessop,wren.jessop15@example.com,(404) 555-0115,Midwest,Packaging,33,37.45,1235.85,Completed,2026-08-29
+HL-10331,2026-10-21,Jordan Fairbourne,jordan.fairbourne25@example.com,(212) 555-0125,Midwest,Lighting,7,52.67,368.69,Shipped,2026-10-27
+HL-10332,2026-11-03,Casey Osgood,casey.osgood38@example.com,(404) 555-0138,Southeast,Packaging,32,22.95,734.40,Completed,2026-11-05
+HL-10333,2026-08-03,Harper Garrick,harper.garrick95@example.com,(503) 555-0195,Northeast,Lighting,31,36.54,1132.74,Shipped,2026-08-06
+HL-10334,2026-07-08,Hollis Jessop,hollis.jessop52@example.com,(503) 555-0152,Southeast,Packaging,19,16.72,317.68,Completed,2026-07-14
+HL-10335,2026-08-11,Reese Eastwick,reese.eastwick47@example.com,(212) 555-0147,Northeast,Lighting,26,18.68,485.68,Completed,2026-08-17
+HL-10336,2026-09-26,Skyler Langford,skyler.langford11@example.com,(503) 555-0111,West,Packaging,30,11.96,358.80,Completed,2026-10-01
+HL-10337,2026-11-20,Jordan Hartwell,jordan.hartwell71@example.com,(503) 555-0171,Midwest,Hand Tools,27,32.16,868.32,Shipped,2026-11-21
+HL-10338,2026-09-23,Harper Ashdown,harper.ashdown35@example.com,(404) 555-0135,West,Packaging,2,30.37,60.74,Completed,2026-09-24
+HL-10339,2026-11-22,Riley Ravensby,riley.ravensby39@example.com,(312) 555-0139,Southeast,Lighting,34,128.75,4377.50,Cancelled,
+HL-10340,2026-11-08,Skyler Thornbury,skyler.thornbury95@example.com,(404) 555-0195,Northeast,Lighting,7,84.01,588.07,Completed,2026-11-14
+HL-10341,2026-07-10,Wren Merriden,wren.merriden73@example.com,(312) 555-0173,Midwest,Safety Gear,20,61.29,1225.80,Cancelled,
+HL-10342,2026-10-06,Hollis Selwyn,hollis.selwyn12@example.com,(617) 555-0112,West,Safety Gear,21,16.23,340.83,Shipped,2026-10-12
+HL-10343,2026-11-03,Wren Thornbury,wren.thornbury80@example.com,(404) 555-0180,Midwest,Lighting,16,75.47,1207.52,Completed,2026-11-10
+HL-10344,2026-09-22,Emerson Denholm,emerson.denholm35@example.com,(404) 555-0135,Southeast,Safety Gear,14,57.18,800.52,Processing,
+HL-10345,2026-09-13,Morgan Fairbourne,morgan.fairbourne65@example.com,(404) 555-0165,Midwest,Shelving,19,152.52,2897.88,Shipped,2026-09-18
+HL-10346,2026-10-20,Finley Birchall,finley.birchall66@example.com,(212) 555-0166,Southeast,Safety Gear,13,26.67,346.71,Completed,2026-10-27
+HL-10347,2026-10-30,Sage Northcott,sage.northcott63@example.com,(212) 555-0163,Southeast,Hand Tools,17,34.31,583.27,Completed,2026-11-01
+HL-10348,2026-07-22,Parker Birchall,parker.birchall76@example.com,(312) 555-0176,Southeast,Safety Gear,27,22.32,602.64,Shipped,2026-07-24
+HL-10349,2026-09-29,Tatum Merriden,tatum.merriden12@example.com,(404) 555-0112,Southeast,Safety Gear,4,52.97,211.88,Completed,2026-10-01
+HL-10350,2026-09-14,Riley Northcott,riley.northcott39@example.com,(212) 555-0139,Southeast,Shelving,32,165.05,5281.60,Processing,
+HL-10351,2026-08-02,Riley Northcott,riley.northcott94@example.com,(404) 555-0194,West,Hand Tools,3,84.47,253.41,Processing,
+HL-10352,2026-09-14,Quinn Eastwick,quinn.eastwick49@example.com,(312) 555-0149,Midwest,Packaging,40,27.03,1081.20,Cancelled,
+HL-10353,2026-10-22,Elliot Birchall,elliot.birchall88@example.com,(617) 555-0188,Southeast,Safety Gear,12,20.35,244.20,Shipped,2026-10-27
+HL-10354,2026-09-27,Skyler Pembroke,skyler.pembroke92@example.com,(503) 555-0192,Midwest,Lighting,27,48.87,1319.49,Processing,
+HL-10355,2026-10-03,Skyler Northcott,skyler.northcott38@example.com,(503) 555-0138,West,Shelving,36,41.75,1503.00,Processing,
+HL-10356,2026-09-24,Tatum Quimby,tatum.quimby76@example.com,(503) 555-0176,Northeast,Hand Tools,12,113.90,1366.80,Cancelled,
+HL-10357,2026-11-23,Casey Jessop,casey.jessop68@example.com,(212) 555-0168,Midwest,Lighting,28,93.93,2630.04,Completed,2026-11-27
+HL-10358,2026-09-13,Morgan Calloway,morgan.calloway22@example.com,(212) 555-0122,Southeast,Packaging,12,22.12,265.44,Cancelled,
+HL-10359,2026-09-27,Finley Pembroke,finley.pembroke79@example.com,(503) 555-0179,Northeast,Shelving,21,185.45,3894.45,Processing,
+HL-10360,2026-07-19,Jordan Pembroke,jordan.pembroke57@example.com,(503) 555-0157,Midwest,Shelving,14,114.10,1597.40,Completed,2026-07-22
+HL-10361,2026-08-29,Emerson Garrick,emerson.garrick16@example.com,(212) 555-0116,Southeast,Safety Gear,32,51.48,1647.36,Shipped,2026-08-30
+HL-10362,2026-10-11,Marlow Ravensby,marlow.ravensby40@example.com,(503) 555-0140,West,Hand Tools,24,102.71,2465.04,Shipped,2026-10-12
+HL-10363,2026-07-10,Wren Ashdown,wren.ashdown21@example.com,(312) 555-0121,Southeast,Lighting,3,31.05,93.15,Completed,2026-07-15
+HL-10364,2026-11-18,Morgan Ingleby,morgan.ingleby86@example.com,(312) 555-0186,Midwest,Lighting,3,71.82,215.46,Cancelled,
+HL-10365,2026-09-17,Rowan Ashdown,rowan.ashdown73@example.com,(617) 555-0173,West,Packaging,24,40.21,965.04,Shipped,2026-09-22
+HL-10366,2026-09-01,Quinn Denholm,quinn.denholm93@example.com,(212) 555-0193,Southeast,Hand Tools,31,113.56,3520.36,Completed,2026-09-07
+HL-10367,2026-07-18,Wren Ashdown,wren.ashdown21@example.com,(312) 555-0121,Southeast,Hand Tools,29,67.85,1967.65,Processing,
+HL-10368,2026-10-29,Riley Birchall,riley.birchall66@example.com,(617) 555-0166,Southeast,Packaging,40,28.53,1141.20,Completed,2026-11-05
+HL-10369,2026-09-26,Jordan Calloway,jordan.calloway93@example.com,(617) 555-0193,Northeast,Packaging,25,43.13,1078.25,Shipped,2026-10-03
+HL-10370,2026-11-07,Morgan Calloway,morgan.calloway22@example.com,(212) 555-0122,Southeast,Hand Tools,34,81.57,2773.38,Completed,2026-11-08
+HL-10371,2026-08-06,Quinn Calloway,quinn.calloway29@example.com,(503) 555-0129,West,Safety Gear,27,82.07,2215.89,Shipped,2026-08-10
+HL-10372,2026-08-06,Quinn Denholm,quinn.denholm93@example.com,(212) 555-0193,Southeast,Shelving,16,128.16,2050.56,Cancelled,
+HL-10373,2026-07-06,Riley Ingleby,riley.ingleby23@example.com,(312) 555-0123,West,Lighting,21,68.34,1435.14,Shipped,2026-07-09
+HL-10374,2026-07-02,Skyler Selwyn,skyler.selwyn26@example.com,(617) 555-0126,Midwest,Packaging,2,27.70,55.40,Shipped,2026-07-03
+HL-10375,2026-10-21,Harper Garrick,harper.garrick62@example.com,(212) 555-0162,Southeast,Hand Tools,32,33.24,1063.68,Completed,2026-10-23
+HL-10376,2026-09-09,Sage Ingleby,sage.ingleby17@example.com,(617) 555-0117,Northeast,Shelving,19,38.50,731.50,Completed,2026-09-11
+HL-10377,2026-07-02,Sage Ingleby,sage.ingleby17@example.com,(617) 555-0117,Northeast,Hand Tools,26,28.11,730.86,Shipped,2026-07-09
+HL-10378,2026-07-20,Marlow Langford,marlow.langford98@example.com,(404) 555-0198,West,Shelving,39,116.98,4562.22,Shipped,2026-07-27
+HL-10379,2026-09-12,Finley Quimby,finley.quimby59@example.com,(404) 555-0159,Midwest,Packaging,33,43.84,1446.72,Shipped,2026-09-19
+HL-10380,2026-07-11,Skyler Ashdown,skyler.ashdown20@example.com,(503) 555-0120,Southeast,Packaging,5,28.67,143.35,Cancelled,
+HL-10381,2026-08-06,Jordan Osgood,jordan.osgood52@example.com,(503) 555-0152,Midwest,Shelving,27,127.55,3443.85,Completed,2026-08-07
+HL-10382,2026-09-30,Tatum Quimby,tatum.quimby39@example.com,(503) 555-0139,Southeast,Shelving,12,126.31,1515.72,Shipped,2026-10-04
+HL-10383,2026-10-24,Reese Ingleby,reese.ingleby19@example.com,(212) 555-0119,Northeast,Packaging,10,40.57,405.70,Completed,2026-10-25
+HL-10384,2026-08-05,Jordan Calloway,jordan.calloway93@example.com,(617) 555-0193,Northeast,Shelving,21,48.44,1017.24,Cancelled,
+HL-10385,2026-10-20,Casey Fairbourne,casey.fairbourne66@example.com,(503) 555-0166,Midwest,Lighting,6,48.23,289.38,Completed,2026-10-25
+HL-10386,2026-11-10,Skyler Northcott,skyler.northcott38@example.com,(503) 555-0138,West,Packaging,40,7.31,292.40,Processing,
+HL-10387,2026-08-24,Sage Quimby,sage.quimby43@example.com,(617) 555-0143,Midwest,Packaging,11,18.79,206.69,Shipped,2026-08-27
+HL-10388,2026-08-10,Tatum Quimby,tatum.quimby39@example.com,(503) 555-0139,Southeast,Hand Tools,5,66.51,332.55,Completed,2026-08-13
+HL-10389,2026-10-24,Riley Quimby,riley.quimby41@example.com,(212) 555-0141,Midwest,Packaging,19,14.37,273.03,Completed,2026-10-30
+HL-10390,2026-08-06,Skyler Selwyn,skyler.selwyn26@example.com,(617) 555-0126,Midwest,Hand Tools,28,112.91,3161.48,Completed,2026-08-11
+HL-10391,2026-07-30,Avery Hartwell,avery.hartwell12@example.com,(312) 555-0112,Northeast,Lighting,36,112.71,4057.56,Processing,
+HL-10392,2026-08-10,Marlow Birchall,marlow.birchall16@example.com,(212) 555-0116,Northeast,Packaging,22,12.96,285.12,Shipped,2026-08-16
+HL-10393,2026-09-29,Riley Pembroke,riley.pembroke24@example.com,(312) 555-0124,Northeast,Hand Tools,12,35.56,426.72,Shipped,2026-10-05
+HL-10394,2026-09-18,Sage Garrick,sage.garrick10@example.com,(503) 555-0110,Southeast,Lighting,28,34.35,961.80,Completed,2026-09-22
+HL-10395,2026-11-11,Tatum Ashdown,tatum.ashdown72@example.com,(503) 555-0172,West,Lighting,8,55.46,443.68,Processing,
+HL-10396,2026-10-02,Reese Garrick,reese.garrick64@example.com,(312) 555-0164,Southeast,Packaging,12,32.97,395.64,Completed,2026-10-03
+HL-10397,2026-08-18,Emerson Denholm,emerson.denholm35@example.com,(404) 555-0135,Southeast,Lighting,5,102.79,513.95,Completed,2026-08-20
+HL-10398,2026-10-03,Rowan Thornbury,rowan.thornbury71@example.com,(212) 555-0171,Midwest,Lighting,6,79.97,479.82,Shipped,2026-10-08
+HL-10399,2026-07-27,Rowan Calloway,rowan.calloway89@example.com,(404) 555-0189,Northeast,Lighting,29,74.72,2166.88,Completed,2026-08-03
+HL-10400,2026-08-25,Tatum Quimby,tatum.quimby39@example.com,(503) 555-0139,Southeast,Safety Gear,39,24.77,966.03,Completed,2026-08-31
+HL-10401,2026-10-03,Emerson Northcott,emerson.northcott24@example.com,(212) 555-0124,Midwest,Safety Gear,9,74.38,669.42,Completed,2026-10-09
+HL-10402,2026-07-06,Jordan Fairbourne,jordan.fairbourne25@example.com,(212) 555-0125,Midwest,Packaging,40,22.52,900.80,Processing,
+HL-10403,2026-10-09,Riley Merriden,riley.merriden52@example.com,(312) 555-0152,Southeast,Safety Gear,10,19.69,196.90,Cancelled,
+HL-10404,2026-09-10,Tatum Birchall,tatum.birchall80@example.com,(212) 555-0180,Southeast,Lighting,16,20.61,329.76,Completed,2026-09-13
+HL-10405,2026-07-12,Riley Ingleby,riley.ingleby23@example.com,(312) 555-0123,West,Lighting,21,56.03,1176.63,Shipped,2026-07-16
+HL-10406,2026-07-06,Rowan Fairbourne,rowan.fairbourne72@example.com,(212) 555-0172,Southeast,Packaging,39,43.73,1705.47,Processing,
+HL-10407,2026-09-29,Skyler Langford,skyler.langford11@example.com,(503) 555-0111,West,Lighting,37,67.57,2500.09,Completed,2026-10-01
+HL-10408,2026-09-30,Rowan Selwyn,rowan.selwyn59@example.com,(503) 555-0159,Midwest,Shelving,22,119.29,2624.38,Shipped,2026-10-05
+HL-10409,2026-07-27,Morgan Garrick,morgan.garrick94@example.com,(617) 555-0194,Midwest,Lighting,8,94.63,757.04,Cancelled,
+HL-10410,2026-09-19,Reese Jessop,reese.jessop33@example.com,(404) 555-0133,Southeast,Hand Tools,28,113.23,3170.44,Cancelled,
+HL-10411,2026-09-02,Harper Eastwick,harper.eastwick14@example.com,(503) 555-0114,Southeast,Shelving,36,133.78,4816.08,Processing,
+HL-10412,2026-11-17,Finley Garrick,finley.garrick95@example.com,(312) 555-0195,West,Packaging,3,14.31,42.93,Shipped,2026-11-20
+HL-10413,2026-07-11,Casey Ravensby,casey.ravensby19@example.com,(617) 555-0119,Northeast,Lighting,10,131.52,1315.20,Processing,
+HL-10414,2026-08-24,Quinn Calloway,quinn.calloway29@example.com,(503) 555-0129,West,Packaging,7,17.42,121.94,Completed,2026-08-30
+HL-10415,2026-07-24,Hollis Osgood,hollis.osgood19@example.com,(312) 555-0119,Midwest,Shelving,19,161.66,3071.54,Completed,2026-07-28
+HL-10416,2026-08-20,Reese Merriden,reese.merriden22@example.com,(404) 555-0122,Southeast,Shelving,29,106.87,3099.23,Completed,2026-08-24
+HL-10417,2026-10-24,Marlow Langford,marlow.langford60@example.com,(617) 555-0160,Southeast,Packaging,40,8.23,329.20,Processing,
+HL-10418,2026-08-20,Avery Hartwell,avery.hartwell12@example.com,(312) 555-0112,Northeast,Shelving,26,63.04,1639.04,Processing,
+HL-10419,2026-07-03,Hollis Osgood,hollis.osgood19@example.com,(312) 555-0119,Midwest,Packaging,36,12.96,466.56,Cancelled,
+HL-10420,2026-11-03,Harper Birchall,harper.birchall92@example.com,(312) 555-0192,West,Packaging,26,44.27,1151.02,Shipped,2026-11-09
+HL-10078,2026-09-25,Emerson Fairbourne,emerson.fairbourne70@example.com,(617) 555-0170,Midwest,Shelving,34,123.02,4182.68,Cancelled,
+HL-10164,2026-09-21,Skyler Hartwell,skyler.hartwell71@example.com,(503) 555-0171,Northeast,Shelving,30,91.97,2759.10,Completed,2026-09-26
+HL-10291,2026-10-21,Jordan Fairbourne,jordan.fairbourne25@example.com,(212) 555-0125,Midwest,Lighting,7,52.67,368.69,Shipped,2026-10-27

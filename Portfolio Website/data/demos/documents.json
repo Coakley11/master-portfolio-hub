@@ -1,0 +1,718 @@
+{
+ "documents": 31,
+ "invoices": 25,
+ "forms": 6,
+ "register_rows": 23,
+ "extraction": {
+  "values": 236,
+  "right": 229,
+  "blank": 7,
+  "wrong": 0,
+  "invented": 0
+ },
+ "extraction_errors": [
+  {
+   "file": "invoice_03.pdf",
+   "quality": "clean",
+   "field": "invoice_number",
+   "expected": "4114",
+   "got": "(left blank for review)"
+  },
+  {
+   "file": "invoice_07.pdf",
+   "quality": "tilted scan",
+   "field": "invoice_number",
+   "expected": "4142",
+   "got": "(left blank for review)"
+  },
+  {
+   "file": "invoice_07.pdf",
+   "quality": "tilted scan",
+   "field": "total",
+   "expected": "3,435.01",
+   "got": "(left blank for review)"
+  },
+  {
+   "file": "invoice_11.pdf",
+   "quality": "clean",
+   "field": "invoice_number",
+   "expected": "4170",
+   "got": "(left blank for review)"
+  },
+  {
+   "file": "invoice_15.pdf",
+   "quality": "clean",
+   "field": "invoice_number",
+   "expected": "4198",
+   "got": "(left blank for review)"
+  },
+  {
+   "file": "invoice_19.pdf",
+   "quality": "tilted scan",
+   "field": "invoice_number",
+   "expected": "4226",
+   "got": "(left blank for review)"
+  },
+  {
+   "file": "invoice_23.pdf",
+   "quality": "clean",
+   "field": "invoice_number",
+   "expected": "4254",
+   "got": "(left blank for review)"
+  }
+ ],
+ "by_quality": [
+  {
+   "quality": "clean",
+   "documents": 21,
+   "values": 158,
+   "right": 154
+  },
+  {
+   "quality": "tilted scan",
+   "documents": 9,
+   "values": 70,
+   "right": 67
+  },
+  {
+   "quality": "poor fax",
+   "documents": 1,
+   "values": 8,
+   "right": 8
+  }
+ ],
+ "checks_planted": 19,
+ "first_pass": {
+  "found": 17,
+  "false_alarms": 9,
+  "implied": 2,
+  "missed": [
+   [
+    "Spreadsheet difference",
+    "4170",
+    ""
+   ],
+   [
+    "Spreadsheet difference",
+    "4254",
+    ""
+   ]
+  ]
+ },
+ "after_review": {
+  "found": 19,
+  "false_alarms": 0,
+  "implied": 2,
+  "missed": []
+ },
+ "filled": [
+  {
+   "file": "invoice_03.pdf",
+   "field": "invoice_number",
+   "value": "4114"
+  },
+  {
+   "file": "invoice_07.pdf",
+   "field": "invoice_number",
+   "value": "4142"
+  },
+  {
+   "file": "invoice_07.pdf",
+   "field": "total",
+   "value": "3,435.01"
+  },
+  {
+   "file": "invoice_11.pdf",
+   "field": "invoice_number",
+   "value": "4170"
+  },
+  {
+   "file": "invoice_15.pdf",
+   "field": "invoice_number",
+   "value": "4198"
+  },
+  {
+   "file": "invoice_19.pdf",
+   "field": "invoice_number",
+   "value": "4226"
+  },
+  {
+   "file": "invoice_23.pdf",
+   "field": "invoice_number",
+   "value": "4254"
+  }
+ ],
+ "kinds": [
+  {
+   "check": "Arithmetic",
+   "planted": 2,
+   "first": 2,
+   "final": 2
+  },
+  {
+   "check": "Missing information",
+   "planted": 6,
+   "first": 6,
+   "final": 6
+  },
+  {
+   "check": "Over purchase order",
+   "planted": 2,
+   "first": 2,
+   "final": 2
+  },
+  {
+   "check": "Received twice",
+   "planted": 1,
+   "first": 1,
+   "final": 1
+  },
+  {
+   "check": "Spreadsheet difference",
+   "planted": 8,
+   "first": 6,
+   "final": 8
+  }
+ ],
+ "flags": [
+  {
+   "check": "Missing information",
+   "file": "invoice_06.pdf",
+   "detail": "PO number not found on the document"
+  },
+  {
+   "check": "Arithmetic",
+   "file": "invoice_09.pdf",
+   "detail": "subtotal 681.50 + tax 60.48 = 741.98, but the total says 759.98"
+  },
+  {
+   "check": "Missing information",
+   "file": "invoice_12.pdf",
+   "detail": "Due date not found on the document"
+  },
+  {
+   "check": "Missing information",
+   "file": "invoice_15.pdf",
+   "detail": "PO number not found on the document"
+  },
+  {
+   "check": "Arithmetic",
+   "file": "invoice_18.pdf",
+   "detail": "subtotal 1,401.00 + tax 124.34 = 1,525.34, but the total says 1,534.34"
+  },
+  {
+   "check": "Missing information",
+   "file": "vendor_form_2.pdf",
+   "detail": "Tax ID is blank on the form"
+  },
+  {
+   "check": "Missing information",
+   "file": "vendor_form_4.pdf",
+   "detail": "Date signed is blank on the form"
+  },
+  {
+   "check": "Missing information",
+   "file": "vendor_form_5.pdf",
+   "detail": "Contact email is blank on the form"
+  },
+  {
+   "check": "Received twice",
+   "file": "invoice_25.pdf",
+   "detail": "same vendor and invoice number as invoice_05.pdf"
+  },
+  {
+   "check": "Over purchase order",
+   "file": "invoice_03.pdf",
+   "detail": "invoice 1,051.46 exceeds PO-7003, approved for 841.17"
+  },
+  {
+   "check": "Over purchase order",
+   "file": "invoice_09.pdf",
+   "detail": "invoice 759.98 exceeds PO-7009, approved for 741.98"
+  },
+  {
+   "check": "Over purchase order",
+   "file": "invoice_16.pdf",
+   "detail": "invoice 2,090.40 exceeds PO-7016, approved for 1,672.32"
+  },
+  {
+   "check": "Over purchase order",
+   "file": "invoice_18.pdf",
+   "detail": "invoice 1,534.34 exceeds PO-7018, approved for 1,525.34"
+  },
+  {
+   "check": "Spreadsheet difference",
+   "file": "invoice_11.pdf",
+   "detail": "4170: document received, not entered in the spreadsheet"
+  },
+  {
+   "check": "Spreadsheet difference",
+   "file": "invoice_23.pdf",
+   "detail": "4254: document received, not entered in the spreadsheet"
+  },
+  {
+   "check": "Spreadsheet difference",
+   "file": "invoice_register.xlsx",
+   "detail": "FPS-9999: spreadsheet entry with no document behind it"
+  },
+  {
+   "check": "Spreadsheet difference",
+   "file": "invoice_02.pdf",
+   "detail": "QR4107 total: document 2,455.13, spreadsheet 2,455.31"
+  },
+  {
+   "check": "Spreadsheet difference",
+   "file": "invoice_08.pdf",
+   "detail": "BW-2026-4149 invoice date: document 11/07/2026, spreadsheet 01/09/2026"
+  },
+  {
+   "check": "Spreadsheet difference",
+   "file": "invoice_13.pdf",
+   "detail": "FPS-4184 total: document 349.16, spreadsheet 619.16"
+  },
+  {
+   "check": "Spreadsheet difference",
+   "file": "invoice_17.pdf",
+   "detail": "FPS-4212 po number: document PO-7017, spreadsheet PO-7071"
+  },
+  {
+   "check": "Spreadsheet difference",
+   "file": "invoice_21.pdf",
+   "detail": "FPS-4240 vendor: document Fairlight Paper Supply, spreadsheet Quarry Road Logistics"
+  }
+ ],
+ "rows": [
+  {
+   "file": "invoice_01.pdf",
+   "vendor": "Fairlight Paper Supply",
+   "invoice_number": "FPS-4100",
+   "invoice_date": "10/28/2026",
+   "due_date": "11/27/2026",
+   "po_number": "PO-7001",
+   "subtotal": "718.20",
+   "tax": "63.74",
+   "total": "781.94"
+  },
+  {
+   "file": "invoice_02.pdf",
+   "vendor": "Quarry Road Logistics",
+   "invoice_number": "QR4107",
+   "invoice_date": "10/20/2026",
+   "due_date": "11/19/2026",
+   "po_number": "PO-7002",
+   "subtotal": "2,255.00",
+   "tax": "200.13",
+   "total": "2,455.13"
+  },
+  {
+   "file": "invoice_03.pdf",
+   "vendor": "Mapleton Print Works",
+   "invoice_number": "4114",
+   "invoice_date": "10/10/2026",
+   "due_date": "11/09/2026",
+   "po_number": "PO-7003",
+   "subtotal": "965.75",
+   "tax": "85.71",
+   "total": "1,051.46"
+  },
+  {
+   "file": "invoice_04.pdf",
+   "vendor": "Bellweather Cleaning Services",
+   "invoice_number": "BW-2026-4121",
+   "invoice_date": "10/13/2026",
+   "due_date": "11/12/2026",
+   "po_number": "PO-7004",
+   "subtotal": "2,261.60",
+   "tax": "200.72",
+   "total": "2,462.32"
+  },
+  {
+   "file": "invoice_05.pdf",
+   "vendor": "Fairlight Paper Supply",
+   "invoice_number": "FPS-4128",
+   "invoice_date": "10/25/2026",
+   "due_date": "11/24/2026",
+   "po_number": "PO-7005",
+   "subtotal": "842.10",
+   "tax": "74.74",
+   "total": "916.84"
+  },
+  {
+   "file": "invoice_06.pdf",
+   "vendor": "Quarry Road Logistics",
+   "invoice_number": "QR4135",
+   "invoice_date": "11/22/2026",
+   "due_date": "12/22/2026",
+   "po_number": "",
+   "subtotal": "2,315.00",
+   "tax": "205.46",
+   "total": "2,520.46"
+  },
+  {
+   "file": "invoice_07.pdf",
+   "vendor": "Mapleton Print Works",
+   "invoice_number": "4142",
+   "invoice_date": "11/19/2026",
+   "due_date": "12/19/2026",
+   "po_number": "PO-7007",
+   "subtotal": "3,155.00",
+   "tax": "280.01",
+   "total": "3,435.01"
+  },
+  {
+   "file": "invoice_08.pdf",
+   "vendor": "Bellweather Cleaning Services",
+   "invoice_number": "BW-2026-4149",
+   "invoice_date": "11/07/2026",
+   "due_date": "12/07/2026",
+   "po_number": "PO-7008",
+   "subtotal": "2,860.00",
+   "tax": "253.82",
+   "total": "3,113.82"
+  },
+  {
+   "file": "invoice_09.pdf",
+   "vendor": "Fairlight Paper Supply",
+   "invoice_number": "FPS-4156",
+   "invoice_date": "10/27/2026",
+   "due_date": "11/26/2026",
+   "po_number": "PO-7009",
+   "subtotal": "681.50",
+   "tax": "60.48",
+   "total": "759.98"
+  },
+  {
+   "file": "invoice_10.pdf",
+   "vendor": "Quarry Road Logistics",
+   "invoice_number": "QR4163",
+   "invoice_date": "10/11/2026",
+   "due_date": "11/10/2026",
+   "po_number": "PO-7010",
+   "subtotal": "1,021.50",
+   "tax": "90.66",
+   "total": "1,112.16"
+  },
+  {
+   "file": "invoice_11.pdf",
+   "vendor": "Mapleton Print Works",
+   "invoice_number": "4170",
+   "invoice_date": "11/20/2026",
+   "due_date": "12/20/2026",
+   "po_number": "PO-7011",
+   "subtotal": "3,083.00",
+   "tax": "273.62",
+   "total": "3,356.62"
+  },
+  {
+   "file": "invoice_12.pdf",
+   "vendor": "Bellweather Cleaning Services",
+   "invoice_number": "BW-2026-4177",
+   "invoice_date": "11/08/2026",
+   "due_date": "",
+   "po_number": "PO-7012",
+   "subtotal": "1,763.00",
+   "tax": "156.47",
+   "total": "1,919.47"
+  },
+  {
+   "file": "invoice_13.pdf",
+   "vendor": "Fairlight Paper Supply",
+   "invoice_number": "FPS-4184",
+   "invoice_date": "11/21/2026",
+   "due_date": "12/21/2026",
+   "po_number": "PO-7013",
+   "subtotal": "320.70",
+   "tax": "28.46",
+   "total": "349.16"
+  },
+  {
+   "file": "invoice_14.pdf",
+   "vendor": "Quarry Road Logistics",
+   "invoice_number": "QR4191",
+   "invoice_date": "11/05/2026",
+   "due_date": "12/05/2026",
+   "po_number": "PO-7014",
+   "subtotal": "1,929.50",
+   "tax": "171.24",
+   "total": "2,100.74"
+  },
+  {
+   "file": "invoice_15.pdf",
+   "vendor": "Mapleton Print Works",
+   "invoice_number": "4198",
+   "invoice_date": "10/09/2026",
+   "due_date": "11/08/2026",
+   "po_number": "",
+   "subtotal": "3,690.50",
+   "tax": "327.53",
+   "total": "4,018.03"
+  },
+  {
+   "file": "invoice_16.pdf",
+   "vendor": "Bellweather Cleaning Services",
+   "invoice_number": "BW-2026-4205",
+   "invoice_date": "11/02/2026",
+   "due_date": "12/02/2026",
+   "po_number": "PO-7016",
+   "subtotal": "1,920.00",
+   "tax": "170.40",
+   "total": "2,090.40"
+  },
+  {
+   "file": "invoice_17.pdf",
+   "vendor": "Fairlight Paper Supply",
+   "invoice_number": "FPS-4212",
+   "invoice_date": "11/24/2026",
+   "due_date": "12/24/2026",
+   "po_number": "PO-7017",
+   "subtotal": "286.90",
+   "tax": "25.46",
+   "total": "312.36"
+  },
+  {
+   "file": "invoice_18.pdf",
+   "vendor": "Quarry Road Logistics",
+   "invoice_number": "QR4219",
+   "invoice_date": "11/18/2026",
+   "due_date": "12/18/2026",
+   "po_number": "PO-7018",
+   "subtotal": "1,401.00",
+   "tax": "124.34",
+   "total": "1,534.34"
+  },
+  {
+   "file": "invoice_19.pdf",
+   "vendor": "Mapleton Print Works",
+   "invoice_number": "4226",
+   "invoice_date": "11/10/2026",
+   "due_date": "12/10/2026",
+   "po_number": "PO-7019",
+   "subtotal": "1,266.50",
+   "tax": "112.40",
+   "total": "1,378.90"
+  },
+  {
+   "file": "invoice_20.pdf",
+   "vendor": "Bellweather Cleaning Services",
+   "invoice_number": "BW-2026-4233",
+   "invoice_date": "10/27/2026",
+   "due_date": "11/26/2026",
+   "po_number": "PO-7020",
+   "subtotal": "2,738.20",
+   "tax": "243.02",
+   "total": "2,981.22"
+  },
+  {
+   "file": "invoice_21.pdf",
+   "vendor": "Fairlight Paper Supply",
+   "invoice_number": "FPS-4240",
+   "invoice_date": "11/03/2026",
+   "due_date": "12/03/2026",
+   "po_number": "PO-7021",
+   "subtotal": "496.65",
+   "tax": "44.08",
+   "total": "540.73"
+  },
+  {
+   "file": "invoice_22.pdf",
+   "vendor": "Quarry Road Logistics",
+   "invoice_number": "QR4247",
+   "invoice_date": "10/26/2026",
+   "due_date": "11/25/2026",
+   "po_number": "PO-7022",
+   "subtotal": "1,829.50",
+   "tax": "162.37",
+   "total": "1,991.87"
+  },
+  {
+   "file": "invoice_23.pdf",
+   "vendor": "Mapleton Print Works",
+   "invoice_number": "4254",
+   "invoice_date": "11/09/2026",
+   "due_date": "12/09/2026",
+   "po_number": "PO-7023",
+   "subtotal": "3,427.00",
+   "tax": "304.15",
+   "total": "3,731.15"
+  },
+  {
+   "file": "invoice_24.pdf",
+   "vendor": "Bellweather Cleaning Services",
+   "invoice_number": "BW-2026-4261",
+   "invoice_date": "11/25/2026",
+   "due_date": "12/25/2026",
+   "po_number": "PO-7024",
+   "subtotal": "2,405.00",
+   "tax": "213.44",
+   "total": "2,618.44"
+  },
+  {
+   "file": "invoice_25.pdf",
+   "vendor": "Fairlight Paper Supply",
+   "invoice_number": "FPS-4128",
+   "invoice_date": "10/25/2026",
+   "due_date": "11/24/2026",
+   "po_number": "PO-7005",
+   "subtotal": "842.10",
+   "tax": "74.74",
+   "total": "916.84"
+  }
+ ],
+ "form_rows": [
+  {
+   "file": "vendor_form_1.pdf",
+   "business_name": "Larkfield Signs",
+   "contact_name": "Avery Birchall",
+   "contact_email": "accounts1@example.com",
+   "contact_phone": "(212) 555-0120",
+   "tax_id": "00-0000011",
+   "payment_terms": "Net 30",
+   "date_signed": "11/03/2026"
+  },
+  {
+   "file": "vendor_form_2.pdf",
+   "business_name": "Westbrook Pest Control",
+   "contact_name": "Riley Eastwick",
+   "contact_email": "accounts2@example.com",
+   "contact_phone": "(212) 555-0121",
+   "tax_id": "",
+   "payment_terms": "Net 15",
+   "date_signed": "11/05/2026"
+  },
+  {
+   "file": "vendor_form_3.pdf",
+   "business_name": "Ivory Key Piano Movers",
+   "contact_name": "Harper Hartwell",
+   "contact_email": "accounts3@example.com",
+   "contact_phone": "(212) 555-0122",
+   "tax_id": "00-0000013",
+   "payment_terms": "Net 30",
+   "date_signed": "11/07/2026"
+  },
+  {
+   "file": "vendor_form_4.pdf",
+   "business_name": "Copper Kettle Coffee Service",
+   "contact_name": "Finley Kirkwood",
+   "contact_email": "accounts4@example.com",
+   "contact_phone": "(212) 555-0123",
+   "tax_id": "00-0000014",
+   "payment_terms": "Net 45",
+   "date_signed": ""
+  },
+  {
+   "file": "vendor_form_5.pdf",
+   "business_name": "Stonebridge Locksmiths",
+   "contact_name": "Reese Northcott",
+   "contact_email": "",
+   "contact_phone": "(212) 555-0124",
+   "tax_id": "00-0000015",
+   "payment_terms": "Net 30",
+   "date_signed": "11/11/2026"
+  },
+  {
+   "file": "vendor_form_6.pdf",
+   "business_name": "Hazel Lane Florist",
+   "contact_name": "Elliot Quimby",
+   "contact_email": "accounts6@example.com",
+   "contact_phone": "(212) 555-0125",
+   "tax_id": "00-0000016",
+   "payment_terms": "Net 15",
+   "date_signed": "11/13/2026"
+  }
+ ],
+ "wall_seconds": 67.7,
+ "seconds_per_document": 2.2,
+ "sample": {
+  "file": "invoice_01.pdf",
+  "fields": [
+   {
+    "label": "Vendor",
+    "value": "Fairlight Paper Supply",
+    "confidence": 96,
+    "box": [
+     0.07294117647058823,
+     0.04483489851560133,
+     0.927843137254902,
+     0.07088760981520752
+    ]
+   },
+   {
+    "label": "Invoice number",
+    "value": "FPS-4100",
+    "confidence": 92,
+    "box": [
+     0.7603921568627451,
+     0.12087246289003332,
+     0.8431372549019608,
+     0.13147531051196606
+    ]
+   },
+   {
+    "label": "Invoice date",
+    "value": "10/28/2026",
+    "confidence": 97,
+    "box": [
+     0.7607843137254902,
+     0.14450166616176915,
+     0.8533333333333334,
+     0.1551045137837019
+    ]
+   },
+   {
+    "label": "Due date",
+    "value": "11/27/2026",
+    "confidence": 97,
+    "box": [
+     0.7607843137254902,
+     0.168130869433505,
+     0.8533333333333334,
+     0.17873371705543775
+    ]
+   },
+   {
+    "label": "PO number",
+    "value": "PO-7001",
+    "confidence": 92,
+    "box": [
+     0.76,
+     0.19176007270524084,
+     0.8313725490196079,
+     0.2023629203271736
+    ]
+   },
+   {
+    "label": "Subtotal",
+    "value": "$718.20",
+    "confidence": 96,
+    "box": [
+     0.8458823529411764,
+     0.4695546803998788,
+     0.9168627450980392,
+     0.48288397455316573
+    ]
+   },
+   {
+    "label": "Tax",
+    "value": "$63.74",
+    "confidence": 96,
+    "box": [
+     0.8572549019607844,
+     0.49772796122387153,
+     0.9168627450980392,
+     0.5110572553771584
+    ]
+   },
+   {
+    "label": "Total",
+    "value": "$781.94",
+    "confidence": 96,
+    "box": [
+     0.8458823529411764,
+     0.5252953650408967,
+     0.9172549019607843,
+     0.5392305362011511
+    ]
+   }
+  ]
+ }
+}

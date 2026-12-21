@@ -1,0 +1,231 @@
+{
+ "records": 900,
+ "revenue": 205387.42,
+ "monthly": [
+  {
+   "month": "2025-12",
+   "revenue": 24084.41,
+   "online": 6043.01,
+   "online_share": 25.1,
+   "sales": 87,
+   "units_per_sale": 25.5
+  },
+  {
+   "month": "2026-01",
+   "revenue": 16934.44,
+   "online": 3442.02,
+   "online_share": 20.3,
+   "sales": 78,
+   "units_per_sale": 17.3
+  },
+  {
+   "month": "2026-02",
+   "revenue": 15137.01,
+   "online": 4435.44,
+   "online_share": 29.3,
+   "sales": 75,
+   "units_per_sale": 17.8
+  },
+  {
+   "month": "2026-03",
+   "revenue": 14713.45,
+   "online": 4945.75,
+   "online_share": 33.6,
+   "sales": 71,
+   "units_per_sale": 17.0
+  },
+  {
+   "month": "2026-04",
+   "revenue": 17171.35,
+   "online": 4722.31,
+   "online_share": 27.5,
+   "sales": 81,
+   "units_per_sale": 18.7
+  },
+  {
+   "month": "2026-05",
+   "revenue": 13302.99,
+   "online": 4753.73,
+   "online_share": 35.7,
+   "sales": 71,
+   "units_per_sale": 17.4
+  },
+  {
+   "month": "2026-06",
+   "revenue": 15731.66,
+   "online": 6687.67,
+   "online_share": 42.5,
+   "sales": 81,
+   "units_per_sale": 16.8
+  },
+  {
+   "month": "2026-07",
+   "revenue": 17260.68,
+   "online": 4235.16,
+   "online_share": 24.5,
+   "sales": 78,
+   "units_per_sale": 17.4
+  },
+  {
+   "month": "2026-08",
+   "revenue": 33387.8,
+   "online": 12626.92,
+   "online_share": 37.8,
+   "sales": 82,
+   "units_per_sale": 31.2
+  },
+  {
+   "month": "2026-09",
+   "revenue": 14415.93,
+   "online": 6777.31,
+   "online_share": 47.0,
+   "sales": 61,
+   "units_per_sale": 22.2
+  },
+  {
+   "month": "2026-10",
+   "revenue": 10883.96,
+   "online": 4082.55,
+   "online_share": 37.5,
+   "sales": 70,
+   "units_per_sale": 16.8
+  },
+  {
+   "month": "2026-11",
+   "revenue": 12363.74,
+   "online": 5565.21,
+   "online_share": 45.0,
+   "sales": 65,
+   "units_per_sale": 16.8
+  }
+ ],
+ "stores": [
+  {
+   "store": "Online",
+   "sales": 283,
+   "revenue": 68317.08,
+   "average_sale": 241.4,
+   "returns": 12,
+   "return_rate": 4.2
+  },
+  {
+   "store": "Old Town",
+   "sales": 211,
+   "revenue": 50141.62,
+   "average_sale": 237.64,
+   "returns": 9,
+   "return_rate": 4.3
+  },
+  {
+   "store": "Riverside",
+   "sales": 210,
+   "revenue": 45463.79,
+   "average_sale": 216.49,
+   "returns": 14,
+   "return_rate": 6.7
+  },
+  {
+   "store": "Lakeview",
+   "sales": 196,
+   "revenue": 41464.93,
+   "average_sale": 211.56,
+   "returns": 27,
+   "return_rate": 13.8
+  }
+ ],
+ "categories": [
+  {
+   "category": "Desk Accessories",
+   "revenue": 84348.96
+  },
+  {
+   "category": "Art Supplies",
+   "revenue": 54491.63
+  },
+  {
+   "category": "Notebooks",
+   "revenue": 27808.8
+  },
+  {
+   "category": "Gift Wrap",
+   "revenue": 20325.1
+  },
+  {
+   "category": "Pens & Markers",
+   "revenue": 18412.93
+  }
+ ],
+ "returns": {
+  "lakeview": [
+   27,
+   196
+  ],
+  "others": [
+   35,
+   704
+  ],
+  "test": {
+   "test": "Two-proportion z test (A/B)",
+   "arms": {
+    "A": {
+     "conversions": 27,
+     "n": 196,
+     "rate": 0.137755,
+     "ci": [
+      0.096431,
+      0.193006
+     ]
+    },
+    "B": {
+     "conversions": 35,
+     "n": 704,
+     "rate": 0.049716,
+     "ci": [
+      0.035962,
+      0.068357
+     ]
+    }
+   },
+   "difference": 0.088039,
+   "difference_ci": [
+    0.042705,
+    0.144976
+   ],
+   "relative_lift": 1.770845,
+   "z": 4.304214,
+   "p_value": 1.6758e-05,
+   "level": 0.95,
+   "warnings": [],
+   "note": "A p-value does not say how much better A is: read the interval. Decide the sample size in advance; stopping the moment p dips below 0.05 inflates false positives."
+  }
+ },
+ "discount": {
+  "a": "units",
+  "b": "discount_pct",
+  "r": 0.4951,
+  "n": 900,
+  "strength": "moderate",
+  "p_value": 8.01475e-57,
+  "ci_low": 0.444085,
+  "ci_high": 0.542852,
+  "interpretation": "A moderate positive linear association (r = 0.50, n = 900). With 95% confidence the true value is between 0.44 and 0.54. Correlation does not show that one causes the other."
+ },
+ "online_trend": {
+  "test": "Spearman correlation",
+  "n": 12,
+  "r": 0.741259,
+  "t": 3.49225,
+  "df": 10,
+  "p_value": 0.00580115,
+  "ci_low": 0.291263,
+  "ci_high": 0.922654,
+  "level": 0.95,
+  "note": "Correlation is not causation; an outlier can create or hide one (see Spearman)."
+ },
+ "findings": [
+  "900 records and 8 columns; 900 records have every column filled.",
+  "\"units\" has 39 unusual values by the IQR rule. Unusual is not necessarily wrong; check them against the source.",
+  "\"revenue\" has 34 unusual values by the IQR rule. Unusual is not necessarily wrong; check them against the source."
+ ],
+ "seconds": 0.09
+}

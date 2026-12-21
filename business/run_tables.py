@@ -11,7 +11,7 @@ from decimal import Decimal as Dec
 from common import *
 
 engine('CHECKER_SRC')
-from src import analysis, checker, cleaning, inference, reconcile, remediation, reports, scanner, tabular   # noqa: E402
+from src import checker, cleaning, reconcile, remediation, scanner, tabular   # noqa: E402
 
 clock = time.perf_counter
 load = lambda p: tabular.load_table(Path(p).read_bytes(), Path(p).name)[0]
@@ -126,9 +126,9 @@ def demo_a():
     listing = [merged[k] for k in sorted(merged, key=lambda k: (k[0], k[1]))]
     write_csv(folder / 'validation_report.csv', [dict(m, checks=' + '.join(m['checks'])) for m in listing])
     (folder / 'validation_report.xlsx').write_bytes(style(tabular.to_xlsx({
-        'Summary': (groups, ['group', 'planted', 'automatic', 'all_checks']),
+        'Summary': ([{'type of error': g['group'], 'planted in the sample': g['planted'], 'found by automatic scan': g['automatic'], 'found with client rules': g['all_checks']} for g in groups], ['type of error', 'planted in the sample', 'found by automatic scan', 'found with client rules']),
         'Findings': ([dict(m, checks=' + '.join(m['checks'])) for m in listing], ['row', 'order_id', 'column', 'value', 'severity', 'message', 'checks']),
-        'Changes made': (changes, ['row', 'column', 'before', 'after', 'source', 'reason'])}, {'Summary': ['planted', 'automatic', 'all_checks'], 'Findings': ['row'], 'Changes made': ['row']})))
+        'Changes made': (changes, ['row', 'column', 'before', 'after', 'source', 'reason'])}, {'Summary': ['planted in the sample', 'found by automatic scan', 'found with client rules'], 'Findings': ['row'], 'Changes made': ['row']})))
     write_json(RESULTS / 'data-quality.json', dict(
         records=len(rows), columns=len(rows[0]), planted=len(key), found=dict(automatic=len(found['automatic']), rules=len(found['rules']), calculation=len(found['calculation']), all=len(every)),
         raw_findings={n: len(l) for n, l in layers.items()}, findings=listing, extra=extra, groups=groups, missed=missed,
@@ -167,9 +167,9 @@ def demo_c():
     t0 = clock()
     out, log, before, sheets = [], [], {}, 0
     for file, (dept, cols) in MAPS.items():
-        seen, sample = set(), []
+        seen, sample = {}, []
         for sheet, raw in read_sheets(folder / file):
-            seen.add(sheet)
+            seen[sheet] = True
             rec = dict(department=dept, source_file=file)
             if len(sample) < 6:
                 sample.append({k: show(v) for k, v in raw.items() if k})
@@ -189,10 +189,10 @@ def demo_c():
                         new = original
                 rec[f] = new
                 if new != original and not (f == 'amount' and re.fullmatch(r'-?[\d.]+', original)):
-                    log.append(dict(reference=ref, field=f, before=original, after=new, note='standardised'))
+                    log.append(dict(reference=ref, field=f, before=original, after=new, note='standardized'))
             out.append(rec)
         sheets += len(seen)
-        before[file] = dict(department=dept, sheets=sorted(seen), header=list(sample[0]), rows=sample)
+        before[file] = dict(department=dept, sheets=list(seen), header=list(sample[0]), rows=sample)
     review = []
     for r in out:
         for f, label in (('amount', 'Amount missing'), ('category', 'Category missing'), ('approved_by', 'Approver missing')):
@@ -244,11 +244,11 @@ def demo_c():
     expected_total = sum(Dec(t['amount']) for t in key['truth']) - sum(Dec(truth[r]['amount']) for r, f in blank if f == 'amount')
     total = sum(amt(r) for r in out)
     write_json(RESULTS / 'excel-automation.json', dict(
-        workbooks=4, sheets=sheets, records=len(out), expected_records=key['records'], cells_checked=cells, cells_right=right, standardised=sum(l['note'] == 'standardised' for l in log),
-        not_changed=sum(l['note'] != 'standardised' for l in log), total=f'{total:.2f}', expected_total=f'{expected_total:.2f}', issues_planted=len(want_ids), issues_found=len(want_ids & got),
+        workbooks=4, sheets=sheets, records=len(out), expected_records=key['records'], cells_checked=cells, cells_right=right, standardized=sum(l['note'] == 'standardized' for l in log),
+        not_changed=sum(l['note'] != 'standardized' for l in log), total=f'{total:.2f}', expected_total=f'{expected_total:.2f}', issues_planted=len(want_ids), issues_found=len(want_ids & got),
         issues_extra=len(got - want_ids), review=review, tables=tables, before=before, after=[{k: r[k] for k in fields} for r in out[:12]], change_sample=log[:14], seconds=round(seconds, 2)))
     print('C records', len(out), '/', key['records'], '| cells', right, '/', cells, '| total', total, expected_total, '| issues', len(want_ids & got), '/', len(want_ids), 'extra', got - want_ids,
-          f'| {seconds:.2f}s | log', len(log), 'unchanged', [l for l in log if l['note'] != 'standardised'][:3])
+          f'| {seconds:.2f}s | log', len(log), 'unchanged', [l for l in log if l['note'] != 'standardized'][:3])
 
 
 # ------------------------------------------------------------------ D: financial reconciliation
@@ -286,7 +286,7 @@ def demo_d():
         elif bal < 0:
             add('Overpaid invoice', i['invoice_no'], -bal, f'invoice {amount}, paid {total}')
         elif repeat:
-            cleared.append(dict(ref=repeat[0]['payment_id'], detail=f"same amount as {dup[repeat[0]['payment_id']]}, but the two are instalments of {i['invoice_no']}, not a double payment"))
+            cleared.append(dict(ref=repeat[0]['payment_id'], detail=f"same amount as {dup[repeat[0]['payment_id']]}, but the two are installments of {i['invoice_no']}, not a double payment"))
         if bal > 0:
             late = (asof - date.fromisoformat(i['due_date'])).days
             bucket = 'Not yet due' if late <= 0 else '1-30 days' if late <= 30 else '31-60 days' if late <= 60 else 'Over 60 days'
@@ -315,7 +315,7 @@ def demo_d():
         aging[x['age']][1] += Dec(x['balance'])
     names = list(dict.fromkeys(f['finding'] for f in key['findings']))
     kinds = [dict(finding=k, planted=sum(f['finding'] == k for f in key['findings']), found=sum(n for (f, _, _), n in (a & b).items() if f == k)) for k in names]
-    summary = [dict(finding=k, items=sum(f['finding'] == k for f in found), amount=f"{sum(Dec(f['amount']) for f in found if f['finding'] == k):.2f}") for k in names]
+    summary = [dict(finding=k, items=sum(f['finding'] == k for f in found), amount=f"{sum(abs(Dec(f['amount'])) for f in found if f['finding'] == k):.2f}") for k in names]      # differences in both directions are added, not cancelled
     book = {'Summary': (summary, ['finding', 'items', 'amount']), 'All findings': (found, ['finding', 'ref', 'amount', 'detail']),
             'Outstanding balances': (balances, list(balances[0])), 'Checked and cleared': (cleared, ['ref', 'detail'])}
     (folder / 'Reconciliation_Report.xlsx').write_bytes(style(tabular.to_xlsx(book, {'Summary': ['items', 'amount'], 'All findings': ['amount'], 'Outstanding balances': ['invoice_amount', 'paid', 'balance']})))
@@ -329,6 +329,7 @@ def demo_d():
 
 # ------------------------------------------------------------------ F: analysis and reporting
 def demo_f():
+    from src import analysis, inference          # pandas: loaded only here, to keep the other runs small
     folder = DEMOS / 'reporting'
     rows = load(folder / 'sales_records.csv')
     t0 = clock()

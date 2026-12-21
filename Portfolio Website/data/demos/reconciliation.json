@@ -1,0 +1,610 @@
+{
+ "as_of": "2026-11-30",
+ "invoices": 160,
+ "payments": 156,
+ "bank": 155,
+ "planted": 44,
+ "found": 44,
+ "extra": [],
+ "missed": [],
+ "kinds": [
+  {
+   "finding": "Partly paid invoice",
+   "planted": 8,
+   "found": 8
+  },
+  {
+   "finding": "Duplicate payment",
+   "planted": 6,
+   "found": 6
+  },
+  {
+   "finding": "Unpaid invoice",
+   "planted": 14,
+   "found": 14
+  },
+  {
+   "finding": "Overpaid invoice",
+   "planted": 3,
+   "found": 3
+  },
+  {
+   "finding": "Payment with no matching invoice",
+   "planted": 2,
+   "found": 2
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "planted": 4,
+   "found": 4
+  },
+  {
+   "finding": "Bank amount differs",
+   "planted": 4,
+   "found": 4
+  },
+  {
+   "finding": "Bank item not in the payment ledger",
+   "planted": 3,
+   "found": 3
+  }
+ ],
+ "summary": [
+  {
+   "finding": "Partly paid invoice",
+   "items": 8,
+   "amount": "16755.02"
+  },
+  {
+   "finding": "Duplicate payment",
+   "items": 6,
+   "amount": "28863.57"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "items": 14,
+   "amount": "72557.45"
+  },
+  {
+   "finding": "Overpaid invoice",
+   "items": 3,
+   "amount": "446.99"
+  },
+  {
+   "finding": "Payment with no matching invoice",
+   "items": 2,
+   "amount": "1049.65"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "items": 4,
+   "amount": "21901.48"
+  },
+  {
+   "finding": "Bank amount differs",
+   "items": 4,
+   "amount": "54.00"
+  },
+  {
+   "finding": "Bank item not in the payment ledger",
+   "items": 3,
+   "amount": "678.90"
+  }
+ ],
+ "findings": [
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5004",
+   "amount": "5569.75",
+   "detail": "due 2026-11-12, 1-30 days"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8015",
+   "amount": "204.44",
+   "detail": "INV-5014 was already paid by P-8014 (invoice typed as 'INV 5014')"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5024",
+   "amount": "4133.73",
+   "detail": "due 2026-09-04, over 60 days"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8028",
+   "amount": "6271.04",
+   "detail": "INV-5027 was already paid by P-8027 (invoice typed as 'INV 5027')"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5031",
+   "amount": "7271.34",
+   "detail": "due 2026-10-17, 31-60 days"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5034",
+   "amount": "922.12",
+   "detail": "due 2026-12-05, not yet due"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5062",
+   "amount": "402.02",
+   "detail": "due 2026-11-16, 1-30 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5064",
+   "amount": "2195.06",
+   "detail": "due 2026-08-07, over 60 days"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5067",
+   "amount": "4070.42",
+   "detail": "due 2026-08-16, over 60 days"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8075",
+   "amount": "6429.68",
+   "detail": "INV-5075 was already paid by P-8074"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5078",
+   "amount": "2271.35",
+   "detail": "due 2026-11-04, 1-30 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5080",
+   "amount": "1569.72",
+   "detail": "due 2026-09-10, over 60 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5086",
+   "amount": "4882.55",
+   "detail": "due 2026-08-05, over 60 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5092",
+   "amount": "6382.05",
+   "detail": "due 2026-08-14, over 60 days"
+  },
+  {
+   "finding": "Overpaid invoice",
+   "ref": "INV-5096",
+   "amount": "60.58",
+   "detail": "invoice 8988.88, paid 9049.46"
+  },
+  {
+   "finding": "Overpaid invoice",
+   "ref": "INV-5099",
+   "amount": "285.32",
+   "detail": "invoice 3643.25, paid 3928.57"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5107",
+   "amount": "1790.70",
+   "detail": "due 2026-08-19, over 60 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5114",
+   "amount": "7726.08",
+   "detail": "due 2026-10-22, 31-60 days"
+  },
+  {
+   "finding": "Overpaid invoice",
+   "ref": "INV-5117",
+   "amount": "101.09",
+   "detail": "invoice 7507.90, paid 7608.99"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5123",
+   "amount": "2336.11",
+   "detail": "due 2026-08-08, over 60 days"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8124",
+   "amount": "7512.93",
+   "detail": "INV-5126 was already paid by P-8123"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5133",
+   "amount": "3729.00",
+   "detail": "due 2026-08-23, over 60 days"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8132",
+   "amount": "1808.44",
+   "detail": "INV-5134 was already paid by P-8131"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5137",
+   "amount": "744.80",
+   "detail": "due 2026-10-29, 31-60 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5138",
+   "amount": "7456.02",
+   "detail": "due 2026-11-10, 1-30 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5142",
+   "amount": "5270.06",
+   "detail": "due 2026-09-21, over 60 days"
+  },
+  {
+   "finding": "Duplicate payment",
+   "ref": "P-8140",
+   "amount": "6637.04",
+   "detail": "INV-5143 was already paid by P-8139"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5145",
+   "amount": "9174.63",
+   "detail": "due 2026-08-19, over 60 days"
+  },
+  {
+   "finding": "Partly paid invoice",
+   "ref": "INV-5148",
+   "amount": "919.10",
+   "detail": "due 2026-08-26, over 60 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5154",
+   "amount": "5437.93",
+   "detail": "due 2026-11-08, 1-30 days"
+  },
+  {
+   "finding": "Unpaid invoice",
+   "ref": "INV-5159",
+   "amount": "5057.93",
+   "detail": "due 2026-11-29, 1-30 days"
+  },
+  {
+   "finding": "Payment with no matching invoice",
+   "ref": "P-8155",
+   "amount": "492.01",
+   "detail": "INV-5911 is not in the invoice list"
+  },
+  {
+   "finding": "Payment with no matching invoice",
+   "ref": "P-8156",
+   "amount": "557.64",
+   "detail": "INV-5920 is not in the invoice list"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "ref": "P-8012",
+   "amount": "5821.63",
+   "detail": "in the ledger, not in the bank file"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "ref": "P-8121",
+   "amount": "3408.55",
+   "detail": "in the ledger, not in the bank file"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "ref": "P-8122",
+   "amount": "8958.13",
+   "detail": "in the ledger, not in the bank file"
+  },
+  {
+   "finding": "Payment not on the bank statement",
+   "ref": "P-8004",
+   "amount": "3713.17",
+   "detail": "in the ledger, not in the bank file"
+  },
+  {
+   "finding": "Bank item not in the payment ledger",
+   "ref": "CHK-2207",
+   "amount": "612.40",
+   "detail": "Check 2207"
+  },
+  {
+   "finding": "Bank item not in the payment ledger",
+   "ref": "FEE-1031",
+   "amount": "25.00",
+   "detail": "Wire fee"
+  },
+  {
+   "finding": "Bank item not in the payment ledger",
+   "ref": "FEE-1130",
+   "amount": "41.50",
+   "detail": "Account analysis fee"
+  },
+  {
+   "finding": "Bank amount differs",
+   "ref": "P-8040",
+   "amount": "-9.00",
+   "detail": "ledger 6524.61, bank 6,515.61"
+  },
+  {
+   "finding": "Bank amount differs",
+   "ref": "P-8143",
+   "amount": "-9.00",
+   "detail": "ledger 3829.17, bank 3,820.17"
+  },
+  {
+   "finding": "Bank amount differs",
+   "ref": "P-8146",
+   "amount": "27.00",
+   "detail": "ledger 4734.99, bank 4,761.99"
+  },
+  {
+   "finding": "Bank amount differs",
+   "ref": "P-8063",
+   "amount": "-9.00",
+   "detail": "ledger 3765.38, bank 3,756.38"
+  }
+ ],
+ "cleared": [
+  {
+   "ref": "P-8084",
+   "detail": "same amount as P-8083, but the two are installments of INV-5085, not a double payment"
+  }
+ ],
+ "balances": [
+  {
+   "invoice_no": "INV-5004",
+   "vendor": "Evergreen Grounds Care",
+   "due_date": "2026-11-12",
+   "invoice_amount": "9282.92",
+   "paid": "3713.17",
+   "balance": "5569.75",
+   "age": "1-30 days"
+  },
+  {
+   "invoice_no": "INV-5024",
+   "vendor": "Hollowbrook Electric",
+   "due_date": "2026-09-04",
+   "invoice_amount": "4133.73",
+   "paid": "0.00",
+   "balance": "4133.73",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5031",
+   "vendor": "Hollowbrook Electric",
+   "due_date": "2026-10-17",
+   "invoice_amount": "7271.34",
+   "paid": "0.00",
+   "balance": "7271.34",
+   "age": "31-60 days"
+  },
+  {
+   "invoice_no": "INV-5034",
+   "vendor": "Crestline Roofing",
+   "due_date": "2026-12-05",
+   "invoice_amount": "1536.86",
+   "paid": "614.74",
+   "balance": "922.12",
+   "age": "Not yet due"
+  },
+  {
+   "invoice_no": "INV-5062",
+   "vendor": "Gable & Eave Windows",
+   "due_date": "2026-11-16",
+   "invoice_amount": "804.03",
+   "paid": "402.01",
+   "balance": "402.02",
+   "age": "1-30 days"
+  },
+  {
+   "invoice_no": "INV-5064",
+   "vendor": "Evergreen Grounds Care",
+   "due_date": "2026-08-07",
+   "invoice_amount": "2195.06",
+   "paid": "0.00",
+   "balance": "2195.06",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5067",
+   "vendor": "Crestline Roofing",
+   "due_date": "2026-08-16",
+   "invoice_amount": "6784.04",
+   "paid": "2713.62",
+   "balance": "4070.42",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5078",
+   "vendor": "Foxglove Paint Co",
+   "due_date": "2026-11-04",
+   "invoice_amount": "2271.35",
+   "paid": "0.00",
+   "balance": "2271.35",
+   "age": "1-30 days"
+  },
+  {
+   "invoice_no": "INV-5080",
+   "vendor": "Hollowbrook Electric",
+   "due_date": "2026-09-10",
+   "invoice_amount": "1569.72",
+   "paid": "0.00",
+   "balance": "1569.72",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5086",
+   "vendor": "Alderpoint Plumbing",
+   "due_date": "2026-08-05",
+   "invoice_amount": "4882.55",
+   "paid": "0.00",
+   "balance": "4882.55",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5092",
+   "vendor": "Gable & Eave Windows",
+   "due_date": "2026-08-14",
+   "invoice_amount": "6382.05",
+   "paid": "0.00",
+   "balance": "6382.05",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5107",
+   "vendor": "Alderpoint Plumbing",
+   "due_date": "2026-08-19",
+   "invoice_amount": "4476.74",
+   "paid": "2686.04",
+   "balance": "1790.70",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5114",
+   "vendor": "Gable & Eave Windows",
+   "due_date": "2026-10-22",
+   "invoice_amount": "7726.08",
+   "paid": "0.00",
+   "balance": "7726.08",
+   "age": "31-60 days"
+  },
+  {
+   "invoice_no": "INV-5123",
+   "vendor": "Dovetail Carpentry",
+   "due_date": "2026-08-08",
+   "invoice_amount": "3893.52",
+   "paid": "1557.41",
+   "balance": "2336.11",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5133",
+   "vendor": "Beacon Hill Janitorial",
+   "due_date": "2026-08-23",
+   "invoice_amount": "3729.00",
+   "paid": "0.00",
+   "balance": "3729.00",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5137",
+   "vendor": "Evergreen Grounds Care",
+   "due_date": "2026-10-29",
+   "invoice_amount": "1862.01",
+   "paid": "1117.21",
+   "balance": "744.80",
+   "age": "31-60 days"
+  },
+  {
+   "invoice_no": "INV-5138",
+   "vendor": "Dovetail Carpentry",
+   "due_date": "2026-11-10",
+   "invoice_amount": "7456.02",
+   "paid": "0.00",
+   "balance": "7456.02",
+   "age": "1-30 days"
+  },
+  {
+   "invoice_no": "INV-5142",
+   "vendor": "Gable & Eave Windows",
+   "due_date": "2026-09-21",
+   "invoice_amount": "5270.06",
+   "paid": "0.00",
+   "balance": "5270.06",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5145",
+   "vendor": "Foxglove Paint Co",
+   "due_date": "2026-08-19",
+   "invoice_amount": "9174.63",
+   "paid": "0.00",
+   "balance": "9174.63",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5148",
+   "vendor": "Hollowbrook Electric",
+   "due_date": "2026-08-26",
+   "invoice_amount": "1838.20",
+   "paid": "919.10",
+   "balance": "919.10",
+   "age": "Over 60 days"
+  },
+  {
+   "invoice_no": "INV-5154",
+   "vendor": "Crestline Roofing",
+   "due_date": "2026-11-08",
+   "invoice_amount": "5437.93",
+   "paid": "0.00",
+   "balance": "5437.93",
+   "age": "1-30 days"
+  },
+  {
+   "invoice_no": "INV-5159",
+   "vendor": "Foxglove Paint Co",
+   "due_date": "2026-11-29",
+   "invoice_amount": "5057.93",
+   "paid": "0.00",
+   "balance": "5057.93",
+   "age": "1-30 days"
+  }
+ ],
+ "aging": [
+  {
+   "age": "Not yet due",
+   "invoices": 1,
+   "balance": "922.12"
+  },
+  {
+   "age": "1-30 days",
+   "invoices": 6,
+   "balance": "26195.00"
+  },
+  {
+   "age": "31-60 days",
+   "invoices": 3,
+   "balance": "15742.22"
+  },
+  {
+   "age": "Over 60 days",
+   "invoices": 12,
+   "balance": "46453.13"
+  }
+ ],
+ "bank_summary": {
+  "left_records": 156,
+  "right_records": 155,
+  "matched_records": 152,
+  "matched_with_differences": 4,
+  "matched_exactly": 148,
+  "only_in_left": 4,
+  "only_in_right": 3,
+  "duplicate_keys_left": 0,
+  "duplicate_keys_right": 0,
+  "blank_keys_left": 0,
+  "blank_keys_right": 0,
+  "mismatched_values": 4,
+  "within_tolerance": 3,
+  "discrepancies_by_type": {
+   "missing_in_right": 4,
+   "missing_in_left": 3,
+   "within_tolerance": 3,
+   "value_mismatch": 4
+  }
+ },
+ "seconds": 0.02
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document processing and verification demonstration | Daniel AI Suite</title>
+  <meta name="description" content="31 supplier invoices and vendor forms, including tilted scans and a poor fax, turned into a spreadsheet and checked against purchase orders and a typed register.">
+  <link rel="canonical" href="https://coakley11.github.io/master-portfolio-hub/demo-documents.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Document processing and verification demonstration | Daniel AI Suite">
+  <meta property="og:description" content="31 supplier invoices and vendor forms, including tilted scans and a poor fax, turned into a spreadsheet and checked against purchase orders and a typed register.">
+  <meta property="og:url" content="https://coakley11.github.io/master-portfolio-hub/demo-documents.html">
+  <meta property="og:image" content="https://coakley11.github.io/master-portfolio-hub/assets/social-card-services.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f1419">
+  <link rel="icon" href="assets/brand/suite-mark.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/professional.css">
+  <link rel="stylesheet" href="css/refresh.css">
+  <link rel="stylesheet" href="css/business.css">
+</head>
+<body data-page="demos">
+  <header class="site-header"><div class="header-inner">
+    <a href="index.html" class="logo logo-mark"><span>Daniel AI Suite<small>Business data services</small></span></a>
+    <nav><ul class="nav-links"></ul></nav>
+  </div></header>
+  <main id="main">
+  <section class="hero hero--compact hero-biz"><div class="container">
+      <p class="hero-eyebrow">Demonstration B</p><h1>Document processing and verification</h1>
+      <p class="hero-lead">31 supplier invoices and vendor forms, including tilted scans and a poor fax, turned into a spreadsheet and checked against purchase orders and a typed register.</p>
+      <div class="badges"><span class="status-badge status--live">Real engine output</span><span class="tech-tag">Recorded December 20, 2026</span><span class="tech-tag">Fictional data: Juniper &amp; Vale Interiors</span></div>
+      <div class="kpi-row"><div class="kpi"><b>31</b><span>documents processed</span></div><div class="kpi"><b>229 of 236</b><span>printed values read correctly</span></div><div class="kpi"><b>17 of 19</b><span>planted problems found before review</span></div><div class="kpi"><b>2.2 s</b><span>per document</span></div></div>
+    </div></section>
+  <section class="section section--alt" id="exchange"><div class="container"><div class="grid-3">
+      <article class="card"><h2 class="card-title">You send</h2><p>Invoices, forms or other printed documents as PDFs or scans, and any list they should agree with.</p></article><article class="card"><h2 class="card-title">We do</h2><p>Read the documents, organize the details, and check them against your records.</p></article><article class="card"><h2 class="card-title">You receive</h2><p>A spreadsheet of the details, and a list of missing items and mismatches.</p></article>
+    </div></div></section>
+  <section class="section" id="try"><div class="container">
+      <h2 class="section-title">Walk through it</h2>
+      <p class="section-desc">Look at the original data, then run it. This page replays a recorded run of our software, so you see its actual output without uploading anything.</p>
+      <div id="demo-app" data-demo="documents"><noscript><p>The walkthrough needs JavaScript. The measured results are below.</p></noscript></div>
+    </div></section>
+  <section class="section section--alt" id="results"><div class="container prose">
+      <h2 class="section-title">Measured results</h2>
+      <p>229 of 236 printed values were read correctly (97%); 7 were left blank for a person to fill in and none were read wrongly. Six of the blanks are the invoice numbers from one supplier, whose “Invoice # 4114” style the software had not been set up for.</p>
+          <p>Because of those blanks, the first pass found <strong>17 of 19</strong> planted problems and raised 9 false alarms. A reviewer then filled in the 7 blank values and the same checks ran again: <strong>19 of 19</strong> found, no false alarms. Two further findings were genuine: the invoices with a wrong total also exceed their purchase orders. This is how a real job runs: the software asks for help instead of guessing. In this demonstration the reviewer’s values come from the answer key.</p>
+          <div class="table-wrap"><table class="data-table demo-table--fit"><thead><tr><th scope=col>Document quality</th><th scope=col>Documents</th><th scope=col>Printed values</th><th scope=col>Read correctly</th></tr></thead><tbody><tr><td>Clean</td><td>21</td><td>158</td><td>154 (97%)</td></tr><tr><td>Tilted scan</td><td>9</td><td>70</td><td>67 (96%)</td></tr><tr><td>Poor fax</td><td>1</td><td>8</td><td>8 (100%)</td></tr></tbody></table></div>
+          <div class="table-wrap"><table class="data-table demo-table--fit"><thead><tr><th scope=col>Check</th><th scope=col>Planted</th><th scope=col>Found by software alone</th><th scope=col>Found after review</th></tr></thead><tbody><tr><td>Arithmetic</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Missing information</td><td>6</td><td>6</td><td>6</td></tr><tr><td>Over purchase order</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Received twice</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Spreadsheet difference</td><td>8</td><td>6</td><td>8</td></tr></tbody></table></div><h3>Every value that was not read correctly</h3><div class="table-wrap"><table class="data-table demo-table--fit"><thead><tr><th scope=col>Document</th><th scope=col>Quality</th><th scope=col>Field</th><th scope=col>Printed</th><th scope=col>Read as</th></tr></thead><tbody><tr><td>invoice_03.pdf</td><td>clean</td><td>invoice number</td><td>4114</td><td>(left blank for review)</td></tr><tr><td>invoice_07.pdf</td><td>tilted scan</td><td>invoice number</td><td>4142</td><td>(left blank for review)</td></tr><tr><td>invoice_07.pdf</td><td>tilted scan</td><td>total</td><td>3,435.01</td><td>(left blank for review)</td></tr><tr><td>invoice_11.pdf</td><td>clean</td><td>invoice number</td><td>4170</td><td>(left blank for review)</td></tr><tr><td>invoice_15.pdf</td><td>clean</td><td>invoice number</td><td>4198</td><td>(left blank for review)</td></tr><tr><td>invoice_19.pdf</td><td>tilted scan</td><td>invoice number</td><td>4226</td><td>(left blank for review)</td></tr><tr><td>invoice_23.pdf</td><td>clean</td><td>invoice number</td><td>4254</td><td>(left blank for review)</td></tr></tbody></table></div>
+      <p class="engine-note">Figures describe this fictional sample, which we wrote ourselves with its answer key fixed before the software was run. Your files will differ, which is what a pilot measures. Processing time was measured on an ordinary laptop.</p>
+    </div></section>
+  <section class="section" id="value"><div class="container"><div class="grid-2">
+      <div class="prose"><h2 class="section-title">What it means for your business</h2><p>Accounts payable gets a checked spreadsheet, a list of invoices that do not match their purchase order, and no re-typing of clean documents.</p><p>You would not need this software yourself. You send the files, we run the process, and finished work comes back for a fixed price or a monthly fee.</p>
+        <h3>How the run was done</h3><ul><li>Text recognition and field extraction use the document engine we built for scanned office paperwork, set up here with invoice and form labels. It runs on our own computer, not in an online service.</li><li>Invoices are compared with the spreadsheet by the Checker’s reconciliation engine.</li><li>Unclear values are left blank and sent to a person. Typed and printed documents only: handwriting needs human entry.</li></ul></div>
+      <form class="card calc" id="time-calc"><h3>Estimate your time saving</h3><p>These starting values are assumptions, not measurements. Replace them with your own.</p>
+        <label>Documents per month<input type="number" name="items" min="0" value="300"></label>
+        <label>Minutes each, done by hand<input type="number" name="manual" min="0" step="0.5" value="4"></label>
+        <label>Share that needs a person to look (%)<input type="number" name="share" min="0" max="100" value="25"></label>
+        <label>Minutes for each of those<input type="number" name="review" min="0" step="0.5" value="2"></label>
+        <label>Hours to run and deliver, per month<input type="number" name="setup" min="0" step="0.5" value="1"></label>
+        <div id="time-out" aria-live="polite"></div></form>
+    </div></div></section>
+  <section class="section section--alt"><div class="container"><h2 class="section-title">Other demonstrations</h2><ul class="link-list"><li><a href="demo-data-quality.html">Data quality checking</a></li><li><a href="demo-excel-automation.html">Excel automation</a></li><li><a href="demo-reconciliation.html">Financial data reconciliation</a></li><li><a href="demo-radiology.html">Radiology administrative processing</a></li><li><a href="demo-reporting.html">Data analysis and reporting</a></li><li><a href="services.html">All services</a></li></ul></div></section>
+<section class="section section--cta" id="start"><div class="container cta-panel"><div class="cta-content">
+      <h2>Try it on your own work</h2>
+      <p>A paid pilot is a small, fixed-fee piece of your real work: one file, one batch or one month. We do the work with our own software and return the result, the error report and the time it took. You have nothing to buy or install.</p>
+      <div class="cta-buttons cta-buttons--wrap"><a class="btn btn-primary" href="mailto:daniel.cohen11@yahoo.com?subject=Request%20a%20Paid%20Pilot%3A%20Document%20processing%20and%20verification&amp;body=We%20would%20like%20to%20start%20with%20a%20small%20paid%20pilot.%0A%0ACompany%3A%0ATask%20to%20test%3A%0ASample%20we%20could%20share%20%28de-identified%20or%20fictional%29%3A%0AWhat%20a%20good%20result%20looks%20like%3A%0A">Request a Paid Pilot</a><a class="btn btn-secondary" href="mailto:daniel.cohen11@yahoo.com?subject=Request%20a%20Quote%3A%20Document%20processing%20and%20verification&amp;body=I%20would%20like%20a%20quote.%0A%0ACompany%3A%0AWork%20to%20be%20done%3A%0AApproximate%20volume%20and%20how%20often%3A%0ACurrent%20format%20%28Excel%2C%20CSV%2C%20PDF%2C%20paper%20scans%29%3A%0ADeadline%3A%0A">Request a Quote</a><a class="btn btn-secondary" href="mailto:daniel.cohen11@yahoo.com?subject=Request%20a%20Demonstration%3A%20Document%20processing%20and%20verification&amp;body=I%20would%20like%20to%20see%20a%20demonstration.%0A%0ACompany%3A%0AWhat%20we%20process%20%28files%2C%20documents%2C%20volumes%29%3A%0AGood%20times%20to%20talk%3A%0A">Request a Demonstration</a><a class="btn btn-secondary" href="mailto:daniel.cohen11@yahoo.com?subject=Outsource%20a%20Project%3A%20Document%20processing%20and%20verification&amp;body=We%20have%20a%20one-time%20project%20to%20outsource.%0A%0ACompany%3A%0AProject%3A%0AVolume%20and%20format%3A%0ADeadline%3A%0A">Outsource a Project</a><a class="btn btn-secondary" href="mailto:daniel.cohen11@yahoo.com?subject=Discuss%20a%20Recurring%20Service%20Arrangement%3A%20Document%20processing%20and%20verification&amp;body=We%20would%20like%20to%20discuss%20recurring%20work.%0A%0ACompany%3A%0AWork%20that%20repeats%20%28daily%2C%20weekly%2C%20monthly%29%3A%0AVolume%20per%20period%3A%0A">Discuss a Recurring Service Arrangement</a></div>
+      <p class="contact-line">Or write to <a href="mailto:daniel.cohen11@yahoo.com">daniel.cohen11@yahoo.com</a>. Please do not email patient, client or other confidential records. Describe the work first; a safe way to share a sample is agreed before anything is sent.</p>
+    </div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>Daniel AI Suite · Business data services and software · Founded by Daniel Cohen</p></div></footer>
+  <script src="js/site-nav.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/demo.js"></script>
+</body>
+</html>
